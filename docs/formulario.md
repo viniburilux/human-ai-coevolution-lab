@@ -10,11 +10,11 @@ O desenho completo do instrumento, com todas as perguntas prontas para colar, es
 
 **Passo 2, contribuir, se quiser.** Envie o resultado pelo formulário de pesquisa, escolhendo como ele pode ser usado. É esse envio que vira registro de pesquisa. Sem ele, a gente não tem como estudar o que aconteceu.
 
-## Onde enviar hoje
+## Onde participar
 
-Pelo formulário de issue do GitHub: [Enviar meu resultado](https://github.com/viniburilux/human-ai-coevolution-lab/issues/new?template=resultado-piloto.yml)
+Você já pode experimentar o Prompt Espelho na [página em português](https://viniburilux.github.io/human-ai-coevolution-lab/) ou na [página em inglês](https://viniburilux.github.io/human-ai-coevolution-lab/en.html). A coleta do questionário ainda está fechada. A página de cada idioma vai indicar quando houver um formulário disponível.
 
-Atenção: issue no GitHub é pública e exige conta. Apague nomes, empresas, lugares e qualquer detalhe que identifique você ou terceiros antes de enviar, a menos que você escolha explicitamente o uso nomeado. Um formulário privado enriquecido já foi montado na conta do organizador e está fechado, sem receber respostas, até o piloto medir tempo real de preenchimento e o desenho final ser aprovado. Quando abrir, o link dele substitui o da issue aqui, no README e na página pública. A issue continua como caminho alternativo para quem já vive no GitHub.
+Issues do GitHub são públicas. Use-as apenas para comentar o método ou apontar problemas no site. Não envie respostas, trechos do Espelho, contatos nem dados de terceiros pelo GitHub.
 
 ## Três camadas, você escolhe o tamanho da ajuda
 
@@ -33,17 +33,18 @@ Campo aberto fica onde a narrativa é o próprio dado: onde acertou, onde viajou
 ## Privacidade, contato separado e retirada
 
 - Nada é coletado automaticamente. Só entra o que você enviar.
-- Este formulário é anônimo por padrão. Nome só entra se você escolher uso como exemplo nomeado.
-- E-mail e telefone não moram junto das respostas. Quem quiser receber resultados ou convite preenche um formulário de contato separado, ligado ao registro só por um código aleatório recebido ao enviar. Com contato no mesmo registro, a resposta não seria anônima perante quem administra a coleta, e o desenho não finge que é.
-- Consentimento é granular e revogável: uso anônimo em pesquisa, exemplo nomeado, receber resultados, convite às próximas fases e outras comunicações são autorizações separadas, cada uma com caixa própria.
+- O rascunho do questionário não pede nome ou contato, mas os textos livres podem identificar pessoas. No piloto, o uso previsto é agregado, sem exemplos nomeados.
+- O cadastro para receber resultados ou convites é opcional, separado e não será vinculado às respostas de pesquisa.
+- A autorização de pesquisa e as opções de contato são independentes. Qualquer uso nomeado futuro exigirá outro processo e consentimento específico.
 - Antes de a coleta abrir, a abertura do formulário declara por quanto tempo respostas e contatos ficam guardados, quem tem acesso a cada parte e onde ficam armazenados.
-- Você pode pedir retirada do seu registro a qualquer momento por canal privado, usando seu código aleatório. Registro retirado sai das análises futuras e de exemplos públicos. Limite honesto: depois que os dados forem efetivamente anonimizados e agregados, pode não ser possível localizar uma resposta específica para removê-la.
+- Antes de abrir, será divulgado um canal privado de retirada e um modo de localizar a resposta sem juntar pesquisa e cadastro de contato. Limite honesto: depois que os dados forem efetivamente anonimizados e agregados, pode não ser possível localizar uma resposta específica para removê-la.
 - Remova identificadores seus e de terceiros antes de colar qualquer trecho.
 - Dados de participantes nunca são publicados com identificação sem consentimento explícito, nem vendidos, nem usados para treinar modelo sem consentimento específico novo.
 
 ## Estado da implementação
 
 1. Formulário privado montado na conta do organizador, fechado e sem receber respostas.
-2. Instrumento enriquecido especificado em [formulario-revisao.md](formulario-revisao.md): linha de base antes do prompt, três camadas, alternativas com Outro, contato separado por código aleatório.
+2. Instrumento enriquecido especificado em [formulario-revisao.md](formulario-revisao.md): linha de base antes do prompt, três camadas, alternativas com Outro, contato separado sem vinculação com as respostas.
 3. Próximo passo: aplicar o instrumento no rascunho, testar com 3 a 5 pessoas medindo tempo real e ajustar alternativas a partir dos Outros repetidos.
-4. Só depois declarar tempo estimado, trocar o botão da página pública e abrir a coleta.
+4. Só depois declarar tempo estimado, confirmar a revisão ética aplicável, habilitar o canal de retirada e abrir a coleta com links na página pública.
+

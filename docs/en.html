@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="What do we learn by working with AI, and where do we come to depend on it? Try the Mirror Prompt in the AI tool you already use.">
+<link rel="alternate" hreflang="pt-BR" href="/human-ai-coevolution-lab/">
+<link rel="alternate" hreflang="en" href="/human-ai-coevolution-lab/en.html">
+<meta name="theme-color" content="#f8f6ef">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Human-AI Coevolution Lab | What have you learned with AI?">
+<meta property="og:description" content="Try the Mirror Prompt in the AI tool you already use. Read what it returns and challenge it. The questionnaire is not accepting responses yet.">
+<title>Human-AI Coevolution Lab | Mirror Prompt</title>
+<style>
+:root{color-scheme:light;--paper:#f8f6ef;--ink:#211f1b;--muted:#514f47;--line:#cecabc;--forest:#153d33;--deep:#102b24;--beam:#dcf486;--light:#e7eddf;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--display:Georgia,'Times New Roman',serif;--san:system-ui,sans-serif}
+[hidden]{display:none!important}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--san)}a{color:inherit;text-underline-offset:.24em}a:hover{text-decoration-thickness:2px}button{font:inherit}a:focus-visible,button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #2a714e;outline-offset:4px}.instrument a:focus-visible,.instrument button:focus-visible,.instrument textarea:focus-visible,.instrument summary:focus-visible{outline-color:var(--beam)}.wrap{width:min(1200px,calc(100% - 112px));margin-inline:auto}.kicker,.micro,.tag{font:600 .72rem/1.4 var(--mono);letter-spacing:.105em;text-transform:uppercase}.skip{position:absolute;left:1rem;top:-5rem;padding:1rem;background:white;z-index:4}.skip:focus{top:1rem}
+.sitehead{border-bottom:1px solid var(--line)}.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:75px}.brand{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:710;letter-spacing:-.025em;line-height:1.25}.mark{flex:none;width:27px;height:27px}.top nav{display:flex;gap:clamp(16px,3vw,38px);align-items:center;font-size:.88rem;font-weight:650}.top nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.top .language{border:1px solid var(--line);border-radius:3px;min-width:44px;justify-content:center;padding:0 .45rem;font:700 .76rem var(--mono)}.collection{border:1px solid #5a7267;border-radius:3px;padding:.7rem .8rem;margin:.9rem 0 0;color:#e4eddf;font-size:.85rem}.collection strong{display:block;color:#f9f7ee}.top nav a:hover{text-decoration:underline}.hero{display:grid;grid-template-columns:1.19fr 1fr;gap:clamp(25px,6vw,86px);align-items:center;padding:clamp(48px,7vw,102px) 0 clamp(52px,6vw,90px)}.kicker{display:flex;align-items:center;gap:.7rem;margin:0 0 1rem;color:var(--forest)}.dot{width:8px;height:8px;background:currentColor;border-radius:50%;display:inline-block;flex:none}.hero h1{font:400 clamp(3.15rem,6.15vw,6rem)/.97 var(--display);letter-spacing:-.062em;margin:0;max-width:710px}.hero h1 em{display:block;color:var(--forest);font-weight:400}.lead{font-size:clamp(1.02rem,1.4vw,1.19rem);line-height:1.6;max-width:48ch;margin:1.4rem 0 1.55rem;color:var(--muted)}.cta{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;text-decoration:none;border:1px solid transparent;border-radius:3px;min-height:50px;padding:.7rem 1.05rem;background:var(--forest);color:#fff;font-weight:710;cursor:pointer;line-height:1.25}.cta:hover{background:#0b2b21}.cta svg{width:18px;height:18px;flex:none}.note{color:var(--muted);font-size:.87rem;margin:.75rem 0 0}.field{margin:0;min-width:0;align-self:center}.plate{overflow:hidden;background:var(--light);border:1px solid #b0bdae;border-radius:3px;padding:.9rem .95rem .45rem}.plate-top{display:flex;justify-content:space-between;gap:.55rem;color:#375348;border-bottom:1px solid #b7c5b7;padding:0 0 .68rem}.plate svg{display:block;width:100%;height:auto}.plate .micro{font-size:.63rem}.field figcaption{display:flex;justify-content:space-between;gap:.75rem;margin-top:.55rem;font-size:.74rem;color:#4f594e}
+.signal{border-block:1px solid var(--line);padding:1.65rem 0 1.8rem}.signal-inner{display:grid;grid-template-columns:1fr 2.1fr;align-items:baseline;gap:1.2rem}.signal .kicker{margin:0}.signal p{font:400 clamp(1.27rem,2.3vw,1.85rem)/1.27 var(--display);margin:0;max-width:34ch;letter-spacing:-.027em}
+.instrument{margin:clamp(44px,7vw,90px) 0;background:var(--deep);color:#f9f7ee;border-radius:4px;padding:clamp(22px,5vw,64px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,65px);scroll-margin-top:1.1rem}.instrument .kicker{color:#d0e88a;margin-bottom:.85rem}.instrument h2,.why h2{font:400 clamp(2.35rem,5vw,4.6rem)/1 var(--display);letter-spacing:-.055em;margin:0 0 1.15rem}.instrument .intro{max-width:37ch;margin:0 0 1.2rem;color:#e2e9dd}.steps{padding:0;margin:1.35rem 0 0;list-style:none;counter-reset:step}.steps li{counter-increment:step;display:grid;grid-template-columns:2rem 1fr;gap:.45rem;align-items:baseline;padding:.65rem 0;border-top:1px solid #496056;font-size:.96rem}.steps li:before{content:'0' counter(step);font:600 .7rem/1.5 var(--mono);letter-spacing:.07em;color:#d9ee9e}.prompt{align-self:start;min-width:0;border:1px solid #456158;background:#193a31;border-radius:3px;padding:clamp(15px,3vw,28px);scroll-margin-top:1.1rem}.prompt-top{display:flex;justify-content:space-between;gap:.65rem;border-bottom:1px solid #5a7267;padding-bottom:.85rem;color:#d1dfd6}.prompt-top .micro{font-size:.65rem}.prompt blockquote{font:400 clamp(1.19rem,2.25vw,1.63rem)/1.2 var(--display);letter-spacing:-.015em;margin:1rem 0;color:#f9f7ee}.copyrow{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem .9rem;margin:.95rem 0 0}.copyrow .cta{background:var(--beam);color:#16291c}.copyrow .cta:hover{background:#f1ffaf}.status{font-size:.87rem;color:#efffb5;margin:0}.prompt summary{min-height:44px;display:list-item;cursor:pointer;padding:.65rem 0;font-size:.89rem;text-underline-offset:.24em;color:#f2f7ed}.prompt summary:hover{text-decoration:underline}.prompt textarea{resize:vertical;display:block;width:100%;height:16em;padding:.65rem;background:#f8f6ef;color:var(--ink);border:0;border-radius:2px;font:400 .91rem/1.6 var(--san);margin-bottom:.6rem}.privacy{border-top:1px solid #5a7267;padding-top:.75rem;margin:.45rem 0 0;color:#d7e5da;font-size:.83rem;line-height:1.5}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,7vw,96px);padding-bottom:clamp(45px,7vw,95px)}.why h2{font-size:clamp(2.2rem,4.8vw,4.2rem);max-width:13ch}.why-copy{max-width:54ch}.why p{margin:0 0 1em;color:var(--muted)}.why .kicker{color:var(--forest)}.ref-links{display:flex;flex-wrap:wrap;gap:0 1.3em;padding-top:.35rem;font-size:.91rem;font-weight:680;color:var(--forest)}.ref-links a,.foot a{min-height:44px;display:inline-flex;align-items:center}.footer{border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding-block:.8rem 1rem;color:var(--muted);font-size:.82rem}.foot strong{color:var(--ink);font-weight:650}
+@media(max-width:950px){.wrap{width:calc(100% - 64px)}.hero{gap:2rem}}@media(max-width:730px){.wrap{width:calc(100% - 40px)}.top{min-height:64px}.top nav .optional{display:none}.brand{font-size:.9rem}.hero{grid-template-columns:1fr;padding-top:2.65rem;gap:1.95rem}.hero h1{font-size:clamp(2.95rem,10.8vw,4.5rem)}.lead{margin:1rem 0 1.2rem}.field{max-width:520px}.plate{padding:.7rem .7rem .3rem}.signal-inner,.instrument,.why{grid-template-columns:1fr}.signal-inner{gap:.55rem}.why h2{margin-bottom:0}.foot{align-items:flex-start;flex-direction:column;gap:0}}@media(max-width:360px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:2.85rem}.brand{max-width:170px}.instrument{padding:17px}.field figcaption{font-size:.67rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#conteudo">Skip to content</a>
+<header class="sitehead"><div class="wrap top">
+<a href="#top" class="brand"><svg class="mark" aria-hidden="true" viewBox="0 0 30 30" fill="none"><circle cx="11" cy="15" r="9" stroke="#153d33" stroke-width="1.7"/><circle cx="19" cy="15" r="9" stroke="#153d33" stroke-width="1.7"/><path d="M15 10v10m-5-5h10" stroke="#153d33" stroke-width="1.4"/></svg><span>Human-AI<br>Coevolution Lab</span></a>
+<nav aria-label="Main navigation"><a class="optional" href="#espelho">Mirror Prompt</a><a class="optional" href="#pesquisa">The study</a><a class="language" href="./" hreflang="pt-BR" lang="pt-BR" aria-label="Ler esta página em português">PT</a></nav>
+</div></header>
+<main id="conteudo">
+<div class="wrap hero">
+<div><p class="kicker"><span class="dot"></span> Public study · Humans and AI</p>
+<h1>What have you learned <em>with AI?</em></h1>
+<p class="lead">Some things AI does for you. Other things you learn to do with it. How can you tell the difference?</p>
+<a class="cta" href="#espelho">Try the Mirror Prompt <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></a>
+<p class="note">You can try the Mirror Prompt on your own now. <a href="#questionario">The questionnaire is not accepting responses yet.</a></p></div>
+<figure class="field" aria-label="Conceptual illustration of the mirror"><div class="plate"><div class="plate-top"><span class="micro">Experiment 00</span><span class="micro">The mirror / Fig. 01</span></div>
+<svg viewBox="0 0 480 342" aria-hidden="true"><defs><pattern id="grid" patternUnits="userSpaceOnUse" width="18" height="18"><path d="M18 0H0v18" fill="none" stroke="#9fb4a5" stroke-width=".55" opacity=".65"/></pattern><radialGradient id="bloom"><stop stop-color="#e8f9ae"/><stop offset="1" stop-color="#e7eddf" stop-opacity="0"/></radialGradient></defs><rect x="15" y="22" width="450" height="288" fill="url(#grid)"/><circle cx="240" cy="164" r="152" fill="url(#bloom)"/><path d="M240 24v278M22 164h436" stroke="#5c796d" stroke-dasharray="3 5" stroke-width=".85" opacity=".75"/><g fill="none" stroke="#275346" stroke-width="1.05"><ellipse cx="240" cy="164" rx="156" ry="83" transform="rotate(-29 240 164)"/><ellipse cx="240" cy="164" rx="156" ry="83" transform="rotate(29 240 164)"/><ellipse cx="240" cy="164" rx="155" ry="58" transform="rotate(-29 240 164)" opacity=".6"/><ellipse cx="240" cy="164" rx="155" ry="58" transform="rotate(29 240 164)" opacity=".6"/><ellipse cx="240" cy="164" rx="105" ry="105" stroke-dasharray="2 6" opacity=".68"/><ellipse cx="240" cy="164" rx="121" ry="27" transform="rotate(-29 240 164)" opacity=".56"/><ellipse cx="240" cy="164" rx="121" ry="27" transform="rotate(29 240 164)" opacity=".56"/></g><circle cx="240" cy="164" r="15" fill="#dcf486" stroke="#275346"/><circle cx="240" cy="164" r="3.2" fill="#275346"/><circle cx="103" cy="144" r="4" fill="#275346"/><circle cx="378" cy="144" r="4" fill="#275346"/><path d="M103 144V96H67m311 48v-48h36" fill="none" stroke="#275346" stroke-width=".85"/><g fill="#315345" font-family="monospace" font-size="12" letter-spacing="1.1"><text x="25" y="89">YOU</text><text x="426" y="89">AI</text><text x="240" y="321" text-anchor="middle" font-size="10">WHAT HAPPENS BETWEEN THEM?</text></g><g fill="none" stroke="#729183"><path d="M15 32V22h10m430 0h10v10M15 300v10h10m430 0h10v-10"/></g></svg>
+</div><figcaption><span>Interaction, learning, and dependence</span><span>Conceptual illustration</span></figcaption></figure>
+</div>
+<aside class="signal"><div class="wrap signal-inner"><div class="kicker"><span class="dot"></span> The Lab’s question</div><p>What can people learn to do with AI that they might not learn to do on their own?</p></div></aside>
+<div class="wrap">
+<section class="instrument" id="espelho" aria-labelledby="titulo-espelho">
+<div><p class="kicker"><span class="dot"></span> Phase 0 · Try it on your own</p><h2 id="titulo-espelho">Mirror Prompt</h2><p class="intro">Ask your AI to map what you have learned, what you can now do without it, and where you still rely on it. Then challenge its account.</p>
+<ol class="steps"><li>Copy the prompt.</li><li>Paste it into the AI tool you use most, in an existing conversation if you have one where the AI already knows you.</li><li>Read the map. What did it get right? Where was it off? What did it miss?</li><li>If you want to contribute to the study, wait for the questionnaire to open. Do not send your result through GitHub.</li></ol></div>
+<div class="prompt"><div class="prompt-top"><span class="micro">Instrument 00</span><span class="micro">Translation · EN</span></div><blockquote>“I don’t want praise or a polished summary. I want evidence.”</blockquote>
+<div class="copyrow"><button class="cta" id="copy" hidden type="button"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55"><rect x="6" y="6" width="10" height="11" rx="1"/><path d="M13 4V3H3v11h1"/></svg>Copy the prompt</button><p id="status" class="status" role="status"></p></div>
+<details id="prompt-details"><summary>Read the full prompt</summary><textarea aria-label="Full Mirror Prompt text" id="prompt-text" readonly spellcheck="false">Help me reconstruct how my abilities have developed over the course of our interactions. I don't want praise or a polished summary. I want evidence. Be honest about what you know, what you're inferring, and what you can't know.
+
+First, fill in this header with what you know:
+
+- Model: (your name and version, if known)
+- Company:
+- Today's date:
+- User's name: (only if I have already told you; if not, write "not provided")
+- Roughly how long we have interacted:
+- What we talk about most:
+
+Then answer the sections below. Label each claim [observed] if you saw it happen in our conversations, [inferred] if it is your interpretation, or [hypothesis] if it is a possibility to test. If you lack evidence, say so. Don't invent an episode.
+
+## 1. How abilities developed
+
+List 3 to 5 things I became able to do, or started doing differently, over the course of our interactions. For each:
+
+- Starting point: what I knew or did before.
+- Trigger: what problem or question prompted the change.
+- What you contributed and what I contributed, separately.
+- What I challenged, corrected, or rejected in your answers.
+- Concrete outcome: an artifact, decision, project, text, code, or business.
+- Repetition: did I use it again later?
+- Transfer: did I apply it to another domain or problem?
+- Independence: can I do it without you now? What still depends on you?
+
+## 2. Abilities I may not recognize
+
+Looking at how I reason, decide, improvise, and solve problems in our conversations, what transferable skills can you see that I may never have formally recognized? For each, give the evidence you saw, where I could apply it outside the original context, and a small test that could show whether the ability is real.
+
+## 3. Learning versus dependence
+
+Be candid. Where have our interactions made me genuinely more capable? Where might they have made me more dependent by doing things for me that I should learn to do myself? Give examples of both.
+
+## 4. Connections I haven't noticed
+
+What links between different parts of my life and work might I have missed? An earlier experience that helps with a new problem, a method from one domain that works in another, or a combination of skills that opens up a possibility I'd never considered.
+
+## 5. My one-page map
+
+Sum it up in a short map: my demonstrated abilities, likely abilities, dependencies, and the three next experiments that would help me develop most. Make each small enough to do this week.
+
+## 6. Your turn to ask me
+
+End with three questions whose answers would change your reconstruction. Then ask for my view: what did you get right, what did you get badly wrong, and what did you miss that only I know?</textarea></details>
+<p class="privacy">This page does not collect responses or ask for your chat history. The Mirror Prompt runs in the AI tool you choose, under the terms of your account. The result stays with you.</p><div class="collection" id="questionario"><strong>Research questionnaire · Closed</strong> We are preparing the questionnaire in Portuguese and English. When collection opens, the link to the English questionnaire will appear here. Do not post responses or personal excerpts on GitHub.</div></div>
+</section>
+<section class="why" id="pesquisa" aria-labelledby="titulo-pesquisa">
+<div><p class="kicker"><span class="dot"></span> Behind the exercise</p><h2 id="titulo-pesquisa">The experience comes first.</h2></div>
+<div class="why-copy"><p>That is the idea behind <strong>Living Research</strong>: before answering a questionnaire, you try something and evaluate what the AI tells you. What it misses or misreads is part of the research question.</p><p>The Mirror Prompt is a first exercise, not a diagnosis or evidence that learning has occurred. The protocol is under development, and the hypotheses have not been validated.</p><div class="ref-links"><a href="https://github.com/viniburilux/human-ai-coevolution-lab/blob/main/docs/why-this-matters.md">Why does this matter? ↗</a>
+<a href="https://github.com/viniburilux/human-ai-coevolution-lab/blob/main/docs/living-research.md">Living Research (PT) ↗</a>
+<a href="https://github.com/viniburilux/human-ai-coevolution-lab/blob/main/docs/protocolo-v1.md">Research protocol (PT) ↗</a>
+<a href="https://github.com/viniburilux/human-ai-coevolution-lab/blob/main/prompts/00-prompt-espelho.md">Original prompt (PT) ↗</a></div></div>
+</section></div>
+</main>
+<footer class="footer"><div class="wrap foot"><span><strong>Human-AI Coevolution Lab</strong> · Prompt: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span><a href="https://github.com/viniburilux/human-ai-coevolution-lab">GitHub repository ↗</a></div></footer>
+<script>
+(() => {
+ const button=document.getElementById('copy'), text=document.getElementById('prompt-text'), details=document.getElementById('prompt-details'), status=document.getElementById('status');
+ button.hidden=false;
+ button.addEventListener('click',async () => {
+  try {
+   await navigator.clipboard.writeText(text.value);
+   status.textContent='Copied. Now paste it into your AI tool.';
+  } catch (_) {
+   details.open=true;
+   text.focus();
+   text.select();
+   text.setSelectionRange(0,text.value.length);
+   status.textContent='Text selected. Use your device’s copy command.';
+  }
+ });
+})();
+</script>
+</body>
+</html>
+
