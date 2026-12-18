@@ -4,6 +4,10 @@ Estudo público sobre a relação entre humanos e inteligência artificial: como
 
 A public study of the human-AI relationship: how people learn, work, and develop capacities through sustained interaction with AI systems.
 
+> **E se você já sabe fazer uma coisa que nunca teve nome?** Antes da parte técnica, lê o spoiler: o que pode se abrir se a gente entender como capacidades nascem na interação com IA, e por que a tua correção faz parte da pesquisa. **[Por que isso importa? →](docs/por-que-isso-importa.md)**
+>
+> **What if you already know how to do something that never got a name?** Before the technical part, read the spoiler. **[Why does this matter? →](docs/why-this-matters.md)**
+
 ## Living Research
 
 A pesquisa não precisa acontecer depois da experiência. A experiência pode ser o próprio ambiente onde a pesquisa acontece. Você entra, roda um prompt na IA que já usa, descobre algo sobre si, opina onde a leitura acertou e onde errou, e só depois decide se quer ajudar a ciência a investigar aquilo que descobriu. O conceito completo está em [Living Research](docs/living-research.md).
@@ -54,6 +58,7 @@ Este laboratório foi construído por múltiplas IAs trabalhando com um humano, 
 
 ## Documentos / Documents
 
+- [Por que isso importa?](docs/por-que-isso-importa.md) · [Why does this matter?](docs/why-this-matters.md)
 - [Living Research, o conceito que costura](docs/living-research.md)
 - [Fases do laboratório](docs/fases.md)
 - [Prompt espelho, Fase 0](prompts/00-prompt-espelho.md)
