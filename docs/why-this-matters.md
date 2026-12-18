@@ -84,3 +84,9 @@ Maybe it is what we can become capable of doing with it.
 Shall we find out together?
 
 [Versão em português](por-que-isso-importa.md) · [Lab phases](fases.md) · [Living Research](living-research.md)
+
+## How to take part, in two steps
+
+**Step 1: [Run the Mirror Prompt](../prompts/00-prompt-espelho.md)** in the AI you already use. The result is yours first.
+
+**Step 2: [Send my result](formulario.md)**, if you want to contribute. Sending it, with consent you choose, is what becomes a research record. Without sending, nothing reaches the lab.

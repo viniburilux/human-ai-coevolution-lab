@@ -84,3 +84,9 @@ Talvez seja o que a gente pode se tornar capaz de fazer com ela.
 Bora descobrir junto?
 
 [English version](why-this-matters.md) · [Fases do laboratório](fases.md) · [Living Research](living-research.md)
+
+## Como participar, em dois passos
+
+**Passo 1: [Rodar o Prompt Espelho](../prompts/00-prompt-espelho.md)** na IA que você já usa. O resultado nasce seu.
+
+**Passo 2: [Enviar meu resultado](formulario.md)**, se quiser contribuir. É o envio, com consentimento que você escolhe, que vira registro de pesquisa. Sem envio, nada chega ao laboratório.

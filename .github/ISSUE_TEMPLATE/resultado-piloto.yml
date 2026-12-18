@@ -1,0 +1,65 @@
+name: Enviar meu resultado
+description: Etapa 2 do laboratório. Envie o resultado do Prompt Espelho com consentimento. Issue pública, remova identificadores.
+title: "[resultado] "
+labels: ["resultado-piloto"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Rodar o Prompt Espelho foi a etapa 1. Este formulário é a etapa 2, opcional.
+        Esta issue é pública. Apague nomes, empresas, lugares e detalhes que identifiquem você ou terceiros, a menos que escolha uso nomeado abaixo.
+  - type: checkboxes
+    id: consentimento
+    attributes:
+      label: Consentimento
+      description: Marque como seu resultado pode ser usado. Escolhas separadas.
+      options:
+        - label: Uso anônimo em pesquisa
+        - label: Uso como exemplo nomeado
+        - label: Contato para as próximas fases
+    validations:
+      required: true
+  - type: input
+    id: modelo
+    attributes:
+      label: Modelo de IA
+      placeholder: "Exemplo: nome e versão do modelo"
+    validations:
+      required: true
+  - type: input
+    id: empresa
+    attributes:
+      label: Empresa da IA
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Data da execução
+      placeholder: "AAAA-MM-DD"
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado do Prompt Espelho
+      description: Cole o resultado depois de remover identificadores seus e de terceiros.
+    validations:
+      required: true
+  - type: textarea
+    id: opiniao
+    attributes:
+      label: Sua opinião
+      description: Onde a IA acertou, onde errou, o que faltou. Discordar é dado de pesquisa.
+    validations:
+      required: true
+  - type: textarea
+    id: segunda-ia
+    attributes:
+      label: Resultado numa segunda IA (opcional)
+      description: Se rodou em outra IA, cole aqui e diga modelo e empresa no início.
+  - type: input
+    id: contato
+    attributes:
+      label: Contato (opcional)
+      description: Só preencha se marcou contato para próximas fases. Lembre que a issue é pública.

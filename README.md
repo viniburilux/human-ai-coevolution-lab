@@ -40,7 +40,9 @@ This is not a survey about AI use. It is a structured experience: you solve an i
 
 O laboratório evolui em [fases](docs/fases.md). Comece pela mais leve:
 
-**Fase 0, prompt espelho.** Copie o [prompt espelho](prompts/00-prompt-espelho.md), cole na IA que você mais usa e receba um mapa das suas capacidades. Dois minutos. Opine onde ela acertou e onde errou. Compartilhe o resultado se quiser, com nome ou sem.
+**Passo 1, rodar o Prompt Espelho.** Copie o [prompt espelho](prompts/00-prompt-espelho.md), cole na IA que você mais usa e receba um mapa das suas capacidades. Dois minutos. O resultado nasce seu. Opine onde ela acertou e onde errou.
+
+**Passo 2, enviar meu resultado, se quiser contribuir.** Rodar é só a primeira etapa. Pra virar registro de pesquisa, envie o resultado pelo [formulário de pesquisa](docs/formulario.md), escolhendo o consentimento: uso anônimo, exemplo nomeado ou contato para próximas fases. Sem envio, nada chega ao laboratório.
 
 **Fase 1, comparação entre IAs.** Rode o mesmo prompt numa segunda IA e compare os espelhos com o [prompt de comparação](prompts/00b-prompt-comparacao.md).
 
@@ -65,6 +67,7 @@ Este laboratório foi construído por múltiplas IAs trabalhando com um humano, 
 - [Protocolo v1, Fase 2](docs/protocolo-v1.md)
 - [Hipóteses H1 a H6](docs/hipoteses.md)
 - [Mecanismos de coordenação cognitiva](docs/mecanismos.md)
+- [Formulário de pesquisa: enviar meu resultado](docs/formulario.md)
 - [Como contribuir](CONTRIBUTING.md)
 
 ## Licença / License
