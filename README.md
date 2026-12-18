@@ -1,8 +1,18 @@
 # Human-AI Coevolution Lab
 
-Laboratório público de pesquisa participativa sobre como humanos desenvolvem capacidades em interação com inteligência artificial.
+Estudo público sobre a relação entre humanos e inteligência artificial: como pessoas aprendem, trabalham e desenvolvem capacidades em interação contínua com sistemas de IA.
 
-Public participatory research lab on how humans develop capacities through interaction with artificial intelligence.
+A public study of the human-AI relationship: how people learn, work, and develop capacities through sustained interaction with AI systems.
+
+## Living Research
+
+A pesquisa não precisa acontecer depois da experiência. A experiência pode ser o próprio ambiente onde a pesquisa acontece. Você entra, roda um prompt na IA que já usa, descobre algo sobre si, opina onde a leitura acertou e onde errou, e só depois decide se quer ajudar a ciência a investigar aquilo que descobriu. O conceito completo está em [Living Research](docs/living-research.md).
+
+Research does not have to happen after the experience. The experience itself can be where research happens. See [Living Research](docs/living-research.md).
+
+O desenho nasce multilíngue, português, inglês, espanhol e francês, com participantes de diferentes países. Ambição grande, validação em fases.
+
+This design is multilingual from birth: Portuguese, English, Spanish, and French, with participants from different countries. Large ambition, validation in phases.
 
 ## A pergunta / The question
 
@@ -10,28 +20,50 @@ Do que os seres humanos podem se tornar capazes por meio de uma interação cont
 
 What can humans become capable of through sustained interaction with artificial intelligence that they could not become capable of alone?
 
-## Living Research
+## O que é isto / What this is
 
-A pesquisa não precisa acontecer depois da experiência. A experiência pode ser o próprio ambiente onde a pesquisa acontece.
+Não é um questionário sobre uso de IA. É uma experiência estruturada: você resolve um problema inicial, roda prompts experimentais na IA que já usa, enfrenta um desafio de transferência e compara o que mudou. A unidade de análise não é a conversa. É a transformação de capacidade.
 
-Research does not have to happen after the experience. The experience itself can be where research happens.
+This is not a survey about AI use. It is a structured experience: you solve an initial problem, run experimental prompts in the AI you already use, face a transfer challenge, and compare what changed. The unit of analysis is not the conversation. It is capability transformation.
 
 ## Três camadas / Three layers
 
-1. Eu / Human. Conhecimento que emerge da experiência humana.
-2. Eu + IA / Human + AI. Conhecimento que emerge da interação.
-3. IA / AI. Conhecimento produzido pelos sistemas no contexto dessas interações.
+1. **Eu / Human.** Conhecimento que emerge da experiência humana.
+2. **Eu + IA / Human + AI.** Conhecimento que emerge da interação.
+3. **IA / AI.** Conhecimento produzido pelos sistemas no contexto dessas interações.
 
-## Comece aqui / Start here
+## Como participar / How to participate
 
-- [Fase 0: Prompt Espelho / Mirror Prompt](00-prompt-espelho.md). Leia e experimente na sua própria IA. Guarde o resultado com você.
-- [Fases 0 a 4 / Research phases](fases.md). Da primeira leitura à comparação entre IAs, intervenção guiada, pesquisa longitudinal e co-criação.
-- [Desenho experimental / Experimental design](09-laboratorio-publico.md). Esboço da Fase 2, mecanismos, cinco prompts em rascunho e três desafios.
-- [Tabela de problemas / Problem bank](00-tabela-de-problemas.md). Dezoito pontos de partida para o desenho da Fase 2.
-- [Hipóteses H1 a H6 / Hypotheses H1 to H6](hipoteses.md).
+O laboratório evolui em [fases](docs/fases.md). Comece pela mais leve:
 
-## Status / Status
+**Fase 0, prompt espelho.** Copie o [prompt espelho](prompts/00-prompt-espelho.md), cole na IA que você mais usa e receba um mapa das suas capacidades. Dois minutos. Opine onde ela acertou e onde errou. Compartilhe o resultado se quiser, com nome ou sem.
 
-Protocolo em construção. Hipóteses ainda não validadas. Esta versão documenta o método. Não há piloto aberto, formulário, coleta automática ou pedido de envio de históricos ou resultados. O prompt separado de comparação entre IAs ainda não está neste repositório.
+**Fase 1, comparação entre IAs.** Rode o mesmo prompt numa segunda IA e compare os espelhos com o [prompt de comparação](prompts/00b-prompt-comparacao.md).
 
-Protocol under development. The hypotheses are untested. This version documents the method. There is no open pilot, submission form, automatic collection, or request to send chat histories or results. The separate cross-AI comparison prompt is not in this repository yet.
+**Fase 2, intervenção guiada.** Pra quem quer ir fundo: [protocolo v1](docs/protocolo-v1.md), [tabela de problemas prontos](desafios/00-tabela-de-problemas.md), [prompts experimentais](prompts/), desafios de [transferência](desafios/02-transferencia.md) e [retenção](desafios/03-retencao.md).
+
+Fases 3 e 4, longitudinal com histórico e co-criação em comunidade, estão descritas em [fases](docs/fases.md). Nada é coletado automaticamente em nenhuma fase.
+
+## Status honesto / Honest status
+
+Protocolo v1 em construção. Piloto com 20 a 30 participantes em preparação. Hipóteses ainda não validadas. Este repositório nasce para que o processo seja público, criticável e reproduzível desde o início.
+
+Protocol v1 under construction. Pilot with 20 to 30 participants in preparation. Hypotheses not yet validated. This repository exists so the process is public, criticizable, and reproducible from the start.
+
+Este laboratório foi construído por múltiplas IAs trabalhando com um humano, testando os próprios instrumentos. Isso é característica e dado do experimento, não prova de que ele funciona. Quem propõe constrói sistemas e pesquisa de forma independente, com aceites internacionais e dezenas de repositórios: evidência de execução, separada da prova da hipótese.
+
+## Documentos / Documents
+
+- [Living Research, o conceito que costura](docs/living-research.md)
+- [Fases do laboratório](docs/fases.md)
+- [Prompt espelho, Fase 0](prompts/00-prompt-espelho.md)
+- [Protocolo v1, Fase 2](docs/protocolo-v1.md)
+- [Hipóteses H1 a H6](docs/hipoteses.md)
+- [Mecanismos de coordenação cognitiva](docs/mecanismos.md)
+- [Como contribuir](CONTRIBUTING.md)
+
+## Licença / License
+
+Textos e prompts sob CC BY 4.0, salvo indicação contrária. Código futuro sob MIT. Dados de participantes nunca entram neste repositório sem consentimento explícito e anonimização.
+
+Texts and prompts under CC BY 4.0 unless stated otherwise. Future code under MIT. Participant data never enters this repository without explicit consent and anonymization.
