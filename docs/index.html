@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="O que a gente aprende ao trabalhar com IA, e o que passa a depender dela? Experimente o Prompt Espelho na IA que você já usa.">
+<meta name="theme-color" content="#f8f6ef">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Human-AI Coevolution Lab | O que você aprendeu com a IA?">
+<meta property="og:description" content="Experimente o Prompt Espelho na IA que você já usa. Leia o que volta, questione e fique com o resultado.">
+<title>Human-AI Coevolution Lab | Prompt Espelho</title>
+<style>
+:root{color-scheme:light;--paper:#f8f6ef;--ink:#211f1b;--muted:#514f47;--line:#cecabc;--forest:#153d33;--deep:#102b24;--beam:#dcf486;--light:#e7eddf;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--display:Georgia,'Times New Roman',serif;--san:system-ui,sans-serif}
+[hidden]{display:none!important}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--san)}a{color:inherit;text-underline-offset:.24em}a:hover{text-decoration-thickness:2px}button{font:inherit}a:focus-visible,button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #2a714e;outline-offset:4px}.instrument a:focus-visible,.instrument button:focus-visible,.instrument textarea:focus-visible,.instrument summary:focus-visible{outline-color:var(--beam)}.wrap{width:min(1200px,calc(100% - 112px));margin-inline:auto}.kicker,.micro,.tag{font:600 .72rem/1.4 var(--mono);letter-spacing:.105em;text-transform:uppercase}.skip{position:absolute;left:1rem;top:-5rem;padding:1rem;background:white;z-index:4}.skip:focus{top:1rem}
+.sitehead{border-bottom:1px solid var(--line)}.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:75px}.brand{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:710;letter-spacing:-.025em;line-height:1.25}.mark{flex:none;width:27px;height:27px}.top nav{display:flex;gap:clamp(16px,3vw,38px);align-items:center;font-size:.88rem;font-weight:650}.top nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.top nav a:hover{text-decoration:underline}.hero{display:grid;grid-template-columns:1.19fr 1fr;gap:clamp(25px,6vw,86px);align-items:center;padding:clamp(48px,7vw,102px) 0 clamp(52px,6vw,90px)}.kicker{display:flex;align-items:center;gap:.7rem;margin:0 0 1rem;color:var(--forest)}.dot{width:8px;height:8px;background:currentColor;border-radius:50%;display:inline-block;flex:none}.hero h1{font:400 clamp(3.15rem,6.15vw,6rem)/.97 var(--display);letter-spacing:-.062em;margin:0;max-width:710px}.hero h1 em{display:block;color:var(--forest);font-weight:400}.lead{font-size:clamp(1.02rem,1.4vw,1.19rem);line-height:1.6;max-width:48ch;margin:1.4rem 0 1.55rem;color:var(--muted)}.cta{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;text-decoration:none;border:1px solid transparent;border-radius:3px;min-height:50px;padding:.7rem 1.05rem;background:var(--forest);color:#fff;font-weight:710;cursor:pointer;line-height:1.25}.cta:hover{background:#0b2b21}.cta svg{width:18px;height:18px;flex:none}.note{color:var(--muted);font-size:.87rem;margin:.75rem 0 0}.field{margin:0;min-width:0;align-self:center}.plate{overflow:hidden;background:var(--light);border:1px solid #b0bdae;border-radius:3px;padding:.9rem .95rem .45rem}.plate-top{display:flex;justify-content:space-between;gap:.55rem;color:#375348;border-bottom:1px solid #b7c5b7;padding:0 0 .68rem}.plate svg{display:block;width:100%;height:auto}.plate .micro{font-size:.63rem}.field figcaption{display:flex;justify-content:space-between;gap:.75rem;margin-top:.55rem;font-size:.74rem;color:#4f594e}
+.signal{border-block:1px solid var(--line);padding:1.65rem 0 1.8rem}.signal-inner{display:grid;grid-template-columns:1fr 2.1fr;align-items:baseline;gap:1.2rem}.signal .kicker{margin:0}.signal p{font:400 clamp(1.27rem,2.3vw,1.85rem)/1.27 var(--display);margin:0;max-width:34ch;letter-spacing:-.027em}
+.instrument{margin:clamp(44px,7vw,90px) 0;background:var(--deep);color:#f9f7ee;border-radius:4px;padding:clamp(22px,5vw,64px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,65px);scroll-margin-top:1.1rem}.instrument .kicker{color:#d0e88a;margin-bottom:.85rem}.instrument h2,.why h2{font:400 clamp(2.35rem,5vw,4.6rem)/1 var(--display);letter-spacing:-.055em;margin:0 0 1.15rem}.instrument .intro{max-width:37ch;margin:0 0 1.2rem;color:#e2e9dd}.steps{padding:0;margin:1.35rem 0 0;list-style:none;counter-reset:step}.steps li{counter-increment:step;display:grid;grid-template-columns:2rem 1fr;gap:.45rem;align-items:baseline;padding:.65rem 0;border-top:1px solid #496056;font-size:.96rem}.steps li:before{content:'0' counter(step);font:600 .7rem/1.5 var(--mono);letter-spacing:.07em;color:#d9ee9e}.prompt{align-self:start;min-width:0;border:1px solid #456158;background:#193a31;border-radius:3px;padding:clamp(15px,3vw,28px);scroll-margin-top:1.1rem}.prompt-top{display:flex;justify-content:space-between;gap:.65rem;border-bottom:1px solid #5a7267;padding-bottom:.85rem;color:#d1dfd6}.prompt-top .micro{font-size:.65rem}.prompt blockquote{font:400 clamp(1.19rem,2.25vw,1.63rem)/1.2 var(--display);letter-spacing:-.015em;margin:1rem 0;color:#f9f7ee}.copyrow{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem .9rem;margin:.95rem 0 0}.copyrow .cta{background:var(--beam);color:#16291c}.copyrow .cta:hover{background:#f1ffaf}.status{font-size:.87rem;color:#efffb5;margin:0}.prompt summary{min-height:44px;display:list-item;cursor:pointer;padding:.65rem 0;font-size:.89rem;text-underline-offset:.24em;color:#f2f7ed}.prompt summary:hover{text-decoration:underline}.prompt textarea{resize:vertical;display:block;width:100%;height:16em;padding:.65rem;background:#f8f6ef;color:var(--ink);border:0;border-radius:2px;font:400 .91rem/1.6 var(--san);margin-bottom:.6rem}.privacy{border-top:1px solid #5a7267;padding-top:.75rem;margin:.45rem 0 0;color:#d7e5da;font-size:.83rem;line-height:1.5}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,7vw,96px);padding-bottom:clamp(45px,7vw,95px)}.why h2{font-size:clamp(2.2rem,4.8vw,4.2rem);max-width:13ch}.why-copy{max-width:54ch}.why p{margin:0 0 1em;color:var(--muted)}.why .kicker{color:var(--forest)}.ref-links{display:flex;flex-wrap:wrap;gap:0 1.3em;padding-top:.35rem;font-size:.91rem;font-weight:680;color:var(--forest)}.ref-links a,.foot a{min-height:44px;display:inline-flex;align-items:center}.footer{border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding-block:.8rem 1rem;color:var(--muted);font-size:.82rem}.foot strong{color:var(--ink);font-weight:650}
+@media(max-width:950px){.wrap{width:calc(100% - 64px)}.hero{gap:2rem}}@media(max-width:730px){.wrap{width:calc(100% - 40px)}.top{min-height:64px}.top nav .optional{display:none}.brand{font-size:.9rem}.hero{grid-template-columns:1fr;padding-top:2.65rem;gap:1.95rem}.hero h1{font-size:clamp(2.95rem,10.8vw,4.5rem)}.lead{margin:1rem 0 1.2rem}.field{max-width:520px}.plate{padding:.7rem .7rem .3rem}.signal-inner,.instrument,.why{grid-template-columns:1fr}.signal-inner{gap:.55rem}.why h2{margin-bottom:0}.foot{align-items:flex-start;flex-direction:column;gap:0}}@media(max-width:360px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:2.85rem}.brand{max-width:170px}.instrument{padding:17px}.field figcaption{font-size:.67rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="sitehead"><div class="wrap top">
+<a href="#top" class="brand"><svg class="mark" aria-hidden="true" viewBox="0 0 30 30" fill="none"><circle cx="11" cy="15" r="9" stroke="#153d33" stroke-width="1.7"/><circle cx="19" cy="15" r="9" stroke="#153d33" stroke-width="1.7"/><path d="M15 10v10m-5-5h10" stroke="#153d33" stroke-width="1.4"/></svg><span>Human-AI<br>Coevolution Lab</span></a>
+<nav aria-label="Navegação principal"><a href="#espelho">Prompt Espelho</a><a class="optional" href="#pesquisa">A pesquisa</a></nav>
+</div></header>
+<main id="conteudo">
+<div class="wrap hero">
+<div><p class="kicker"><span class="dot"></span> Estudo público · Humanos e IA</p>
+<h1>O que você aprendeu <em>com a IA?</em></h1>
+<p class="lead">Tem coisa que a IA faz por você. E tem coisa que você aprende a fazer com ela. Como saber a diferença?</p>
+<a class="cta" href="#espelho">Experimentar o Prompt Espelho <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></a>
+<p class="note">Use a IA que você já usa. O resultado fica com você.</p></div>
+<figure class="field" aria-label="Ilustração conceitual do espelho"><div class="plate"><div class="plate-top"><span class="micro">Experimento 00</span><span class="micro">O espelho / Fig. 01</span></div>
+<svg viewBox="0 0 480 342" aria-hidden="true"><defs><pattern id="grid" patternUnits="userSpaceOnUse" width="18" height="18"><path d="M18 0H0v18" fill="none" stroke="#9fb4a5" stroke-width=".55" opacity=".65"/></pattern><radialGradient id="bloom"><stop stop-color="#e8f9ae"/><stop offset="1" stop-color="#e7eddf" stop-opacity="0"/></radialGradient></defs><rect x="15" y="22" width="450" height="288" fill="url(#grid)"/><circle cx="240" cy="164" r="152" fill="url(#bloom)"/><path d="M240 24v278M22 164h436" stroke="#5c796d" stroke-dasharray="3 5" stroke-width=".85" opacity=".75"/><g fill="none" stroke="#275346" stroke-width="1.05"><ellipse cx="240" cy="164" rx="156" ry="83" transform="rotate(-29 240 164)"/><ellipse cx="240" cy="164" rx="156" ry="83" transform="rotate(29 240 164)"/><ellipse cx="240" cy="164" rx="155" ry="58" transform="rotate(-29 240 164)" opacity=".6"/><ellipse cx="240" cy="164" rx="155" ry="58" transform="rotate(29 240 164)" opacity=".6"/><ellipse cx="240" cy="164" rx="105" ry="105" stroke-dasharray="2 6" opacity=".68"/><ellipse cx="240" cy="164" rx="121" ry="27" transform="rotate(-29 240 164)" opacity=".56"/><ellipse cx="240" cy="164" rx="121" ry="27" transform="rotate(29 240 164)" opacity=".56"/></g><circle cx="240" cy="164" r="15" fill="#dcf486" stroke="#275346"/><circle cx="240" cy="164" r="3.2" fill="#275346"/><circle cx="103" cy="144" r="4" fill="#275346"/><circle cx="378" cy="144" r="4" fill="#275346"/><path d="M103 144V96H67m311 48v-48h36" fill="none" stroke="#275346" stroke-width=".85"/><g fill="#315345" font-family="monospace" font-size="12" letter-spacing="1.1"><text x="25" y="89">VOCÊ</text><text x="426" y="89">IA</text><text x="240" y="321" text-anchor="middle" font-size="10">O QUE ACONTECE ENTRE OS DOIS?</text></g><g fill="none" stroke="#729183"><path d="M15 32V22h10m430 0h10v10M15 300v10h10m430 0h10v-10"/></g></svg>
+</div><figcaption><span>Interação, aprendizagem e dependência</span><span>Ilustração conceitual</span></figcaption></figure>
+</div>
+<aside class="signal"><div class="wrap signal-inner"><div class="kicker"><span class="dot"></span> A pergunta do laboratório</div><p>Do que a gente se torna capaz com a IA que talvez não aprendesse a fazer sozinho?</p></div></aside>
+<div class="wrap">
+<section class="instrument" id="espelho" aria-labelledby="titulo-espelho">
+<div><p class="kicker"><span class="dot"></span> Fase 0 · Teste por conta própria</p><h2 id="titulo-espelho">Prompt Espelho</h2><p class="intro">Peça à sua IA um mapa do que você aprendeu, do que passou a fazer sem ela e do que ainda depende dela. Depois, conteste a leitura.</p>
+<ol class="steps"><li>Copie o prompt.</li><li>Cole na IA que você mais usa, numa conversa em que ela já te conhece, se tiver.</li><li>Leia o mapa. Onde ela acertou? Onde viajou? O que ficou de fora?</li></ol></div>
+<div class="prompt"><div class="prompt-top"><span class="micro">Instrumento 00</span><span class="micro">Original · PT-BR</span></div><blockquote>“Não quero elogio nem resumo bonito. Quero evidência.”</blockquote>
+<div class="copyrow"><button class="cta" id="copy" hidden type="button"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55"><rect x="6" y="6" width="10" height="11" rx="1"/><path d="M13 4V3H3v11h1"/></svg>Copiar o prompt</button><p id="status" class="status" role="status"></p></div>
+<details id="prompt-details"><summary>Ler o prompt na íntegra</summary><textarea aria-label="Texto completo do Prompt Espelho" id="prompt-text" readonly spellcheck="false">Você vai me ajudar a reconstruir minha trajetória de desenvolvimento de capacidades na nossa interação. Não quero elogio nem resumo bonito. Quero evidência, com honestidade sobre o que você sabe, o que está inferindo e o que não tem como saber.
+
+Primeiro, preencha este cabeçalho com o que você sabe:
+
+- Modelo: (seu nome e versão, se souber)
+- Empresa:
+- Data de hoje:
+- Nome do usuário: (só se eu já tiver te dito; se não souber, escreva "não informado")
+- Há quanto tempo interagimos, aproximadamente:
+- Sobre o que mais conversamos:
+
+Depois, responda as seções abaixo. Em cada afirmação, marque a confiança: [observado] se você viu acontecer nas nossas conversas, [inferido] se é sua interpretação, [hipótese] se é possibilidade a testar. Se não tiver evidência, diga que não tem. Não invente episódio.
+
+## 1. Trajetórias de capacidade
+
+Liste de 3 a 5 coisas que eu passei a conseguir fazer, ou passei a fazer de outro jeito, ao longo da nossa interação. Para cada uma:
+
+- Ponto de partida: o que eu sabia ou fazia antes.
+- Ativação: que problema ou pergunta desencadeou a mudança.
+- O que você contribuiu e o que eu contribuí, separado.
+- O que eu contestei, corrigi ou rejeitei das suas respostas.
+- Resultado concreto: artefato, decisão, projeto, texto, código, negócio.
+- Repetições: usei isso de novo depois?
+- Transferência: apliquei em outro domínio ou problema?
+- Autonomia: hoje eu faço isso sem você? O que ainda depende de você?
+
+## 2. Capacidades latentes
+
+Olhando meu jeito de raciocinar, decidir, improvisar e resolver problema nas nossas conversas, que competências transferíveis aparecem que eu talvez nunca tenha reconhecido formalmente? Para cada uma: a evidência que você viu, onde ela poderia ser aplicada fora do contexto original, e um teste pequeno que provaria se ela existe de verdade.
+
+## 3. Aprendizagem versus dependência
+
+Seja brutalmente honesto. Onde nossa interação me deixou mais capaz de verdade? E onde ela pode ter me deixado mais dependente, resolvendo por mim o que eu deveria aprender a resolver? Dê exemplos dos dois lados.
+
+## 4. Conexões que eu não percebi
+
+Que conexões existem entre áreas diferentes da minha vida e do meu trabalho que eu talvez não tenha percebido? Experiência antiga que serve pra problema novo, método de um domínio que resolve outro, combinação de repertórios que abre uma possibilidade que eu nunca considerei.
+
+## 5. Meu mapa em uma página
+
+Resuma tudo num mapa curto: minhas capacidades demonstradas, minhas capacidades prováveis, minhas dependências, e os três próximos experimentos que mais me desenvolveriam, cada um pequeno o bastante pra fazer esta semana.
+
+## 6. Sua vez de me perguntar
+
+Termine me fazendo três perguntas cuja resposta mudaria sua reconstrução. E me peça minha opinião: onde você acertou, onde errou feio, e o que faltou que só eu sei.</textarea></details>
+<p class="privacy">Esta página não recebe sua resposta e não pede histórico. Ao colar, o teste roda na sua própria IA, sob as regras da sua conta.</p></div>
+</section>
+<section class="why" id="pesquisa" aria-labelledby="titulo-pesquisa">
+<div><p class="kicker"><span class="dot"></span> Por trás do teste</p><h2 id="titulo-pesquisa">A experiência é o ponto de partida.</h2></div>
+<div class="why-copy"><p>É a ideia de <strong>Living Research</strong>: em vez de começar por um questionário, você experimenta e avalia a leitura da IA. O que ela não viu ou interpretou mal também faz parte da pergunta.</p><p>O Espelho é um primeiro exercício, não um diagnóstico nem uma prova de aprendizagem. O protocolo está em construção e as hipóteses ainda não foram validadas.</p><div class="ref-links"><a href="https://github.com/viniburilux/human-ai-coevolution-lab/blob/main/docs/living-research.md">Living Research ↗</a>
+<a href="https://github.com/viniburilux/human-ai-coevolution-lab/blob/main/docs/protocolo-v1.md">Protocolo de pesquisa ↗</a>
+<a href="https://github.com/viniburilux/human-ai-coevolution-lab/blob/main/prompts/00-prompt-espelho.md">Fonte do prompt ↗</a></div></div>
+</section></div>
+</main>
+<footer class="footer"><div class="wrap foot"><span><strong>Human-AI Coevolution Lab</strong> · Prompt: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span><a href="https://github.com/viniburilux/human-ai-coevolution-lab">Repositório no GitHub ↗</a></div></footer>
+<script>
+(() => {
+ const button=document.getElementById('copy'), text=document.getElementById('prompt-text'), details=document.getElementById('prompt-details'), status=document.getElementById('status');
+ button.hidden=false;
+ button.addEventListener('click',async () => {
+  try {
+   await navigator.clipboard.writeText(text.value);
+   status.textContent='Copiado. Agora cole na sua IA.';
+  } catch (_) {
+   details.open=true;
+   text.focus();
+   text.select();
+   text.setSelectionRange(0,text.value.length);
+   status.textContent='Texto selecionado. Use o comando de copiar do seu aparelho.';
+  }
+ });
+})();
+</script>
+</body>
+</html>

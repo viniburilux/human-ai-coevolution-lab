@@ -1,0 +1,3 @@
+# Publish the landing page, not the working Markdown documents.
+exclude:
+  - "*.md"
