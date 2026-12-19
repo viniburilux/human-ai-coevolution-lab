@@ -58,7 +58,7 @@ Você lê o que volta.
 Você concorda, discorda e corrige.
 Você conta o que a leitura não viu.
 
-Nesse movimento você é três coisas ao mesmo tempo: quem opera, quem é observado e quem observa. É o coração do [Living Research](living-research.md), sem precisar decorar teoria pra participar.
+Nesse movimento você é três coisas ao mesmo tempo: quem opera, quem é observado e quem observa. É o coração do [Living Research](living-research.html), sem precisar decorar teoria pra participar.
 
 E tem um detalhe que muda tudo: a tua correção é dado.
 Quando a IA te descreve errado e você aponta onde, a gente aprende sobre você, sobre a IA e sobre o limite do instrumento. Discordar aqui não atrapalha a pesquisa. Discordar aqui é a pesquisa funcionando.
@@ -69,7 +69,7 @@ Não precisa ser pesquisador.
 Não precisa programar.
 Não precisa entregar teu histórico pra ninguém.
 
-Pega o [Prompt Espelho](../prompts/00-prompt-espelho.md).
+Pega o [Prompt Espelho](prompt-espelho.html).
 Cola na IA que você mais usa.
 Em dois minutos ela devolve um mapa do que percebe das tuas capacidades, com o que é observação, o que é inferência e o que é só hipótese.
 
@@ -83,10 +83,10 @@ Talvez seja o que a gente pode se tornar capaz de fazer com ela.
 
 Bora descobrir junto?
 
-[English version](why-this-matters.md) · [Fases do laboratório](fases.md) · [Living Research](living-research.md)
+[English version](why-this-matters.html) · [Fases do laboratório](fases.html) · [Living Research](living-research.html)
 
 ## Como participar, em dois passos
 
-**Passo 1: [Rodar o Prompt Espelho](../prompts/00-prompt-espelho.md)** na IA que você já usa. O resultado nasce seu.
+**Passo 1: [Rodar o Prompt Espelho](prompt-espelho.html)** na IA que você já usa. O resultado nasce seu.
 
-**Passo 2: [Enviar meu resultado](formulario.md)**, se quiser contribuir. É o envio, com consentimento que você escolhe, que vira registro de pesquisa. Sem envio, nada chega ao laboratório.
+**Passo 2: [Enviar meu resultado](formulario.html)**, se quiser contribuir. É o envio, com consentimento que você escolhe, que vira registro de pesquisa. Sem envio, nada chega ao laboratório.

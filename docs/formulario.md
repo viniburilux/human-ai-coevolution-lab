@@ -2,11 +2,11 @@
 
 **Quem responde a pesquisa é você, não a sua IA.** A IA só roda o Prompt Espelho. Depois você lê o resultado e, se quiser contribuir, responde você mesmo ao formulário ou à jornada, contando o que aconteceu. Não peça para a IA preencher o questionário por você. Sem envio, nada chega ao laboratório e o resultado é só seu.
 
-O desenho completo do instrumento, com todas as perguntas prontas para colar, está em [formulario-revisao.md](formulario-revisao.md). Esta página resume o fluxo público e o estado da coleta.
+O desenho completo do instrumento, com todas as perguntas prontas para colar, está em documento interno de revisão no repositório. Esta página resume o fluxo público e o estado da coleta.
 
 ## O fluxo em três passos
 
-**Passo 1, com a sua IA.** Copie o [Prompt Espelho](../prompts/00-prompt-espelho.md) ou copie direto na página do Lab e cole na IA que você já usa. Só essa parte é com ela.
+**Passo 1, com a sua IA.** Copie o [Prompt Espelho](prompt-espelho.html) ou copie direto na página do Lab e cole na IA que você já usa. Só essa parte é com ela.
 
 **Passo 2, leitura sua.** Leia o mapa que ela devolver. O resultado nasce seu, na sua conta, sob as regras dela. Nesta versão piloto, os quatro indicadores de antes e depois são retrospectivos, respondidos no formulário depois da leitura. Eles não substituem uma medida feita antes de rodar o prompt.
 
@@ -23,7 +23,7 @@ Coleta piloto aberta em 19/12/2026, em português e inglês. Experimente o Promp
 - Pesquisa em português: [Enviar meu resultado](https://docs.google.com/forms/d/e/1FAIpQLScaylGIyeT3hJ1t1V_cb_5GPR8355Kh1HtIXu9qecKKhMriQw/viewform)
 - Pesquisa em inglês: [Submit my result](https://docs.google.com/forms/d/e/1FAIpQLScSZJmuBhk9slVwmPcmapxed5RJBIAdC7CKmQ6M0XvrlAtBWQ/viewform)
 
-Os dois caminhos vão para a mesma coleta oficial. Escolha só um.
+Os dois caminhos vão para a mesma coleta oficial. Escolha só um. O formulário inclui um marcador de origem, jornada interativa ou formulário direto, para compararmos os caminhos sem identificar a pessoa.
 - Contato opcional em português, separado da pesquisa: [Quer receber os resultados do Lab?](https://docs.google.com/forms/d/e/1FAIpQLScBAUEUE0M1iA3zJL6XI_Ep3h8Oo9zhvcGwTmIB8qV9a1m60A/viewform)
 - Contato opcional em inglês, separado da pesquisa: [Want to receive the Lab results?](https://docs.google.com/forms/d/e/1FAIpQLScQuAm5Tmx0Qa7tENF2ny1asWhuAVtMmbCj4U1JV76d46gTRQ/viewform)
 

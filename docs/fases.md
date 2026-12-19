@@ -6,7 +6,7 @@ A ideia central, aprendida na prática: o prompt faz o trabalho pesado. A pessoa
 
 ## Fase 0: prompt espelho
 
-**O que a pessoa faz:** copia [o prompt espelho](../prompts/00-prompt-espelho.md), cola na IA que mais usa, lê o mapa que volta, opina onde acertou e onde errou, e devolve o resultado se quiser.
+**O que a pessoa faz:** copia [o prompt espelho](prompt-espelho.html), cola na IA que mais usa, lê o mapa que volta, opina onde acertou e onde errou, e devolve o resultado se quiser.
 
 **O que ela ganha:** um mapa das próprias capacidades reconstruído a partir do que a IA dela já sabe dela. Trajetórias, capacidades latentes, transferências que ela nem tinha percebido, onde aprendeu e onde só dependeu. É uma experiência, não um questionário.
 
@@ -16,7 +16,7 @@ A ideia central, aprendida na prática: o prompt faz o trabalho pesado. A pessoa
 
 ## Fase 1: comparação entre IAs
 
-**O que a pessoa faz:** roda o mesmo prompt espelho numa segunda IA e depois o [prompt de comparação](../prompts/00b-prompt-comparacao.md).
+**O que a pessoa faz:** roda o mesmo prompt espelho numa segunda IA e depois o [prompt de comparação](prompt-espelho.html).
 
 **O que ela ganha:** ver como duas IAs enxergam a mesma pessoa de jeitos diferentes. Onde concordam, onde divergem, o que cada uma sabe que a outra não sabe.
 
@@ -26,7 +26,7 @@ A ideia central, aprendida na prática: o prompt faz o trabalho pesado. A pessoa
 
 ## Fase 2: intervenção guiada
 
-O protocolo v1 original, agora como fase avançada pra quem quer ir fundo. Baseline sem IA, prompt experimental por mecanismo, transferência, retenção em T0 a T3, grupos comparáveis. Ver [protocolo v1](protocolo-v1.md) e a [tabela de problemas prontos](../desafios/00-tabela-de-problemas.md).
+O protocolo v1 original, agora como fase avançada pra quem quer ir fundo. Baseline sem IA, prompt experimental por mecanismo, transferência, retenção em T0 a T3, grupos comparáveis. Ver [protocolo v1](protocolo.html) e a [tabela de problemas prontos](protocolo.html).
 
 **O que ela ganha:** descobrir, com medida, se a interação deixa ela mais capaz ou mais dependente.
 

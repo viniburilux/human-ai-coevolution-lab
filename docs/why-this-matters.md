@@ -58,7 +58,7 @@ You read what comes back.
 You agree, disagree, and correct it.
 You say what the reading missed.
 
-In that movement you are three things at once: the operator, the observed, and the observer. That is the heart of [Living Research](living-research.md), with no theory to memorize before joining.
+In that movement you are three things at once: the operator, the observed, and the observer. That is the heart of [Living Research](living-research.html), with no theory to memorize before joining.
 
 And one detail changes everything: your correction is data.
 When the AI describes you wrong and you point to where, we learn about you, about the AI, and about the limits of the instrument. Disagreeing here does not disturb the research. Disagreeing here is the research working.
@@ -69,7 +69,7 @@ You do not need to be a researcher.
 You do not need to code.
 You do not need to hand your history to anyone.
 
-Take the [Mirror Prompt](../prompts/00-prompt-espelho.md).
+Take the [Mirror Prompt](prompt-espelho.html).
 Paste it into the AI you use most.
 In two minutes it returns a map of the capacities it perceives in you, marked as observation, inference, or hypothesis.
 
@@ -83,10 +83,10 @@ Maybe it is what we can become capable of doing with it.
 
 Shall we find out together?
 
-[Versão em português](por-que-isso-importa.md) · [Lab phases](fases.md) · [Living Research](living-research.md)
+[Versão em português](por-que-isso-importa.html) · [Lab phases](fases.html) · [Living Research](living-research.html)
 
 ## How to take part, in two steps
 
-**Step 1: [Run the Mirror Prompt](../prompts/00-prompt-espelho.md)** in the AI you already use. The result is yours first.
+**Step 1: [Run the Mirror Prompt](prompt-espelho.html)** in the AI you already use. The result is yours first.
 
-**Step 2: [Send my result](formulario.md)**, if you want to contribute. Sending it, with consent you choose, is what becomes a research record. Without sending, nothing reaches the lab.
+**Step 2: [Send my result](formulario.html)**, if you want to contribute. Sending it, with consent you choose, is what becomes a research record. Without sending, nothing reaches the lab.
