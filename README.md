@@ -42,7 +42,9 @@ O laboratório evolui em [fases](docs/fases.md). Comece pela mais leve:
 
 **Passo 1, rodar o Prompt Espelho.** Copie o [prompt espelho](prompts/00-prompt-espelho.md), cole na IA que você mais usa e receba um mapa das suas capacidades. Dois minutos. O resultado nasce seu. Opine onde ela acertou e onde errou.
 
-**Passo 2, enviar meu resultado, se quiser contribuir.** Rodar é só a primeira etapa. Pra virar registro de pesquisa, envie o resultado pelo [formulário de pesquisa](docs/formulario.md), escolhendo o consentimento: uso anônimo, exemplo nomeado ou contato para próximas fases. Sem envio, nada chega ao laboratório.
+**Passo 2, enviar meu resultado, se quiser contribuir.** Rodar é só a primeira etapa. Pra virar registro de pesquisa, envie o resultado pelo formulário piloto, com consentimento para uso em pesquisa e resultados agregados: [português](https://docs.google.com/forms/d/e/1FAIpQLScaylGIyeT3hJ1t1V_cb_5GPR8355Kh1HtIXu9qecKKhMriQw/viewform) · [English](https://docs.google.com/forms/d/e/1FAIpQLScSZJmuBhk9slVwmPcmapxed5RJBIAdC7CKmQ6M0XvrlAtBWQ/viewform). Contato para receber resultados é separado e opcional: [português](https://docs.google.com/forms/d/e/1FAIpQLScBAUEUE0M1iA3zJL6XI_Ep3h8Oo9zhvcGwTmIB8qV9a1m60A/viewform) · [English](https://docs.google.com/forms/d/e/1FAIpQLScQuAm5Tmx0Qa7tENF2ny1asWhuAVtMmbCj4U1JV76d46gTRQ/viewform). Sem envio, nada chega ao laboratório. Detalhes, privacidade e retirada em [docs/formulario.md](docs/formulario.md).
+
+**Step 2, submit my result if you want to contribute.** Running the prompt is only step 1. To become a research record, submit through the pilot questionnaire: [English](https://docs.google.com/forms/d/e/1FAIpQLScSZJmuBhk9slVwmPcmapxed5RJBIAdC7CKmQ6M0XvrlAtBWQ/viewform) · [Portuguese](https://docs.google.com/forms/d/e/1FAIpQLScaylGIyeT3hJ1t1V_cb_5GPR8355Kh1HtIXu9qecKKhMriQw/viewform).
 
 **Fase 1, comparação entre IAs.** Rode o mesmo prompt numa segunda IA e compare os espelhos com o [prompt de comparação](prompts/00b-prompt-comparacao.md).
 
@@ -52,9 +54,9 @@ Fases 3 e 4, longitudinal com histórico e co-criação em comunidade, estão de
 
 ## Status honesto / Honest status
 
-Protocolo v1 em construção. Piloto com 20 a 30 participantes em preparação. Hipóteses ainda não validadas. Este repositório nasce para que o processo seja público, criticável e reproduzível desde o início.
+Protocolo v1 em construção. Piloto aberto em 19/12/2026 para testar o instrumento com as primeiras pessoas. Hipóteses ainda não validadas. Não afirmamos aprovação ética formal nesta fase exploratória. Este repositório nasce para que o processo seja público, criticável e reproduzível desde o início.
 
-Protocol v1 under construction. Pilot with 20 to 30 participants in preparation. Hypotheses not yet validated. This repository exists so the process is public, criticizable, and reproducible from the start.
+Protocol v1 under construction. Pilot opened on 2026-12-19 to test the instrument with the first participants. Hypotheses not yet validated. We do not claim formal ethics approval for this exploratory phase. This repository exists so the process is public, criticizable, and reproducible from the start.
 
 Este laboratório foi construído por múltiplas IAs trabalhando com um humano, testando os próprios instrumentos. Isso é característica e dado do experimento, não prova de que ele funciona. Quem propõe constrói sistemas e pesquisa de forma independente, com aceites internacionais e dezenas de repositórios: evidência de execução, separada da prova da hipótese.
 
