@@ -14,10 +14,16 @@ O desenho completo do instrumento, com todas as perguntas prontas para colar, es
 
 ## Onde enviar: piloto aberto
 
-Coleta piloto aberta em 19/12/2026, em português e inglês. Experimente o Prompt Espelho na [página em português](https://viniburilux.github.io/human-ai-coevolution-lab/) ou na [página em inglês](https://viniburilux.github.io/human-ai-coevolution-lab/en.html), depois envie se quiser:
+Coleta piloto aberta em 19/12/2026, em português e inglês. Experimente o Prompt Espelho na [página em português](https://viniburilux.github.io/human-ai-coevolution-lab/) ou na [página em inglês](https://viniburilux.github.io/human-ai-coevolution-lab/en.html), leia o resultado e depois responda você mesmo, escolhendo um dos dois caminhos:
 
+**Opção A: responder na página, pela jornada interativa** (uma pergunta por tela, em português por enquanto; no fim abre o formulário oficial já preenchido para revisar e enviar):
+[Jornada interativa](https://viniburilux.github.io/human-ai-coevolution-lab/jornada.html)
+
+**Opção B: responder pelo formulário direto:**
 - Pesquisa em português: [Enviar meu resultado](https://docs.google.com/forms/d/e/1FAIpQLScaylGIyeT3hJ1t1V_cb_5GPR8355Kh1HtIXu9qecKKhMriQw/viewform)
 - Pesquisa em inglês: [Submit my result](https://docs.google.com/forms/d/e/1FAIpQLScSZJmuBhk9slVwmPcmapxed5RJBIAdC7CKmQ6M0XvrlAtBWQ/viewform)
+
+Os dois caminhos vão para a mesma coleta oficial. Escolha só um.
 - Contato opcional em português, separado da pesquisa: [Quer receber os resultados do Lab?](https://docs.google.com/forms/d/e/1FAIpQLScBAUEUE0M1iA3zJL6XI_Ep3h8Oo9zhvcGwTmIB8qV9a1m60A/viewform)
 - Contato opcional em inglês, separado da pesquisa: [Want to receive the Lab results?](https://docs.google.com/forms/d/e/1FAIpQLScQuAm5Tmx0Qa7tENF2ny1asWhuAVtMmbCj4U1JV76d46gTRQ/viewform)
 
