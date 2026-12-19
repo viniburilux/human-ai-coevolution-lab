@@ -1,14 +1,16 @@
 # Formulário de pesquisa: enviar meu resultado
 
-Rodar o Prompt Espelho é a etapa 1. Enviar o resultado é a etapa 2, opcional e com consentimento. Sem envio, nada chega ao laboratório e o resultado é só seu.
+**Quem responde a pesquisa é você, não a sua IA.** A IA só roda o Prompt Espelho. Depois você lê o resultado e, se quiser contribuir, responde você mesmo ao formulário ou à jornada, contando o que aconteceu. Não peça para a IA preencher o questionário por você. Sem envio, nada chega ao laboratório e o resultado é só seu.
 
 O desenho completo do instrumento, com todas as perguntas prontas para colar, está em [formulario-revisao.md](formulario-revisao.md). Esta página resume o fluxo público e o estado da coleta.
 
-## O fluxo em dois passos
+## O fluxo em três passos
 
-**Passo 1, rodar.** Copie o [Prompt Espelho](../prompts/00-prompt-espelho.md) ou copie direto na página do Lab, cole na IA que você já usa e leia o mapa. O resultado nasce seu, na sua conta, sob as regras dela. Nesta versão piloto, os quatro indicadores de antes e depois são retrospectivos, respondidos no formulário depois da leitura. Eles não substituem uma medida feita antes de rodar o prompt.
+**Passo 1, com a sua IA.** Copie o [Prompt Espelho](../prompts/00-prompt-espelho.md) ou copie direto na página do Lab e cole na IA que você já usa. Só essa parte é com ela.
 
-**Passo 2, contribuir, se quiser.** Envie o resultado pelo formulário de pesquisa, com consentimento para uso em pesquisa e resultados agregados. É esse envio que vira registro de pesquisa. Sem ele, a gente não tem como estudar o que aconteceu.
+**Passo 2, leitura sua.** Leia o mapa que ela devolver. O resultado nasce seu, na sua conta, sob as regras dela. Nesta versão piloto, os quatro indicadores de antes e depois são retrospectivos, respondidos no formulário depois da leitura. Eles não substituem uma medida feita antes de rodar o prompt.
+
+**Passo 3, você responde, se quiser contribuir.** Responda você mesmo ao formulário de pesquisa ou à jornada, contando o que aconteceu, com consentimento para uso em pesquisa e resultados agregados. É esse envio que vira registro de pesquisa. Sem ele, a gente não tem como estudar o que aconteceu.
 
 ## Onde enviar: piloto aberto
 
