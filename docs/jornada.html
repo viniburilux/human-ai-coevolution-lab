@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Jornada interativa beta do Human-AI Coevolution Lab. Rode o Prompt Espelho, responda uma pergunta por tela e exporte seu resultado.">
+<meta name="description" content="Jornada interativa beta do Human-AI Coevolution Lab. Rode o Prompt Espelho, responda uma pergunta por tela e revise o envio já preenchido no formulário oficial.">
 <title>Jornada interativa beta | Human-AI Coevolution Lab</title>
 <style>
 :root{--paper:#f8f6ef;--ink:#211f1b;--muted:#514f47;--line:#cecabc;--forest:#153d33;--deep:#102b24;--beam:#dcf486;--light:#e7eddf}
@@ -22,7 +22,7 @@ pre{white-space:pre-wrap;background:var(--deep);color:#f9f7ee;padding:18px;borde
 </style></head><body><main class="wrap">
 <div class="top"><a class="brand" href="./">Human-AI Coevolution Lab</a><a href="https://docs.google.com/forms/d/e/1FAIpQLScaylGIyeT3hJ1t1V_cb_5GPR8355Kh1HtIXu9qecKKhMriQw/viewform">Formulário convencional</a></div>
 <p class="kicker">Jornada interativa · Beta · Piloto aberto</p><h1>Do espelho ao mapa.</h1>
-<p>Uma pergunta por tela. Suas respostas ficam neste navegador até você exportar ou enviar pelo formulário oficial. O formulário convencional continua sendo a coleta oficial nesta fase.</p>
+<p>Uma pergunta por tela. Suas respostas ficam neste navegador até o passo final, quando a jornada abre o formulário oficial já preenchido com elas para você revisar e clicar em Enviar. Nada é enviado antes disso, e nenhuma resposta precisa ser transcrita.</p>
 <div class="warn"><strong>Anonimato:</strong> não cole conversas inteiras, senhas, documentos, nomes, lugares ou detalhes que identifiquem você ou terceiros. Textos livres podem identificar pessoas mesmo sem nome. Em aparelho compartilhado, use o botão apagar no fim.</div>
 <section class="card" aria-live="polite">
 <div class="progress" aria-hidden="true"><div class="bar" id="bar"></div></div>
@@ -37,10 +37,35 @@ pre{white-space:pre-wrap;background:var(--deep);color:#f9f7ee;padding:18px;borde
 const PROMPT="Você vai me ajudar a reconstruir minha trajetória de desenvolvimento de capacidades na nossa interação. Não quero elogio nem resumo bonito. Quero evidência, com honestidade sobre o que você sabe, o que está inferindo e o que não tem como saber.\n\nPrimeiro, preencha este cabeçalho com o que você sabe:\n\n- Modelo: (seu nome e versão, se souber)\n- Empresa:\n- Data de hoje:\n- Nome do usuário: (só se eu já tiver te dito; se não souber, escreva \"não informado\")\n- Há quanto tempo interagimos, aproximadamente:\n- Sobre o que mais conversamos:\n\nDepois, responda as seções abaixo. Em cada afirmação, marque a confiança: [observado] se você viu acontecer nas nossas conversas, [inferido] se é sua interpretação, [hipótese] se é possibilidade a testar. Se não tiver evidência, diga que não tem. Não invente episódio.\n\n## 1. Trajetórias de capacidade\n\nListe de 3 a 5 coisas que eu passei a conseguir fazer, ou passei a fazer de outro jeito, ao longo da nossa interação. Para cada uma:\n\n- Ponto de partida: o que eu sabia ou fazia antes.\n- Ativação: que problema ou pergunta desencadeou a mudança.\n- O que você contribuiu e o que eu contribuí, separado.\n- O que eu contestei, corrigi ou rejeitei das suas respostas.\n- Resultado concreto: artefato, decisão, projeto, texto, código, negócio.\n- Repetições: usei isso de novo depois?\n- Transferência: apliquei em outro domínio ou problema?\n- Autonomia: hoje eu faço isso sem você? O que ainda depende de você?\n\n## 2. Capacidades latentes\n\nOlhando meu jeito de raciocinar, decidir, improvisar e resolver problema nas nossas conversas, que competências transferíveis aparecem que eu talvez nunca tenha reconhecido formalmente? Para cada uma: a evidência que você viu, onde ela poderia ser aplicada fora do contexto original, e um teste pequeno que provaria se ela existe de verdade.\n\n## 3. Aprendizagem versus dependência\n\nSeja brutalmente honesto. Onde nossa interação me deixou mais capaz de verdade? E onde ela pode ter me deixado mais dependente, resolvendo por mim o que eu deveria aprender a resolver? Dê exemplos dos dois lados.\n\n## 4. Conexões que eu não percebi\n\nQue conexões existem entre áreas diferentes da minha vida e do meu trabalho que eu talvez não tenha percebido? Experiência antiga que serve pra problema novo, método de um domínio que resolve outro, combinação de repertórios que abre uma possibilidade que eu nunca considerei.\n\n## 5. Meu mapa em uma página\n\nResuma tudo num mapa curto: minhas capacidades demonstradas, minhas capacidades prováveis, minhas dependências, e os três próximos experimentos que mais me desenvolveriam, cada um pequeno o bastante pra fazer esta semana.\n\n## 6. Sua vez de me perguntar\n\nTermine me fazendo três perguntas cuja resposta mudaria sua reconstrução. E me peça minha opinião: onde você acertou, onde errou feio, e o que faltou que só eu sei.";
 const FORM='https://docs.google.com/forms/d/e/1FAIpQLScaylGIyeT3hJ1t1V_cb_5GPR8355Kh1HtIXu9qecKKhMriQw/viewform';
 const CONTACT='https://docs.google.com/forms/d/e/1FAIpQLScBAUEUE0M1iA3zJL6XI_Ep3h8Oo9zhvcGwTmIB8qV9a1m60A/viewform';
+const CONSENT_VALUE='Li os avisos, autorizo o uso das minhas respostas na pesquisa e em resultados agregados e revisei o que compartilho para retirar dados que identifiquem alguém.';
+// Entry IDs do formulário oficial PT, conferidos contra a estrutura pública dele em 2026-12-19.
+// Se uma pergunta do formulário for recriada, o entry muda e este mapa precisa ser reconferido.
+const ENTRIES={ai:'1732643252',days:'908569999',date:'1471812130',excerpt:'1691248272',opinion:'1752678505',helped:'913894622',memory:'1098684451',repeated:'1565262991',repeatedExample:'1870288928',dependence:'1689389306',task:'1485246986',clarityBefore:'2009161081',clarityAfter:'977211999',confidenceBefore:'24405512',confidenceAfter:'2103374653',helpHarmBefore:'22782345',helpHarmAfter:'1898386563',errorBefore:'1580453075',errorAfter:'1735688215',newCapability:'1411807633',newExample:'855862478',taught:'925751112',taughtExample:'759876432',other:'675861271',deepen:'1802039592',transfer:'1960761502',harm:'1515813383'};
+const CONSENT_ENTRY='755394524';
+function prefilledForm(){
+ const answers={...data};
+ answers.deepen=(String(data.transfer||'').trim()||String(data.harm||'').trim())?'Sim, quero aprofundar.':'Não, prefiro encerrar por aqui.';
+ const build=skipExcerpt=>{
+  const q=new URLSearchParams(); q.set('usp','pp_url');
+  if(data.consent)q.append('entry.'+CONSENT_ENTRY,CONSENT_VALUE);
+  for(const [field,entry] of Object.entries(ENTRIES)){
+   if(skipExcerpt&&field==='excerpt')continue;
+   const v=answers[field];
+   if(v===undefined||v===null||String(v).trim()==='')continue;
+   q.append('entry.'+entry,String(v));
+  }
+  return FORM+'?'+q.toString();
+ };
+ let url=build(false), excerptOmitted=false;
+ // URL longa demais pode ser cortada pelo navegador. Nesse caso o trecho sai do link
+ // e a tela final avisa para colar só ele, em vez de perder respostas em silêncio.
+ if(url.length>7500){url=build(true);excerptOmitted=true}
+ return {url,excerptOmitted};
+}
 const KEY='lab-jornada-beta-v1';
 let data=JSON.parse(localStorage.getItem(KEY)||'{}'); let step=Number(data.__step||0);
 const screens=[
-{id:'intro',title:'Antes de começar',body:`<p>Passo 1: copie o Prompt Espelho e rode na IA que você já usa. Passo 2: volte aqui, cole só um trecho revisado se quiser, responda e veja seu mapa local. Passo 3, opcional: envie pelo formulário oficial com consentimento.</p><p>Estimativa provisória: 5 a 8 minutos de respostas, sem contar rodar e ler o prompt.</p>`},
+{id:'intro',title:'Antes de começar',body:`<p>Passo 1: copie o Prompt Espelho e rode na IA que você já usa. Passo 2: volte aqui, cole só um trecho revisado se quiser, responda e veja seu mapa local. Passo 3, opcional: com seu consentimento, a jornada abre o formulário oficial já preenchido para você revisar e enviar, sem transcrever nada.</p><p>Estimativa provisória: 5 a 8 minutos de respostas, sem contar rodar e ler o prompt.</p>`},
 {id:'prompt',title:'Copie o Prompt Espelho',body:`<p>Cole numa conversa em que sua IA já te conhece, se tiver. Leia com espírito crítico: onde acertou, onde viajou, o que faltou?</p><textarea readonly id="promptText"></textarea><p><button class="btn" type="button" id="copyPrompt">Copiar prompt</button></p>`},
 {id:'ai',title:'Qual IA você usou?',field:'ai',type:'text',required:true,help:'Se souber, inclua a versão do modelo.'},
 {id:'days',title:'Em quantos dos últimos 7 dias você usou IA generativa?',field:'days',type:'radio',required:true,options:['0 dias.','1 ou 2 dias.','3 a 5 dias.','6 ou 7 dias.','Não lembro.','Outro.']},
@@ -91,8 +116,8 @@ function render(){
    h+='<p>Mapa visual provisório, gerado só neste navegador a partir dos seus sliders. Barra clara: antes retrospectivo. Barra escura: agora.</p><div class="map">'+rows.map(r=>{const b=Number(data[r[1]]||3),a=Number(data[r[2]]||3);return `<div class="row"><strong>${r[0]}</strong><div class="track"><div class="before" style="width:${b*20}%"></div><div class="after" style="width:${a*20}%"></div></div><span>${b} → ${a}</span></div>`}).join('')+'</div>';
    h+=`<p><strong>Capacidade nova:</strong> ${esc(data.newCapability||'não respondido')}</p><p><strong>Repetiu sem IA:</strong> ${esc(data.repeated||'não respondido')}</p><p class="note">Isto não é diagnóstico nem prova de aprendizagem. É um espelho para você contestar.</p>`;
  }
- if(s.type==='consent')h+=`<p>Enviar para a pesquisa é uma escolha separada de rodar a jornada. O formulário oficial pede consentimento de novo, para a coleta valer com registro claro.</p><label class="opt"><input type="checkbox" id="consentBox" ${data.consent?'checked':''}><span>Li os avisos, revisei o que compartilho para retirar identificadores e quero seguir para exportar ou enviar minhas respostas para uso em pesquisa e resultados agregados.</span></label><p class="note">Contato para receber resultados é outro cadastro, separado e opcional: <a href="${CONTACT}" target="_blank" rel="noopener">abrir cadastro de contato</a>.</p>`;
- if(s.type==='finish')h+=`<p>A coleta oficial continua no formulário convencional. Para enviar, abra o formulário, marque o consentimento lá e cole ou transcreva suas respostas. Você também pode baixar ou copiar esta exportação para guardar.</p><p><a class="btn" href="${FORM}" target="_blank" rel="noopener">Abrir formulário oficial</a></p><p><button class="btn secondary" type="button" id="download">Baixar exportação JSON</button> <button class="btn secondary" type="button" id="copyExport">Copiar exportação</button></p><pre>${esc(summary())}</pre><p><button class="btn secondary" type="button" id="clear">Apagar respostas deste navegador</button></p>`;
+ if(s.type==='consent')h+=`<p>Enviar para a pesquisa é uma escolha separada de rodar a jornada. Marcando aqui, o consentimento vai junto e já aparece marcado no formulário oficial, onde você revisa tudo antes de clicar em Enviar. Nada chega à base antes desse clique.</p><label class="opt"><input type="checkbox" id="consentBox" ${data.consent?'checked':''}><span>Li os avisos, revisei o que compartilho para retirar identificadores e quero seguir para exportar ou enviar minhas respostas para uso em pesquisa e resultados agregados.</span></label><p class="note">Contato para receber resultados é outro cadastro, separado e opcional: <a href="${CONTACT}" target="_blank" rel="noopener">abrir cadastro de contato</a>.</p>`;
+ if(s.type==='finish'){const pf=prefilledForm();h+=`<p>Suas respostas já vão preenchidas para o formulário oficial, no mesmo formato de quem responde direto por lá. Abra, confira se está tudo lá, inclusive o consentimento marcado, role até o fim e clique em <strong>Enviar</strong>. Só depois desse clique a resposta chega à base. Se fechar sem enviar, nada foi enviado.</p>${pf.excerptOmitted?'<p class="warn">Seu trecho colado é longo demais para viajar no link sem risco de corte. Ele ficou de fora do preenchimento automático: copie da exportação abaixo e cole só esse trecho no formulário, no campo do Prompt Espelho. Todo o resto já vai preenchido.</p>':''}<p><a class="btn" href="${esc(pf.url)}" target="_blank" rel="noopener">Revisar e enviar no formulário oficial</a></p><p class="note">Também pode baixar ou copiar esta exportação para guardar uma cópia sua.</p>`;h+=`<p><button class="btn secondary" type="button" id="download">Baixar exportação JSON</button> <button class="btn secondary" type="button" id="copyExport">Copiar exportação</button></p><pre>${esc(summary())}</pre><p><button class="btn secondary" type="button" id="clear">Apagar respostas deste navegador</button></p>`;}
  $('#screen').innerHTML=h;
  const pt=$('#promptText'); if(pt)pt.value=PROMPT;
  const cp=$('#copyPrompt'); if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText(PROMPT);$('#status').textContent='Prompt copiado. Rode na sua IA e volte aqui.'}catch(e){pt.focus();pt.select();$('#status').textContent='Texto selecionado. Use o comando de copiar do aparelho.'}};
@@ -113,6 +138,6 @@ function collect(){
  return true;
 }
 $('#back').onclick=()=>{collect();step--;render()};
-$('#next').onclick=()=>{if(!collect())return;if(step<screens.length-1){step++;render()}else{$('#status').textContent='Jornada concluída neste navegador. O envio oficial é pelo formulário.'}};
+$('#next').onclick=()=>{if(!collect())return;if(step<screens.length-1){step++;render()}else{$('#status').textContent='Jornada concluída neste navegador. Use o botão acima para revisar e enviar no formulário oficial.'}};
 render();
 </script></body></html>
