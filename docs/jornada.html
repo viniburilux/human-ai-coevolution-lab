@@ -42,12 +42,15 @@ const CONSENT_VALUE='Li os avisos, autorizo o uso das minhas respostas na pesqui
 // Se uma pergunta do formulário for recriada, o entry muda e este mapa precisa ser reconferido.
 const ENTRIES={ai:'1732643252',days:'908569999',date:'1471812130',excerpt:'1691248272',opinion:'1752678505',helped:'913894622',memory:'1098684451',repeated:'1565262991',repeatedExample:'1870288928',dependence:'1689389306',task:'1485246986',clarityBefore:'2009161081',clarityAfter:'977211999',confidenceBefore:'24405512',confidenceAfter:'2103374653',helpHarmBefore:'22782345',helpHarmAfter:'1898386563',errorBefore:'1580453075',errorAfter:'1735688215',newCapability:'1411807633',newExample:'855862478',taught:'925751112',taughtExample:'759876432',other:'675861271',deepen:'1802039592',transfer:'1960761502',harm:'1515813383'};
 const CONSENT_ENTRY='755394524';
+const ORIGIN_ENTRY='774935753';
+const ORIGIN_VALUE='Jornada interativa';
 function prefilledForm(){
  const answers={...data};
  answers.deepen=(String(data.transfer||'').trim()||String(data.harm||'').trim())?'Sim, quero aprofundar.':'Não, prefiro encerrar por aqui.';
  const build=skipExcerpt=>{
   const q=new URLSearchParams(); q.set('usp','pp_url');
   if(data.consent)q.append('entry.'+CONSENT_ENTRY,CONSENT_VALUE);
+  q.append('entry.'+ORIGIN_ENTRY,ORIGIN_VALUE);
   for(const [field,entry] of Object.entries(ENTRIES)){
    if(skipExcerpt&&field==='excerpt')continue;
    const v=answers[field];
