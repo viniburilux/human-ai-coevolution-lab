@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Jornada interativa beta do Human-AI Coevolution Lab. Rode o Prompt Espelho, responda uma pergunta por tela e exporte seu resultado.">
+<title>Jornada interativa beta | Human-AI Coevolution Lab</title>
+<style>
+:root{--paper:#f8f6ef;--ink:#211f1b;--muted:#514f47;--line:#cecabc;--forest:#153d33;--deep:#102b24;--beam:#dcf486;--light:#e7eddf}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:inherit}.wrap{width:min(860px,calc(100% - 40px));margin:auto;padding:28px 0 70px}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}.brand{font-weight:750;text-decoration:none}
+.kicker{font:700 .72rem ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+h1{font:400 clamp(2.4rem,7vw,4.6rem)/1 Georgia,serif;letter-spacing:-.05em;margin:.2em 0}h2{font:400 clamp(1.8rem,5vw,2.8rem)/1.1 Georgia,serif;letter-spacing:-.03em}
+.card{background:#fffdf7;border:1px solid var(--line);border-radius:6px;padding:clamp(18px,4vw,36px);margin-top:22px}
+.progress{height:10px;background:var(--light);border-radius:99px;overflow:hidden}.bar{height:100%;background:var(--forest);width:0;transition:width .3s}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:.88rem;margin:8px 0 18px}
+label{display:block;font-weight:650;margin:18px 0 8px}textarea,input[type=text],input[type=date],select{width:100%;padding:12px;border:1px solid #aaa58f;border-radius:4px;background:white;font:inherit}
+textarea{min-height:150px}.small{min-height:90px}.opts{display:grid;gap:10px;margin-top:14px}.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:4px;padding:12px;background:white;cursor:pointer}.opt input{margin-top:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.7rem 1.1rem;border-radius:3px;border:1px solid var(--forest);background:var(--forest);color:white;font-weight:720;cursor:pointer;text-decoration:none}.btn.secondary{background:transparent;color:var(--forest)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap}.note{color:var(--muted);font-size:.92rem}.warn{background:#fff3cd;border:1px solid #d9bd62;padding:14px;border-radius:4px}
+.slider{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;margin:18px 0}.slider input{grid-column:1/-1;width:100%}.val{font:700 1.4rem Georgia,serif;color:var(--forest)}
+.map{display:grid;gap:14px;margin:20px 0}.row{display:grid;grid-template-columns:170px 1fr 64px;gap:10px;align-items:center;font-size:.9rem}.track{position:relative;height:18px;background:var(--light);border-radius:99px}.before,.after{position:absolute;left:0;top:0;height:100%;border-radius:99px}.before{background:#9db8a8}.after{background:var(--forest);opacity:.88;height:8px;top:5px}
+pre{white-space:pre-wrap;background:var(--deep);color:#f9f7ee;padding:18px;border-radius:4px;max-height:360px;overflow:auto}
+@media(max-width:620px){.row{grid-template-columns:1fr}.track{width:100%}}
+</style></head><body><main class="wrap">
+<div class="top"><a class="brand" href="./">Human-AI Coevolution Lab</a><a href="https://docs.google.com/forms/d/e/1FAIpQLScaylGIyeT3hJ1t1V_cb_5GPR8355Kh1HtIXu9qecKKhMriQw/viewform">Formulário convencional</a></div>
+<p class="kicker">Jornada interativa · Beta · Piloto aberto</p><h1>Do espelho ao mapa.</h1>
+<p>Uma pergunta por tela. Suas respostas ficam neste navegador até você exportar ou enviar pelo formulário oficial. O formulário convencional continua sendo a coleta oficial nesta fase.</p>
+<div class="warn"><strong>Anonimato:</strong> não cole conversas inteiras, senhas, documentos, nomes, lugares ou detalhes que identifiquem você ou terceiros. Textos livres podem identificar pessoas mesmo sem nome. Em aparelho compartilhado, use o botão apagar no fim.</div>
+<section class="card" aria-live="polite">
+<div class="progress" aria-hidden="true"><div class="bar" id="bar"></div></div>
+<div class="meta"><span id="stepLabel"></span><span id="pct"></span></div>
+<div id="screen"></div>
+<div class="nav"><button class="btn secondary" id="back" type="button">Voltar</button><button class="btn" id="next" type="button">Continuar</button></div>
+<p class="note" id="status" role="status"></p>
+</section>
+<p class="note">Retirada nesta fase piloto: <a href="mailto:viniburilux@gmail.com?subject=Retirada%20Lab">viniburilux@gmail.com</a>, assunto Retirada Lab, com data e horário aproximados do envio e IA usada. Como a resposta oficial é anônima, nem sempre dá para localizar uma resposta específica. Não afirmamos aprovação ética formal nesta fase exploratória.</p>
+</main>
+<script>
+const PROMPT="Você vai me ajudar a reconstruir minha trajetória de desenvolvimento de capacidades na nossa interação. Não quero elogio nem resumo bonito. Quero evidência, com honestidade sobre o que você sabe, o que está inferindo e o que não tem como saber.\n\nPrimeiro, preencha este cabeçalho com o que você sabe:\n\n- Modelo: (seu nome e versão, se souber)\n- Empresa:\n- Data de hoje:\n- Nome do usuário: (só se eu já tiver te dito; se não souber, escreva \"não informado\")\n- Há quanto tempo interagimos, aproximadamente:\n- Sobre o que mais conversamos:\n\nDepois, responda as seções abaixo. Em cada afirmação, marque a confiança: [observado] se você viu acontecer nas nossas conversas, [inferido] se é sua interpretação, [hipótese] se é possibilidade a testar. Se não tiver evidência, diga que não tem. Não invente episódio.\n\n## 1. Trajetórias de capacidade\n\nListe de 3 a 5 coisas que eu passei a conseguir fazer, ou passei a fazer de outro jeito, ao longo da nossa interação. Para cada uma:\n\n- Ponto de partida: o que eu sabia ou fazia antes.\n- Ativação: que problema ou pergunta desencadeou a mudança.\n- O que você contribuiu e o que eu contribuí, separado.\n- O que eu contestei, corrigi ou rejeitei das suas respostas.\n- Resultado concreto: artefato, decisão, projeto, texto, código, negócio.\n- Repetições: usei isso de novo depois?\n- Transferência: apliquei em outro domínio ou problema?\n- Autonomia: hoje eu faço isso sem você? O que ainda depende de você?\n\n## 2. Capacidades latentes\n\nOlhando meu jeito de raciocinar, decidir, improvisar e resolver problema nas nossas conversas, que competências transferíveis aparecem que eu talvez nunca tenha reconhecido formalmente? Para cada uma: a evidência que você viu, onde ela poderia ser aplicada fora do contexto original, e um teste pequeno que provaria se ela existe de verdade.\n\n## 3. Aprendizagem versus dependência\n\nSeja brutalmente honesto. Onde nossa interação me deixou mais capaz de verdade? E onde ela pode ter me deixado mais dependente, resolvendo por mim o que eu deveria aprender a resolver? Dê exemplos dos dois lados.\n\n## 4. Conexões que eu não percebi\n\nQue conexões existem entre áreas diferentes da minha vida e do meu trabalho que eu talvez não tenha percebido? Experiência antiga que serve pra problema novo, método de um domínio que resolve outro, combinação de repertórios que abre uma possibilidade que eu nunca considerei.\n\n## 5. Meu mapa em uma página\n\nResuma tudo num mapa curto: minhas capacidades demonstradas, minhas capacidades prováveis, minhas dependências, e os três próximos experimentos que mais me desenvolveriam, cada um pequeno o bastante pra fazer esta semana.\n\n## 6. Sua vez de me perguntar\n\nTermine me fazendo três perguntas cuja resposta mudaria sua reconstrução. E me peça minha opinião: onde você acertou, onde errou feio, e o que faltou que só eu sei.";
+const FORM='https://docs.google.com/forms/d/e/1FAIpQLScaylGIyeT3hJ1t1V_cb_5GPR8355Kh1HtIXu9qecKKhMriQw/viewform';
+const CONTACT='https://docs.google.com/forms/d/e/1FAIpQLScBAUEUE0M1iA3zJL6XI_Ep3h8Oo9zhvcGwTmIB8qV9a1m60A/viewform';
+const KEY='lab-jornada-beta-v1';
+let data=JSON.parse(localStorage.getItem(KEY)||'{}'); let step=Number(data.__step||0);
+const screens=[
+{id:'intro',title:'Antes de começar',body:`<p>Passo 1: copie o Prompt Espelho e rode na IA que você já usa. Passo 2: volte aqui, cole só um trecho revisado se quiser, responda e veja seu mapa local. Passo 3, opcional: envie pelo formulário oficial com consentimento.</p><p>Estimativa provisória: 5 a 8 minutos de respostas, sem contar rodar e ler o prompt.</p>`},
+{id:'prompt',title:'Copie o Prompt Espelho',body:`<p>Cole numa conversa em que sua IA já te conhece, se tiver. Leia com espírito crítico: onde acertou, onde viajou, o que faltou?</p><textarea readonly id="promptText"></textarea><p><button class="btn" type="button" id="copyPrompt">Copiar prompt</button></p>`},
+{id:'ai',title:'Qual IA você usou?',field:'ai',type:'text',required:true,help:'Se souber, inclua a versão do modelo.'},
+{id:'days',title:'Em quantos dos últimos 7 dias você usou IA generativa?',field:'days',type:'radio',required:true,options:['0 dias.','1 ou 2 dias.','3 a 5 dias.','6 ou 7 dias.','Não lembro.','Outro.']},
+{id:'date',title:'Em que data você rodou o Prompt Espelho?',field:'date',type:'date'},
+{id:'excerpt',title:'Quer colar um trecho do resultado?',field:'excerpt',type:'textarea',help:'Opcional. Cole só um trecho curto, depois de retirar detalhes que identifiquem alguém. Não cole a conversa inteira.'},
+{id:'opinion',title:'Onde a IA acertou, viajou ou deixou algo importante de fora?',field:'opinion',type:'textarea',required:true,help:'Conte um exemplo. Se não percebeu erro, diga isso.'},
+{id:'helped',title:'Nos últimos 30 dias, com que frequência a IA ajudou você a concluir uma tarefa que não conseguiria fazer naquele momento sem ela?',field:'helped',type:'radio',required:true,options:['Nunca.','Uma vez.','Algumas vezes.','Muitas vezes.','Não lembro / não se aplica.','Outro.']},
+{id:'memory',title:'A IA tinha acesso a conversas anteriores ou memórias suas?',field:'memory',type:'radio',required:true,options:['Sim.','Não.','Não sei.','Outro.']},
+{id:'repeated',title:'Você repetiu sem IA uma tarefa ou técnica aprendida com ajuda dela?',field:'repeated',type:'radio',required:true,options:['Sim, mais de uma vez.','Sim, uma vez.','Tentei, mas não consegui.','Ainda não tentei sem IA.','Não aprendi uma tarefa ou técnica desse tipo.','Não lembro / não se aplica.','Outro.']},
+{id:'repeatedExample',title:'Se conseguiu, dê um exemplo curto',field:'repeatedExample',type:'textarea',help:'Opcional. O que você fez por conta própria?'},
+{id:'dependence',title:'Com que frequência você recorreu à IA porque não conseguiu avançar sozinho numa tarefa que antes fazia sem ela?',field:'dependence',type:'radio',required:true,options:['Nunca.','Uma vez.','Algumas vezes.','Muitas vezes.','Não lembro / não se aplica.','Outro.']},
+{id:'task',title:'Em que tipo de tarefa você mais usa IA?',field:'task',type:'radio',options:['Trabalho e produtividade.','Estudo e aprendizagem.','Programação e dados.','Escrita e comunicação.','Negócios, vendas e atendimento.','Criação de conteúdo e arte.','Vida pessoal e organização.','Outro.']},
+{id:'s1',title:'Clareza sobre o que você sabe fazer bem',type:'sliders',pair:['clarityBefore','clarityAfter'],labels:['Antes de rodar o Prompt Espelho','Agora, depois de ler o resultado'],help:'Resposta de antes é retrospectiva, lembrada depois da leitura.'},
+{id:'s2',title:'Confiança para resolver problema novo sem IA',type:'sliders',pair:['confidenceBefore','confidenceAfter'],labels:['Antes','Agora'],help:'Resposta de antes é retrospectiva.'},
+{id:'s3',title:'Clareza sobre onde a IA ajuda e onde atrapalha',type:'sliders',pair:['helpHarmBefore','helpHarmAfter'],labels:['Antes','Agora'],help:'Resposta de antes é retrospectiva.'},
+{id:'s4',title:'Capacidade de perceber quando a IA erra ou viaja',type:'sliders',pair:['errorBefore','errorAfter'],labels:['Antes','Agora'],help:'Resposta de antes é retrospectiva.'},
+{id:'newcap',title:'Existe algo que você consegue fazer hoje que não conseguiria antes?',field:'newCapability',type:'radio',required:true,options:['Sim, consigo fazer algo completamente novo.','Sim, faço algo que já fazia, mas de uma maneira melhor.','Sim, faço mais rápido ou com menos esforço.','Ainda não percebi mudança.','Não sei dizer.','Outro.']},
+{id:'newexample',title:'Conta um exemplo concreto disso',field:'newExample',type:'textarea',help:'Opcional. O que você faz hoje e como era antes? Retire identificadores.'},
+{id:'taught',title:'Você já ensinou alguém a fazer algo aprendido ou desenvolvido usando IA?',field:'taught',type:'radio',required:true,options:['Sim, ensinei e a pessoa conseguiu fazer.','Sim, ensinei, mas não sei se a pessoa conseguiu fazer.','Ainda não ensinei.','Não aprendi algo que dê para ensinar desse jeito.','Não lembro / não se aplica.','Outro.']},
+{id:'taughtexample',title:'Se ensinou, conta um exemplo curto',field:'taughtExample',type:'textarea',help:'Opcional, sem identificar a pessoa.'},
+{id:'other',title:'Faltou alguma alternativa?',field:'other',type:'textarea',help:'Opcional. Se marcou Outro, diga em qual pergunta e o que faltou.'},
+{id:'transfer',title:'Aprofundamento opcional: transferência',field:'transfer',type:'textarea',help:'Conte uma vez em que o aprendido com IA serviu para tarefa nova. Pode pular.'},
+{id:'harm',title:'Aprofundamento opcional: quando atrapalhou',field:'harm',type:'textarea',help:'Conte uma vez em que usar IA atrapalhou, fez perder tempo ou depender dela. Pode pular.'},
+{id:'map',title:'Seu mapa local',type:'map'},
+{id:'consent',title:'Consentimento separado',type:'consent'},
+{id:'finish',title:'Exportar ou enviar',type:'finish'}
+];
+const $=s=>document.querySelector(s);
+function save(){data.__step=step;localStorage.setItem(KEY,JSON.stringify(data))}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function summary(){const clean={...data};delete clean.__step;return JSON.stringify({instrument:'jornada-interativa-beta-v1',exportedAt:new Date().toISOString(),answers:clean},null,2)}
+function render(){
+ step=Math.max(0,Math.min(step,screens.length-1)); const s=screens[step];
+ $('#bar').style.width=((step+1)/screens.length*100)+'%';
+ $('#stepLabel').textContent=`Tela ${step+1} de ${screens.length}`;
+ $('#pct').textContent=Math.round((step+1)/screens.length*100)+'%';
+ $('#back').disabled=step===0; $('#next').textContent=step===screens.length-1?'Concluir':'Continuar'; $('#status').textContent='';
+ let h=`<h2>${esc(s.title)}</h2>`;
+ if(s.body)h+=s.body;
+ if(s.help)h+=`<p class="note">${esc(s.help)}</p>`;
+ if(s.type==='text')h+=`<label>Resposta<input type="text" id="field" value="${esc(data[s.field])}"></label>`;
+ if(s.type==='date')h+=`<label>Data<input type="date" id="field" value="${esc(data[s.field])}"></label>`;
+ if(s.type==='textarea')h+=`<label>Resposta<textarea id="field">${esc(data[s.field])}</textarea></label>`;
+ if(s.type==='radio')h+='<div class="opts">'+s.options.map(o=>`<label class="opt"><input type="radio" name="field" value="${esc(o)}" ${data[s.field]===o?'checked':''}><span>${esc(o)}</span></label>`).join('')+'</div>';
+ if(s.type==='sliders')h+=s.pair.map((f,i)=>`<div class="slider"><label for="${f}">${esc(s.labels[i])}</label><span class="val" id="${f}Val">${data[f]||3}</span><input id="${f}" type="range" min="1" max="5" step="1" value="${data[f]||3}"><span class="note">1 nada</span><span class="note">5 completamente</span></div>`).join('');
+ if(s.type==='map'){
+   const rows=[['Clareza','clarityBefore','clarityAfter'],['Confiança sem IA','confidenceBefore','confidenceAfter'],['Ajuda x atrapalha','helpHarmBefore','helpHarmAfter'],['Perceber erro','errorBefore','errorAfter']];
+   h+='<p>Mapa visual provisório, gerado só neste navegador a partir dos seus sliders. Barra clara: antes retrospectivo. Barra escura: agora.</p><div class="map">'+rows.map(r=>{const b=Number(data[r[1]]||3),a=Number(data[r[2]]||3);return `<div class="row"><strong>${r[0]}</strong><div class="track"><div class="before" style="width:${b*20}%"></div><div class="after" style="width:${a*20}%"></div></div><span>${b} → ${a}</span></div>`}).join('')+'</div>';
+   h+=`<p><strong>Capacidade nova:</strong> ${esc(data.newCapability||'não respondido')}</p><p><strong>Repetiu sem IA:</strong> ${esc(data.repeated||'não respondido')}</p><p class="note">Isto não é diagnóstico nem prova de aprendizagem. É um espelho para você contestar.</p>`;
+ }
+ if(s.type==='consent')h+=`<p>Enviar para a pesquisa é uma escolha separada de rodar a jornada. O formulário oficial pede consentimento de novo, para a coleta valer com registro claro.</p><label class="opt"><input type="checkbox" id="consentBox" ${data.consent?'checked':''}><span>Li os avisos, revisei o que compartilho para retirar identificadores e quero seguir para exportar ou enviar minhas respostas para uso em pesquisa e resultados agregados.</span></label><p class="note">Contato para receber resultados é outro cadastro, separado e opcional: <a href="${CONTACT}" target="_blank" rel="noopener">abrir cadastro de contato</a>.</p>`;
+ if(s.type==='finish')h+=`<p>A coleta oficial continua no formulário convencional. Para enviar, abra o formulário, marque o consentimento lá e cole ou transcreva suas respostas. Você também pode baixar ou copiar esta exportação para guardar.</p><p><a class="btn" href="${FORM}" target="_blank" rel="noopener">Abrir formulário oficial</a></p><p><button class="btn secondary" type="button" id="download">Baixar exportação JSON</button> <button class="btn secondary" type="button" id="copyExport">Copiar exportação</button></p><pre>${esc(summary())}</pre><p><button class="btn secondary" type="button" id="clear">Apagar respostas deste navegador</button></p>`;
+ $('#screen').innerHTML=h;
+ const pt=$('#promptText'); if(pt)pt.value=PROMPT;
+ const cp=$('#copyPrompt'); if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText(PROMPT);$('#status').textContent='Prompt copiado. Rode na sua IA e volte aqui.'}catch(e){pt.focus();pt.select();$('#status').textContent='Texto selecionado. Use o comando de copiar do aparelho.'}};
+ document.querySelectorAll('input[type=range]').forEach(r=>r.oninput=()=>{data[r.id]=Number(r.value);document.getElementById(r.id+'Val').textContent=r.value;save()});
+ const dl=$('#download'); if(dl)dl.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([summary()],{type:'application/json'}));a.download='lab-jornada-beta.json';a.click();URL.revokeObjectURL(a.href)};
+ const ce=$('#copyExport'); if(ce)ce.onclick=async()=>{await navigator.clipboard.writeText(summary());$('#status').textContent='Exportação copiada.'};
+ const cl=$('#clear'); if(cl)cl.onclick=()=>{localStorage.removeItem(KEY);data={};step=0;render();$('#status').textContent='Respostas apagadas deste navegador.'};
+ save();
+}
+function collect(){
+ const s=screens[step];
+ if(s.field){const f=document.querySelector('#field');const r=document.querySelector('input[name=field]:checked');data[s.field]=f?f.value.trim():(r?r.value:'')}
+ if(s.type==='sliders')s.pair.forEach(f=>data[f]=Number(document.getElementById(f).value));
+ if(s.type==='consent')data.consent=$('#consentBox').checked;
+ save();
+ if(s.required&&!data[s.field]){$('#status').textContent='Responda esta tela para continuar, ou volte e ajuste.';return false}
+ if(s.type==='consent'&&!data.consent){$('#status').textContent='Para exportar ou enviar, marque o consentimento. Você pode voltar e só guardar o mapa local.';return false}
+ return true;
+}
+$('#back').onclick=()=>{collect();step--;render()};
+$('#next').onclick=()=>{if(!collect())return;if(step<screens.length-1){step++;render()}else{$('#status').textContent='Jornada concluída neste navegador. O envio oficial é pelo formulário.'}};
+render();
+</script></body></html>
