@@ -26,6 +26,10 @@ Descobertas rodada 1: [descobertas-rodada-1.md](descobertas-rodada-1.md),
 com [compatibilidade.md](compatibilidade.md),
 [processo-agentes.md](processo-agentes.md) e estado ASIE em
 [estado-asie.json](estado-asie.json).
+Mapa integrado do conhecimento, versão 1: [mapa-integrado.md](mapa-integrado.md).
+Organiza o que as fontes já reunidas mostram juntas, resolve contradições
+com o material existente e decide o que incorporar ao lab, sem abrir nova
+rodada de correlações.
 Scripts reproduzíveis: [scripts/baixar_e_analisar.py](scripts/baixar_e_analisar.py)
 e [scripts/segunda_leitura.py](scripts/segunda_leitura.py).
 Resultados agregados: [resultados.json](resultados.json) e
@@ -193,11 +197,17 @@ sendo só nossa, e é aí que o piloto mora.
 
 ## Próximos movimentos
 
-Escolhidos pelo scoring do estado ASIE, detalhe em estado-asie.json:
+Reavaliados no mapa integrado, detalhe em estado-asie.json. A próxima ação
+é escolhida por valor ao conhecimento e à execução, com regra de parada:
+investigação para quando a distinção muda uma decisão prática.
 
-1. Famílias de itens de dependência e offloading em Liu, Losada e Shi:
-   delegação instrumental, compulsão e vínculo afetivo separados.
-2. Calibração e deferência, Shi com HAIID derivado.
+1. Construir o instrumento do lab com as sete dimensões do mapa integrado:
+   finalidade por tarefa, verificação mediada por IA, calibração, vínculo
+   separado, suporte humano e posição, episódio de discordância e medida
+   comportamental curta.
+2. INV-1 mínima em paralelo: famílias de itens de dependência e offloading
+   em Liu, Losada e Shi, só até decidir quais perguntas de vínculo entram
+   separadas no questionário.
 3. Auditoria de proveniência da base Liu.
 4. Decidir o formulário OECD para microdados do PISA, confirmar licenças
    de Liu e Song com os autores e avisar o Ada Lovelace Institute do uso.
