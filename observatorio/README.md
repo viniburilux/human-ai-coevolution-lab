@@ -22,6 +22,10 @@ Regras de leitura:
 
 Primeira leitura já rodada: [primeira-leitura.md](primeira-leitura.md).
 Segunda leitura já rodada: [segunda-leitura.md](segunda-leitura.md).
+Descobertas rodada 1: [descobertas-rodada-1.md](descobertas-rodada-1.md),
+com [compatibilidade.md](compatibilidade.md),
+[processo-agentes.md](processo-agentes.md) e estado ASIE em
+[estado-asie.json](estado-asie.json).
 Scripts reproduzíveis: [scripts/baixar_e_analisar.py](scripts/baixar_e_analisar.py)
 e [scripts/segunda_leitura.py](scripts/segunda_leitura.py).
 Resultados agregados: [resultados.json](resultados.json) e
@@ -189,11 +193,11 @@ sendo só nossa, e é aí que o piloto mora.
 
 ## Próximos movimentos
 
-1. Trazer a distinção de finalidade de uso do PISA para o instrumento do
-   lab: resumir, pesquisar, redigir, aprender, por tarefa.
-2. Decidir se vale preencher o formulário OECD para abrir os microdados
-   do PISA com as nossas perguntas, sob os termos deles.
-3. Confirmar a licença de Liu e Song com os autores, e avisar o Ada
-   Lovelace Institute do uso, como o README deles pede.
-4. Conferir na fonte os itens restantes do mapa de 19/12 e baixar Talking
-   Surveys se o formato de conversa virar prioridade da jornada.
+Escolhidos pelo scoring do estado ASIE, detalhe em estado-asie.json:
+
+1. Famílias de itens de dependência e offloading em Liu, Losada e Shi:
+   delegação instrumental, compulsão e vínculo afetivo separados.
+2. Calibração e deferência, Shi com HAIID derivado.
+3. Auditoria de proveniência da base Liu.
+4. Decidir o formulário OECD para microdados do PISA, confirmar licenças
+   de Liu e Song com os autores e avisar o Ada Lovelace Institute do uso.

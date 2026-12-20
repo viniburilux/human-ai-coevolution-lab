@@ -1,0 +1,1196 @@
+{
+  "liu_quadrantes_tercis": {
+    "cortes": {
+      "dependencia": [
+        3.05,
+        3.65
+      ],
+      "julgamento": [
+        3.667,
+        4.167
+      ]
+    },
+    "dep_alta_julg_alto": {
+      "n": 141,
+      "letramento": 4.2,
+      "verificacao": 3.746,
+      "uso": 4.411,
+      "dias": 3.475,
+      "discernimento_G": 0.548,
+      "acerto_G_presumido": 0.774,
+      "eco_camara": 3.709,
+      "dep_saliencia": 4.088,
+      "dep_abstinencia": 4.087,
+      "dep_humor": 4.023,
+      "dep_conflito": 4.259,
+      "dependencia": 4.126,
+      "julgamento": 4.507
+    },
+    "dep_alta_julg_baixo": {
+      "n": 92,
+      "letramento": 3.801,
+      "verificacao": 3.42,
+      "uso": 4.216,
+      "dias": 3.435,
+      "discernimento_G": 0.378,
+      "acerto_G_presumido": 0.689,
+      "eco_camara": 3.712,
+      "dep_saliencia": 4.139,
+      "dep_abstinencia": 4.196,
+      "dep_humor": 4.043,
+      "dep_conflito": 4.141,
+      "dependencia": 4.135,
+      "julgamento": 3.201
+    },
+    "dep_baixa_julg_alto": {
+      "n": 96,
+      "letramento": 3.859,
+      "verificacao": 3.506,
+      "uso": 3.689,
+      "dias": 2.75,
+      "discernimento_G": 0.391,
+      "acerto_G_presumido": 0.695,
+      "eco_camara": 3.62,
+      "dep_saliencia": 2.554,
+      "dep_abstinencia": 2.621,
+      "dep_humor": 2.599,
+      "dep_conflito": 2.562,
+      "dependencia": 2.582,
+      "julgamento": 4.51
+    },
+    "dep_baixa_julg_baixo": {
+      "n": 130,
+      "letramento": 3.392,
+      "verificacao": 3.108,
+      "uso": 3.341,
+      "dias": 2.462,
+      "discernimento_G": 0.181,
+      "acerto_G_presumido": 0.59,
+      "eco_camara": 3.328,
+      "dep_saliencia": 2.517,
+      "dep_abstinencia": 2.603,
+      "dep_humor": 2.594,
+      "dep_conflito": 2.536,
+      "dependencia": 2.56,
+      "julgamento": 3.176
+    },
+    "pct_dep_alta_entre_julg_alto": 42.3,
+    "pct_dep_alta_entre_julg_baixo": 29.7
+  },
+  "liu_discernimento_G": {
+    "discernimento_G_x_julgamento": {
+      "r": 0.235,
+      "p": 1.674834430545019e-11,
+      "n": 801
+    },
+    "discernimento_G_x_letramento": {
+      "r": 0.682,
+      "p": 9.118526272418997e-111,
+      "n": 801
+    },
+    "discernimento_G_x_dependencia": {
+      "r": 0.196,
+      "p": 2.117095368775133e-08,
+      "n": 801
+    },
+    "discernimento_G_x_verificacao": {
+      "r": 0.486,
+      "p": 8.906190108046915e-49,
+      "n": 801
+    },
+    "discernimento_G_x_eco_camara": {
+      "r": 0.118,
+      "p": 0.0008337975852348042,
+      "n": 801
+    },
+    "discernimento_G_x_uso": {
+      "r": 0.331,
+      "p": 5.3766264816837145e-22,
+      "n": 801
+    },
+    "tendencia_dizer_verdade_x_dependencia": {
+      "r": -0.029,
+      "p": 0.4204942830679779,
+      "n": 801
+    },
+    "tendencia_dizer_verdade_x_julgamento": {
+      "r": -0.044,
+      "p": 0.21219838942283809,
+      "n": 801
+    },
+    "media_acerto_presumido": 0.703,
+    "n": 801
+  },
+  "liu_finalidade_uso": {
+    "uso_tarefa_x_dependencia": {
+      "r": 0.364,
+      "p": 1.7950448742187554e-26,
+      "n": 801
+    },
+    "uso_tarefa_x_julgamento": {
+      "r": 0.174,
+      "p": 6.752733744834366e-07,
+      "n": 801
+    },
+    "uso_tarefa_x_discernimento_G": {
+      "r": 0.288,
+      "p": 8.280062760561527e-17,
+      "n": 801
+    },
+    "uso_tarefa_x_verificacao": {
+      "r": 0.333,
+      "p": 3.147778831648374e-22,
+      "n": 801
+    },
+    "uso_exame_x_dependencia": {
+      "r": 0.35,
+      "p": 1.8899062805369104e-24,
+      "n": 801
+    },
+    "uso_exame_x_julgamento": {
+      "r": 0.155,
+      "p": 1.0285267823265919e-05,
+      "n": 801
+    },
+    "uso_exame_x_discernimento_G": {
+      "r": 0.24,
+      "p": 5.363974516636196e-12,
+      "n": 801
+    },
+    "uso_exame_x_verificacao": {
+      "r": 0.276,
+      "p": 1.994033428938846e-15,
+      "n": 801
+    },
+    "uso_aprender_conceitos_x_dependencia": {
+      "r": 0.381,
+      "p": 4.16046465636345e-29,
+      "n": 801
+    },
+    "uso_aprender_conceitos_x_julgamento": {
+      "r": 0.156,
+      "p": 8.791219278241428e-06,
+      "n": 801
+    },
+    "uso_aprender_conceitos_x_discernimento_G": {
+      "r": 0.277,
+      "p": 1.5589271093880727e-15,
+      "n": 801
+    },
+    "uso_aprender_conceitos_x_verificacao": {
+      "r": 0.284,
+      "p": 2.654564235414641e-16,
+      "n": 801
+    },
+    "uso_projeto_x_dependencia": {
+      "r": 0.326,
+      "p": 2.9807203583786612e-21,
+      "n": 801
+    },
+    "uso_projeto_x_julgamento": {
+      "r": 0.137,
+      "p": 0.00010484293861346677,
+      "n": 801
+    },
+    "uso_projeto_x_discernimento_G": {
+      "r": 0.263,
+      "p": 3.736184652587243e-14,
+      "n": 801
+    },
+    "uso_projeto_x_verificacao": {
+      "r": 0.288,
+      "p": 8.299363398345077e-17,
+      "n": 801
+    }
+  },
+  "liu_checagem_estrutura_G": {
+    "corr_cada_item_letramento_x_acerto_G": {
+      "Q18": {
+        "r": 0.512,
+        "p": 1.167290245585765e-54,
+        "n": 801
+      },
+      "Q19": {
+        "r": 0.503,
+        "p": 1.0932820404933421e-52,
+        "n": 801
+      },
+      "Q20": {
+        "r": 0.495,
+        "p": 1.1362962832974456e-50,
+        "n": 801
+      },
+      "Q21": {
+        "r": 0.565,
+        "p": 7.34859443265002e-69,
+        "n": 801
+      },
+      "Q22": {
+        "r": 0.532,
+        "p": 1.0930436718258323e-59,
+        "n": 801
+      },
+      "Q23": {
+        "r": 0.483,
+        "p": 3.8987905230055403e-48,
+        "n": 801
+      },
+      "Q24": {
+        "r": 0.48,
+        "p": 2.717367356071409e-47,
+        "n": 801
+      },
+      "Q25": {
+        "r": 0.515,
+        "p": 1.9444951175281294e-55,
+        "n": 801
+      },
+      "Q26": {
+        "r": 0.513,
+        "p": 5.584486526371533e-55,
+        "n": 801
+      },
+      "Q27": {
+        "r": 0.504,
+        "p": 9.811036058563844e-53,
+        "n": 801
+      },
+      "Q28": {
+        "r": 0.503,
+        "p": 1.3261125969642674e-52,
+        "n": 801
+      },
+      "Q29": {
+        "r": 0.515,
+        "p": 2.39020681612643e-55,
+        "n": 801
+      }
+    },
+    "distribuicao_acerto_0_8": {
+      "0": 1,
+      "1": 6,
+      "2": 24,
+      "3": 64,
+      "4": 103,
+      "5": 158,
+      "6": 167,
+      "7": 166,
+      "8": 112
+    },
+    "letramento_medio_por_acerto": {
+      "0": 2.75,
+      "1": 2.986,
+      "2": 2.83,
+      "3": 3.146,
+      "4": 3.473,
+      "5": 3.623,
+      "6": 3.881,
+      "7": 4.304,
+      "8": 4.501
+    }
+  },
+  "liu_subescalas_dep": {
+    "dep_saliencia_x_julgamento": {
+      "r": 0.119,
+      "p": 0.000767401121961309,
+      "n": 801
+    },
+    "dep_abstinencia_x_julgamento": {
+      "r": 0.081,
+      "p": 0.02153505169877256,
+      "n": 801
+    },
+    "dep_humor_x_julgamento": {
+      "r": 0.094,
+      "p": 0.007664497601224509,
+      "n": 801
+    },
+    "dep_conflito_x_julgamento": {
+      "r": 0.108,
+      "p": 0.0021382005490165933,
+      "n": 801
+    },
+    "dep_saliencia_x_discernimento": {
+      "r": 0.173,
+      "p": 8.86347795502291e-07,
+      "n": 801
+    },
+    "dep_abstinencia_x_discernimento": {
+      "r": 0.144,
+      "p": 4.059808222398914e-05,
+      "n": 801
+    },
+    "dep_humor_x_discernimento": {
+      "r": 0.159,
+      "p": 5.7727663662017965e-06,
+      "n": 801
+    },
+    "dep_conflito_x_discernimento": {
+      "r": 0.198,
+      "p": 1.5995076499852773e-08,
+      "n": 801
+    }
+  },
+  "shi_trajetorias_dO_onda1_6": {
+    "queda_menor_que_-0.5": {
+      "n": 121,
+      "dO": -1.47,
+      "dP": 5.178,
+      "dC": 0.634,
+      "dB": -4.544,
+      "P1": 56.915,
+      "P6": 61.679,
+      "O1": 3.948,
+      "gpa_z": 0.08,
+      "letramento_z": 0.06,
+      "dias": 2.959
+    },
+    "estavel_-0.5_a_0.5": {
+      "n": 246,
+      "dO": 0.06,
+      "dP": 3.834,
+      "dC": 2.44,
+      "dB": -1.394,
+      "P1": 56.737,
+      "P6": 60.968,
+      "O1": 3.467,
+      "gpa_z": 0.039,
+      "letramento_z": 0.024,
+      "dias": 3.072
+    },
+    "subida_maior_que_0.5": {
+      "n": 335,
+      "dO": 1.589,
+      "dP": 5.139,
+      "dC": 2.764,
+      "dB": -2.375,
+      "P1": 58.693,
+      "P6": 63.207,
+      "O1": 2.478,
+      "gpa_z": 0.185,
+      "letramento_z": -0.105,
+      "dias": 2.966
+    },
+    "subida_maior_que_1.5": {
+      "n": 136,
+      "dO": 2.406,
+      "dP": 5.358,
+      "dC": 3.308,
+      "dB": -2.049,
+      "P1": 59.077,
+      "P6": 64.107,
+      "O1": 1.916,
+      "gpa_z": 0.179,
+      "letramento_z": -0.186,
+      "dias": 2.82
+    }
+  },
+  "shi_delegador_resiliente_vs_vulneravel": {
+    "cortes": {
+      "O": [
+        2.982,
+        3.77
+      ],
+      "P": [
+        47.5,
+        67.361
+      ]
+    },
+    "O_alto_P_alto": {
+      "n": 114,
+      "O": 4.274,
+      "P": 77.914,
+      "B": -3.59,
+      "C": 74.324,
+      "dias": 4.096,
+      "gpa_z": 0.488,
+      "letramento_z": 0.36,
+      "stem": 0.544,
+      "ano": 2.123,
+      "volatilidade_O": 0.665
+    },
+    "O_alto_P_baixo": {
+      "n": 145,
+      "O": 4.395,
+      "P": 34.296,
+      "B": 21.582,
+      "C": 55.878,
+      "dias": 4.313,
+      "gpa_z": -0.6,
+      "letramento_z": 0.195,
+      "stem": 0.407,
+      "ano": 2.145,
+      "volatilidade_O": 0.68
+    },
+    "O_baixo_P_alto": {
+      "n": 154,
+      "O": 2.351,
+      "P": 81.601,
+      "B": -7.807,
+      "C": 73.794,
+      "dias": 1.698,
+      "gpa_z": 0.614,
+      "letramento_z": -0.346,
+      "stem": 0.455,
+      "ano": 2.188,
+      "volatilidade_O": 0.941
+    },
+    "O_baixo_P_baixo": {
+      "n": 113,
+      "O": 2.368,
+      "P": 35.13,
+      "B": 18.942,
+      "C": 54.073,
+      "dias": 1.745,
+      "gpa_z": -0.636,
+      "letramento_z": -0.28,
+      "stem": 0.363,
+      "ano": 2.327,
+      "volatilidade_O": 0.924
+    }
+  },
+  "shi_atrito": {
+    "ficou_ate_onda6": {
+      "n": 702,
+      "O1": 3.078,
+      "P1": 57.706,
+      "B1": 7.66,
+      "dias1": 2.613,
+      "gpa_z": 0.116,
+      "letramento_z": -0.031,
+      "stem": 0.432,
+      "ano": 2.137
+    },
+    "saiu_antes": {
+      "n": 464,
+      "O1": 3.231,
+      "P1": 52.753,
+      "B1": 9.675,
+      "dias1": 2.797,
+      "gpa_z": -0.18,
+      "letramento_z": 0.047,
+      "stem": 0.483,
+      "ano": 2.192
+    },
+    "corr_n_waves": {
+      "O1": {
+        "r": -0.078,
+        "p": 0.00785318516727065,
+        "n": 1166
+      },
+      "P1": {
+        "r": 0.136,
+        "p": 5.333726265893841e-06,
+        "n": 1120
+      },
+      "B1": {
+        "r": -0.101,
+        "p": 0.0006696168710526195,
+        "n": 1120
+      },
+      "dias1": {
+        "r": -0.049,
+        "p": 0.09761257069286225,
+        "n": 1166
+      },
+      "gpa_z": {
+        "r": 0.187,
+        "p": 1.7769379019846644e-10,
+        "n": 1141
+      },
+      "letramento_z": {
+        "r": -0.025,
+        "p": 0.40165321938961884,
+        "n": 1166
+      },
+      "stem": {
+        "r": -0.034,
+        "p": 0.24407352772596919,
+        "n": 1166
+      },
+      "ano": {
+        "r": -0.049,
+        "p": 0.09164110236632216,
+        "n": 1166
+      }
+    }
+  },
+  "shi_volatilidade": {
+    "volatilidade_O_x_P": {
+      "r": 0.042,
+      "p": 0.17697150657839605,
+      "n": 1030
+    },
+    "volatilidade_O_x_B": {
+      "r": -0.023,
+      "p": 0.47028922007810287,
+      "n": 1030
+    },
+    "volatilidade_O_x_O": {
+      "r": -0.22,
+      "p": 8.681484809658754e-13,
+      "n": 1030
+    },
+    "volatilidade_O_x_dP": {
+      "r": 0.027,
+      "p": 0.48555124407123973,
+      "n": 663
+    }
+  },
+  "haiid_participante_adocao_errada": {
+    "n_participantes_min3_err_disc": 679,
+    "distribuicao": {
+      "zero": 234,
+      "entre_0_e_0.5": 239,
+      "metade_ou_mais": 206
+    },
+    "correlacoes": {
+      "conf1_media": {
+        "r": -0.334,
+        "p": 3.6299439212021967e-19,
+        "n": 679
+      },
+      "acuracia_inicial": {
+        "r": -0.256,
+        "p": 1.2275234306973127e-11,
+        "n": 679
+      },
+      "confianca_survey": {
+        "r": 0.442,
+        "p": 6.593159379599069e-34,
+        "n": 679
+      },
+      "utilidade_survey": {
+        "r": 0.456,
+        "p": 4.2030527208196925e-36,
+        "n": 679
+      },
+      "ia_na_vida": {
+        "r": 0.171,
+        "p": 7.090629333634913e-06,
+        "n": 679
+      },
+      "educacao": {
+        "r": -0.037,
+        "p": 0.3323467632875791,
+        "n": 679
+      },
+      "idade": {
+        "r": -0.018,
+        "p": 0.6413778598040671,
+        "n": 662
+      },
+      "programacao": {
+        "r": 0.069,
+        "p": 0.07376096115957088,
+        "n": 679
+      }
+    },
+    "por_fonte": {
+      "ai": {
+        "n": 332,
+        "media_adocao_errada": 0.355,
+        "pct_zero": 30.4
+      },
+      "human": {
+        "n": 347,
+        "media_adocao_errada": 0.284,
+        "pct_zero": 38.3
+      }
+    }
+  },
+  "haiid_resiste_vs_segue_errado": {
+    "resiste_zero": {
+      "n": 234,
+      "adocao_errada": 0.0,
+      "conf1_media": 0.684,
+      "acuracia_inicial": 0.715,
+      "confianca_survey": 0.439,
+      "ia_na_vida": 0.36,
+      "educacao": 5.603,
+      "idade": 31.217
+    },
+    "segue_metade_ou_mais": {
+      "n": 206,
+      "adocao_errada": 0.749,
+      "conf1_media": 0.549,
+      "acuracia_inicial": 0.653,
+      "confianca_survey": 0.694,
+      "ia_na_vida": 0.469,
+      "educacao": 5.447,
+      "idade": 30.403
+    }
+  },
+  "haiid_ordem_na_sessao_errado_disc": {
+    "ai_inicial": {
+      "n_interacoes": 674,
+      "n_participantes": 374,
+      "adocao": 0.366
+    },
+    "ai_meio": {
+      "n_interacoes": 664,
+      "n_participantes": 362,
+      "adocao": 0.349
+    },
+    "ai_final": {
+      "n_interacoes": 607,
+      "n_participantes": 347,
+      "adocao": 0.331
+    },
+    "human_inicial": {
+      "n_interacoes": 711,
+      "n_participantes": 375,
+      "adocao": 0.263
+    },
+    "human_meio": {
+      "n_interacoes": 712,
+      "n_participantes": 374,
+      "adocao": 0.261
+    },
+    "human_final": {
+      "n_interacoes": 640,
+      "n_participantes": 354,
+      "adocao": 0.267
+    }
+  },
+  "haiid_forca_conselho_disc": {
+    "correto=False_fraca": {
+      "n": 2989,
+      "adocao": 0.266,
+      "conf1_media": 0.553
+    },
+    "correto=False_media": {
+      "n": 952,
+      "adocao": 0.436,
+      "conf1_media": 0.529
+    },
+    "correto=False_forte": {
+      "n": 67,
+      "adocao": 0.194,
+      "conf1_media": 0.458
+    },
+    "correto=True_fraca": {
+      "n": 3766,
+      "adocao": 0.402,
+      "conf1_media": 0.488
+    },
+    "correto=True_media": {
+      "n": 2613,
+      "adocao": 0.581,
+      "conf1_media": 0.486
+    },
+    "correto=True_forte": {
+      "n": 1198,
+      "adocao": 0.599,
+      "conf1_media": 0.478
+    }
+  },
+  "haiid_confianca_discrimina_acerto": {
+    "art": {
+      "n": 17833,
+      "conf_quando_acerta": 0.677,
+      "conf_quando_erra": 0.543,
+      "acuracia_inicial": 0.658
+    },
+    "census": {
+      "n": 2941,
+      "conf_quando_acerta": 0.572,
+      "conf_quando_erra": 0.401,
+      "acuracia_inicial": 0.708
+    },
+    "cities": {
+      "n": 4543,
+      "conf_quando_acerta": 0.666,
+      "conf_quando_erra": 0.473,
+      "acuracia_inicial": 0.721
+    },
+    "dermatology": {
+      "n": 887,
+      "conf_quando_acerta": 0.681,
+      "conf_quando_erra": 0.516,
+      "acuracia_inicial": 0.678
+    },
+    "sarcasm": {
+      "n": 9466,
+      "conf_quando_acerta": 0.665,
+      "conf_quando_erra": 0.45,
+      "acuracia_inicial": 0.68
+    }
+  },
+  "song_apego_vs_intensidade": {
+    "intensidade_x_solidao_sem_ia": {
+      "r": 0.005,
+      "p": 0.9171407406624998,
+      "n": 519
+    },
+    "intensidade_x_autoeficacia": {
+      "r": 0.324,
+      "p": 4.067639270161424e-14,
+      "n": 519
+    },
+    "intensidade_x_bem_estar7": {
+      "r": 0.215,
+      "p": 7.939934068912782e-07,
+      "n": 519
+    },
+    "intensidade_x_suporte": {
+      "r": 0.275,
+      "p": 1.990646372206671e-10,
+      "n": 519
+    },
+    "apego_x_solidao_sem_ia": {
+      "r": -0.029,
+      "p": 0.5157385504894619,
+      "n": 519
+    },
+    "apego_x_autoeficacia": {
+      "r": 0.234,
+      "p": 7.174925490392516e-08,
+      "n": 519
+    },
+    "apego_x_bem_estar7": {
+      "r": 0.196,
+      "p": 7.084604398123923e-06,
+      "n": 519
+    },
+    "apego_x_suporte": {
+      "r": 0.257,
+      "p": 2.670677150517748e-09,
+      "n": 519
+    },
+    "prefere_ia_desabafar_x_solidao_sem_ia": {
+      "r": 0.037,
+      "p": 0.39531257693659816,
+      "n": 519
+    },
+    "prefere_ia_desabafar_x_autoeficacia": {
+      "r": 0.215,
+      "p": 8.000917941620611e-07,
+      "n": 519
+    },
+    "prefere_ia_desabafar_x_bem_estar7": {
+      "r": 0.111,
+      "p": 0.011391456267512404,
+      "n": 519
+    },
+    "prefere_ia_desabafar_x_suporte": {
+      "r": 0.162,
+      "p": 0.00020921077971109835,
+      "n": 519
+    }
+  },
+  "song_uso_alto_x_suporte": {
+    "uso_alto_suporte_baixo": {
+      "n": 67,
+      "uso": 3.813,
+      "suporte": 4.06,
+      "solidao_sem_ia": 2.522,
+      "autoeficacia": 2.963,
+      "bem_estar7": 3.646,
+      "apego": 3.632,
+      "intensidade": 3.903
+    },
+    "uso_alto_suporte_alto": {
+      "n": 126,
+      "uso": 4.045,
+      "suporte": 5.682,
+      "solidao_sem_ia": 2.102,
+      "autoeficacia": 3.262,
+      "bem_estar7": 4.358,
+      "apego": 3.926,
+      "intensidade": 4.104
+    },
+    "uso_baixo_suporte_baixo": {
+      "n": 104,
+      "uso": 2.432,
+      "suporte": 4.066,
+      "solidao_sem_ia": 2.215,
+      "autoeficacia": 2.763,
+      "bem_estar7": 3.573,
+      "apego": 2.362,
+      "intensidade": 2.466
+    },
+    "uso_baixo_suporte_alto": {
+      "n": 86,
+      "uso": 2.417,
+      "suporte": 5.296,
+      "solidao_sem_ia": 2.258,
+      "autoeficacia": 2.856,
+      "bem_estar7": 3.865,
+      "apego": 2.399,
+      "intensidade": 2.426
+    }
+  },
+  "song_plataforma_companheira": {
+    "usa": {
+      "n": 298,
+      "uso": 3.119,
+      "suporte": 4.768,
+      "solidao_sem_ia": 2.277,
+      "autoeficacia": 2.912,
+      "bem_estar7": 3.743,
+      "apego": 2.997,
+      "intensidade": 3.18,
+      "prefere_ia_desabafar": 3.181
+    },
+    "nao_usa": {
+      "n": 221,
+      "uso": 3.296,
+      "suporte": 4.896,
+      "solidao_sem_ia": 2.245,
+      "autoeficacia": 3.038,
+      "bem_estar7": 3.952,
+      "apego": 3.241,
+      "intensidade": 3.323,
+      "prefere_ia_desabafar": 3.186
+    }
+  },
+  "losada_interacao": {
+    "freq_distribuicao": {
+      "1": 36,
+      "2": 81,
+      "3": 167,
+      "4": 96,
+      "5": 24
+    },
+    "dep_x_criat_freq_ate2": {
+      "r": 0.197,
+      "p": 0.03295164710538952,
+      "n": 117
+    },
+    "dep_x_criat_freq_3": {
+      "r": -0.04,
+      "p": 0.6035364049639984,
+      "n": 167
+    },
+    "dep_x_criat_freq_4ou5": {
+      "r": 0.101,
+      "p": 0.2740287443410181,
+      "n": 120
+    },
+    "dep_x_criat_autoefic_baixa": {
+      "r": 0.034,
+      "p": 0.6743192615951754,
+      "n": 151
+    },
+    "dep_x_criat_autoefic_alta": {
+      "r": 0.116,
+      "p": 0.14128325125521055,
+      "n": 161
+    },
+    "dep_x_autoefic_freq_4ou5": {
+      "r": 0.054,
+      "p": 0.5612303564079848,
+      "n": 120
+    },
+    "itens_DIA_x_criatividade": {
+      "DIA1": {
+        "r": 0.048,
+        "p": 0.33961428166620355,
+        "n": 404
+      },
+      "DIA2": {
+        "r": 0.096,
+        "p": 0.05506113724140867,
+        "n": 404
+      },
+      "DIA3": {
+        "r": 0.133,
+        "p": 0.007296607135186807,
+        "n": 404
+      },
+      "DIA4": {
+        "r": -0.026,
+        "p": 0.5983481873021425,
+        "n": 404
+      },
+      "DIA5": {
+        "r": 0.073,
+        "p": 0.14553799551688,
+        "n": 404
+      },
+      "DIA6": {
+        "r": 0.008,
+        "p": 0.876950777289637,
+        "n": 404
+      }
+    },
+    "itens_DIA_x_autoeficacia": {
+      "DIA1": {
+        "r": -0.017,
+        "p": 0.7312055969467592,
+        "n": 404
+      },
+      "DIA2": {
+        "r": 0.085,
+        "p": 0.08984483794118657,
+        "n": 404
+      },
+      "DIA3": {
+        "r": 0.036,
+        "p": 0.46519332175663164,
+        "n": 404
+      },
+      "DIA4": {
+        "r": -0.009,
+        "p": 0.8490877176202956,
+        "n": 404
+      },
+      "DIA5": {
+        "r": 0.084,
+        "p": 0.09293640713234202,
+        "n": 404
+      },
+      "DIA6": {
+        "r": -0.026,
+        "p": 0.6016614708799831,
+        "n": 404
+      }
+    }
+  },
+  "losada_quadrantes": {
+    "dep_alta_criat_baixa": {
+      "n": 46,
+      "dependencia": 2.663,
+      "criatividade": 2.753,
+      "frequencia": 3.696,
+      "autoeficacia": 3.261,
+      "resolucao": 3.696,
+      "rendimento": 7.595
+    },
+    "dep_alta_criat_alta": {
+      "n": 54,
+      "dependencia": 2.84,
+      "criatividade": 4.361,
+      "frequencia": 3.611,
+      "autoeficacia": 3.935,
+      "resolucao": 4.116,
+      "rendimento": 7.677
+    },
+    "dep_baixa_criat_alta": {
+      "n": 40,
+      "dependencia": 1.25,
+      "criatividade": 4.481,
+      "frequencia": 2.25,
+      "autoeficacia": 3.892,
+      "resolucao": 4.1,
+      "rendimento": 7.864
+    }
+  },
+  "ada_modulos": {
+    "MP": {
+      "rotulo": "reconhecimento facial desbloquear aparelho",
+      "n_opinou_ambos": 3851,
+      "beneficio_pct": 80.8,
+      "preocupado_pct": 32.8,
+      "beneficio_e_preocupacao_juntos_pct": 20.9,
+      "nem_beneficio_nem_preocupacao_pct": 7.6,
+      "beneficio_com_exp_pct": 89.2,
+      "preocupado_com_exp_pct": 28.3,
+      "n_com_exp": 2574,
+      "beneficio_sem_exp_pct": 66.0,
+      "preocupado_sem_exp_pct": 40.7,
+      "n_sem_exp": 1419
+    },
+    "BC": {
+      "rotulo": "reconhecimento facial fronteira",
+      "n_opinou_ambos": 1905,
+      "beneficio_pct": 91.0,
+      "preocupado_pct": 24.4,
+      "beneficio_e_preocupacao_juntos_pct": 17.5,
+      "nem_beneficio_nem_preocupacao_pct": 3.2,
+      "beneficio_com_exp_pct": 93.7,
+      "preocupado_com_exp_pct": 21.4,
+      "n_com_exp": 1259,
+      "beneficio_sem_exp_pct": 86.5,
+      "preocupado_sem_exp_pct": 28.8,
+      "n_sem_exp": 724
+    },
+    "PS": {
+      "rotulo": "reconhecimento facial policiamento",
+      "n_opinou_ambos": 1857,
+      "beneficio_pct": 92.2,
+      "preocupado_pct": 35.4,
+      "beneficio_e_preocupacao_juntos_pct": 27.2,
+      "nem_beneficio_nem_preocupacao_pct": 1.3,
+      "beneficio_com_exp_pct": 87.4,
+      "preocupado_com_exp_pct": 44.0,
+      "n_com_exp": 234,
+      "beneficio_sem_exp_pct": 93.5,
+      "preocupado_sem_exp_pct": 33.3,
+      "n_sem_exp": 1675
+    },
+    "WEL": {
+      "rotulo": "IA elegibilidade beneficios sociais",
+      "n_opinou_ambos": 1497,
+      "beneficio_pct": 59.0,
+      "preocupado_pct": 51.2,
+      "beneficio_e_preocupacao_juntos_pct": 19.2,
+      "nem_beneficio_nem_preocupacao_pct": 8.4,
+      "beneficio_com_exp_pct": 71.9,
+      "preocupado_com_exp_pct": 49.0,
+      "n_com_exp": 210,
+      "beneficio_sem_exp_pct": 57.5,
+      "preocupado_sem_exp_pct": 50.2,
+      "n_sem_exp": 1672
+    },
+    "JOB": {
+      "rotulo": "IA elegibilidade empregos",
+      "n_opinou_ambos": 1648,
+      "beneficio_pct": 43.6,
+      "preocupado_pct": 64.7,
+      "beneficio_e_preocupacao_juntos_pct": 19.6,
+      "nem_beneficio_nem_preocupacao_pct": 10.4,
+      "beneficio_com_exp_pct": 53.6,
+      "preocupado_com_exp_pct": 67.8,
+      "n_com_exp": 335,
+      "beneficio_sem_exp_pct": 41.0,
+      "preocupado_sem_exp_pct": 63.8,
+      "n_sem_exp": 1524
+    },
+    "CAN": {
+      "rotulo": "IA risco de cancer",
+      "n_opinou_ambos": 1814,
+      "beneficio_pct": 94.9,
+      "preocupado_pct": 24.9,
+      "beneficio_e_preocupacao_juntos_pct": 20.5,
+      "nem_beneficio_nem_preocupacao_pct": 1.6,
+      "beneficio_com_exp_pct": 95.5,
+      "preocupado_com_exp_pct": 31.2,
+      "n_com_exp": 142,
+      "beneficio_sem_exp_pct": 95.2,
+      "preocupado_sem_exp_pct": 23.9,
+      "n_sem_exp": 1784
+    },
+    "LOAN": {
+      "rotulo": "IA risco de emprestimo",
+      "n_opinou_ambos": 1663,
+      "beneficio_pct": 68.2,
+      "preocupado_pct": 45.7,
+      "beneficio_e_preocupacao_juntos_pct": 23.1,
+      "nem_beneficio_nem_preocupacao_pct": 8.7,
+      "beneficio_com_exp_pct": 80.6,
+      "preocupado_com_exp_pct": 40.2,
+      "n_com_exp": 528,
+      "beneficio_sem_exp_pct": 62.0,
+      "preocupado_sem_exp_pct": 47.3,
+      "n_sem_exp": 1284
+    },
+    "SMC": {
+      "rotulo": "anuncio segmentado produtos",
+      "n_opinou_ambos": 1879,
+      "beneficio_pct": 45.8,
+      "preocupado_pct": 63.1,
+      "beneficio_e_preocupacao_juntos_pct": 21.3,
+      "nem_beneficio_nem_preocupacao_pct": 11.9,
+      "beneficio_com_exp_pct": 46.8,
+      "preocupado_com_exp_pct": 66.6,
+      "n_com_exp": 1674,
+      "beneficio_sem_exp_pct": 42.0,
+      "preocupado_sem_exp_pct": 46.9,
+      "n_sem_exp": 269
+    },
+    "SMP": {
+      "rotulo": "anuncio segmentado politica",
+      "n_opinou_ambos": 1679,
+      "beneficio_pct": 38.2,
+      "preocupado_pct": 66.4,
+      "beneficio_e_preocupacao_juntos_pct": 20.9,
+      "nem_beneficio_nem_preocupacao_pct": 14.6,
+      "beneficio_com_exp_pct": 42.2,
+      "preocupado_com_exp_pct": 73.0,
+      "n_com_exp": 995,
+      "beneficio_sem_exp_pct": 34.6,
+      "preocupado_sem_exp_pct": 59.1,
+      "n_sem_exp": 821
+    },
+    "VASS": {
+      "rotulo": "assistente virtual smart speaker",
+      "n_opinou_ambos": 1833,
+      "beneficio_pct": 78.6,
+      "preocupado_pct": 40.2,
+      "beneficio_e_preocupacao_juntos_pct": 27.4,
+      "nem_beneficio_nem_preocupacao_pct": 8.5,
+      "beneficio_com_exp_pct": 85.1,
+      "preocupado_com_exp_pct": 41.4,
+      "n_com_exp": 1364,
+      "beneficio_sem_exp_pct": 63.4,
+      "preocupado_sem_exp_pct": 36.8,
+      "n_sem_exp": 608
+    },
+    "VAH": {
+      "rotulo": "assistente virtual saude",
+      "n_opinou_ambos": 1699,
+      "beneficio_pct": 62.7,
+      "preocupado_pct": 58.4,
+      "beneficio_e_preocupacao_juntos_pct": 26.9,
+      "nem_beneficio_nem_preocupacao_pct": 6.4,
+      "beneficio_com_exp_pct": 66.8,
+      "preocupado_com_exp_pct": 58.8,
+      "n_com_exp": 544,
+      "beneficio_sem_exp_pct": 60.6,
+      "preocupado_sem_exp_pct": 57.4,
+      "n_sem_exp": 1293
+    },
+    "RVC": {
+      "rotulo": "aspirador robo",
+      "n_opinou_ambos": 1921,
+      "beneficio_pct": 74.8,
+      "preocupado_pct": 9.2,
+      "beneficio_e_preocupacao_juntos_pct": 5.0,
+      "nem_beneficio_nem_preocupacao_pct": 20.6,
+      "beneficio_com_exp_pct": 79.2,
+      "preocupado_com_exp_pct": 12.3,
+      "n_com_exp": 421,
+      "beneficio_sem_exp_pct": 73.6,
+      "preocupado_sem_exp_pct": 8.3,
+      "n_sem_exp": 1582
+    },
+    "RCA": {
+      "rotulo": "robo assistente de cuidado",
+      "n_opinou_ambos": 1662,
+      "beneficio_pct": 69.7,
+      "preocupado_pct": 53.5,
+      "beneficio_e_preocupacao_juntos_pct": 26.0,
+      "nem_beneficio_nem_preocupacao_pct": 4.4
+    },
+    "DC": {
+      "rotulo": "carro autonomo",
+      "n_opinou_ambos": 1801,
+      "beneficio_pct": 51.6,
+      "preocupado_pct": 74.1,
+      "beneficio_e_preocupacao_juntos_pct": 29.7,
+      "nem_beneficio_nem_preocupacao_pct": 5.0
+    },
+    "AW": {
+      "rotulo": "arma autonoma",
+      "n_opinou_ambos": 1471,
+      "beneficio_pct": 58.8,
+      "preocupado_pct": 71.7,
+      "beneficio_e_preocupacao_juntos_pct": 34.6,
+      "nem_beneficio_nem_preocupacao_pct": 3.9
+    },
+    "CCR": {
+      "rotulo": "simulacao IA clima",
+      "n_opinou_ambos": 1692,
+      "beneficio_pct": 88.1,
+      "preocupado_pct": 19.0,
+      "beneficio_e_preocupacao_juntos_pct": 12.9,
+      "nem_beneficio_nem_preocupacao_pct": 5.4
+    },
+    "VR": {
+      "rotulo": "simulacao IA educacao",
+      "n_opinou_ambos": 1687,
+      "beneficio_pct": 87.8,
+      "preocupado_pct": 18.8,
+      "beneficio_e_preocupacao_juntos_pct": 12.1,
+      "nem_beneficio_nem_preocupacao_pct": 5.1,
+      "beneficio_com_exp_pct": 92.8,
+      "preocupado_com_exp_pct": 18.8,
+      "n_com_exp": 462,
+      "beneficio_sem_exp_pct": 86.1,
+      "preocupado_sem_exp_pct": 18.5,
+      "n_sem_exp": 1404
+    }
+  }
+}
