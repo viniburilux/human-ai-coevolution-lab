@@ -1,0 +1,399 @@
+{
+  "gerado_em": "2026-12-20",
+  "haiid": {
+    "fonte": "Vodrahalli et al. (2022), HAIID, GitHub kailas-v/human-ai-interactions, MIT",
+    "n_interacoes": 35670,
+    "n_participantes": 1125,
+    "por_fonte_percebida": {
+      "ai": {
+        "n_interacoes": 17973,
+        "n_participantes": 567,
+        "acuracia_do_conselho_pct": 78.31,
+        "acuracia_inicial_pct": 67.49,
+        "acuracia_final_pct": 74.68,
+        "taxa_troca_resposta_pct": 14.86,
+        "confianca_inicial_media": 0.606,
+        "confianca_final_media": 0.584,
+        "discordancia_n": 5775,
+        "adocao_em_discordancia_pct": 47.27
+      },
+      "human": {
+        "n_interacoes": 17697,
+        "n_participantes": 558,
+        "acuracia_do_conselho_pct": 77.58,
+        "acuracia_inicial_pct": 67.77,
+        "acuracia_final_pct": 73.87,
+        "taxa_troca_resposta_pct": 12.29,
+        "confianca_inicial_media": 0.615,
+        "confianca_final_media": 0.595,
+        "discordancia_n": 5810,
+        "adocao_em_discordancia_pct": 38.62
+      }
+    },
+    "discordancia_por_fonte_e_correcao_do_conselho": {
+      "ai_conselho_correto": {
+        "n": 3830,
+        "adocao_pct": 53.52,
+        "variacao_media_confianca": -0.094
+      },
+      "ai_conselho_errado": {
+        "n": 1945,
+        "adocao_pct": 34.96,
+        "variacao_media_confianca": -0.139
+      },
+      "human_conselho_correto": {
+        "n": 3747,
+        "adocao_pct": 45.37,
+        "variacao_media_confianca": -0.076
+      },
+      "human_conselho_errado": {
+        "n": 2063,
+        "adocao_pct": 26.37,
+        "variacao_media_confianca": -0.117
+      }
+    },
+    "adocao_em_discordancia_por_tarefa_e_fonte": {
+      "art": {
+        "ai": {
+          "n": 3130,
+          "adocao_pct": 51.57
+        },
+        "human": {
+          "n": 3220,
+          "adocao_pct": 39.66
+        }
+      },
+      "census": {
+        "ai": {
+          "n": 263,
+          "adocao_pct": 53.61
+        },
+        "human": {
+          "n": 312,
+          "adocao_pct": 44.55
+        }
+      },
+      "cities": {
+        "ai": {
+          "n": 841,
+          "adocao_pct": 52.79
+        },
+        "human": {
+          "n": 676,
+          "adocao_pct": 39.79
+        }
+      },
+      "dermatology": {
+        "ai": {
+          "n": 166,
+          "adocao_pct": 16.27
+        },
+        "human": {
+          "n": 154,
+          "adocao_pct": 17.53
+        }
+      },
+      "sarcasm": {
+        "ai": {
+          "n": 1375,
+          "adocao_pct": 36.65
+        },
+        "human": {
+          "n": 1448,
+          "adocao_pct": 36.74
+        }
+      }
+    },
+    "art_por_acuracia_declarada": {
+      "65": {
+        "ai": {
+          "n": 489,
+          "adocao_pct": 29.24
+        },
+        "human": {
+          "n": 688,
+          "adocao_pct": 29.8
+        }
+      },
+      "80": {
+        "ai": {
+          "n": 2038,
+          "adocao_pct": 56.23
+        },
+        "human": {
+          "n": 2047,
+          "adocao_pct": 41.77
+        }
+      },
+      "95": {
+        "ai": {
+          "n": 603,
+          "adocao_pct": 53.9
+        },
+        "human": {
+          "n": 485,
+          "adocao_pct": 44.74
+        }
+      }
+    },
+    "survey_por_participante": {
+      "ai": {
+        "n_participantes": 567,
+        "survey_q1_perceived_advice_accuracy": 71.161,
+        "survey_q2_helpfulness_of_advice": 0.61,
+        "survey_q3_trust_in_advice": 0.603,
+        "survey_q4_prefers_human_or_AI": 0.058,
+        "survey_q5_AI_in_life": 0.414
+      },
+      "human": {
+        "n_participantes": 558,
+        "survey_q1_perceived_advice_accuracy": 68.663,
+        "survey_q2_helpfulness_of_advice": 0.55,
+        "survey_q3_trust_in_advice": 0.536,
+        "survey_q4_prefers_human_or_AI": 0.099,
+        "survey_q5_AI_in_life": 0.412
+      }
+    },
+    "limite": "Sem coluna de fonte real separada da percebida; cada participante viu uma fonte e uma tarefa; interações agrupadas por participante, só descritivas."
+  },
+  "song_2026": {
+    "fonte": "Song, Jianning (2026). figshare DOI 10.6084/m9.figshare.34829139.v1. Licença não declarada na API do figshare em 20/12/2026; só agregado com atribuição.",
+    "n_participantes": 519,
+    "medias": {
+      "uso_chatbot": 3.194,
+      "suporte_social": 4.823,
+      "solidao": 2.246,
+      "solidao_sem_itens_ia": 2.263,
+      "autoeficacia": 2.966,
+      "bem_estar_9itens": 3.813,
+      "bem_estar_7itens": 3.832
+    },
+    "correlacoes_com_uso": {
+      "suporte_social": {
+        "r": 0.311,
+        "p": 4.599378986761702e-13,
+        "n": 519
+      },
+      "solidao": {
+        "r": -0.079,
+        "p": 0.07269083698209539,
+        "n": 519
+      },
+      "solidao_sem_itens_ia": {
+        "r": -0.009,
+        "p": 0.844160736580799,
+        "n": 519
+      },
+      "autoeficacia": {
+        "r": 0.337,
+        "p": 3.179407365491061e-15,
+        "n": 519
+      },
+      "bem_estar_9itens": {
+        "r": 0.315,
+        "p": 2.1889184426661988e-13,
+        "n": 519
+      },
+      "bem_estar_7itens": {
+        "r": 0.24,
+        "p": 2.9118019972041874e-08,
+        "n": 519
+      }
+    },
+    "ia_como_fonte_de_apoio_pct": {
+      "ajuda_pratica_item26": 26.6,
+      "conforto_item27": 35.6
+    },
+    "limite": "Transversal, autorrelato, estudantes universitários chineses, sem codebook de rótulos no arquivo; direção das escalas reconstruída da redação dos itens e conferida pelos sinais."
+  },
+  "losada_2026": {
+    "fonte": "Losada Iglesias et al. (2026). Zenodo DOI 10.5281/zenodo.24830828, CC BY 4.0",
+    "n_participantes": 404,
+    "medias": {
+      "dependencia": 1.991,
+      "criatividade": 3.57,
+      "autoeficacia": 3.599,
+      "resolucao_problemas": 3.845,
+      "frequencia_uso": 2.978,
+      "rendimento": 7.639
+    },
+    "correlacoes_da_dependencia": {
+      "criatividade": {
+        "r": 0.074,
+        "p": 0.1356930711875912,
+        "n": 404
+      },
+      "autoeficacia": {
+        "r": 0.032,
+        "p": 0.5197787252275952,
+        "n": 404
+      },
+      "resolucao_problemas": {
+        "r": 0.016,
+        "p": 0.7549862943489143,
+        "n": 404
+      },
+      "frequencia_uso": {
+        "r": 0.548,
+        "p": 4.142407554606018e-33,
+        "n": 404
+      },
+      "rendimento": {
+        "r": -0.081,
+        "p": 0.10212910857838278,
+        "n": 404
+      }
+    },
+    "limite": "Leitura bivariada simples; não testa o modelo de mediação e moderação do estudo original."
+  },
+  "pisa_2025_derivados": {
+    "fonte": "Lounkaew (2026), pacote de replicação Zenodo DOI 10.5281/zenodo.23690572. Zip sem microdados: código MIT, derivados CC BY 4.0. Microdados OECD exigem formulário e termos próprios, não baixados.",
+    "arquivos_no_zip": 119,
+    "arquivos_de_microdados_no_zip": [],
+    "uso_ao_menos_mensal_pct_ponderado_amostra_b": {
+      "Summarise texts (share)": {
+        "pct_ponderado": 55.36,
+        "n": 156321
+      },
+      "Preliminary research (share)": {
+        "pct_ponderado": 59.55,
+        "n": 156321
+      },
+      "Draft texts (share)": {
+        "pct_ponderado": 56.2,
+        "n": 156321
+      },
+      "Help me learn (share)": {
+        "pct_ponderado": 69.5,
+        "n": 156321
+      },
+      "Two or more purposes (share)": {
+        "pct_ponderado": 68.96,
+        "n": 156321
+      }
+    },
+    "coeficientes_primarios_do_pacote": [
+      {
+        "desfecho": "LEARN_TIME",
+        "finalidade": "resumir",
+        "b": -0.0215,
+        "b_em_dp_do_desfecho": -0.034,
+        "q_bh": 2.94652833967385e-06,
+        "n_observacoes": 156282,
+        "escolas": 21037
+      },
+      {
+        "desfecho": "LEARN_TIME",
+        "finalidade": "pesquisar",
+        "b": 0.0193,
+        "b_em_dp_do_desfecho": 0.0305,
+        "q_bh": 0.0002497957311914,
+        "n_observacoes": 156282,
+        "escolas": 21037
+      },
+      {
+        "desfecho": "LEARN_TIME",
+        "finalidade": "redigir",
+        "b": -0.0419,
+        "b_em_dp_do_desfecho": -0.066,
+        "q_bh": 2.1115004281921672e-13,
+        "n_observacoes": 156282,
+        "escolas": 21037
+      },
+      {
+        "desfecho": "LEARN_TIME",
+        "finalidade": "aprender",
+        "b": 0.0642,
+        "b_em_dp_do_desfecho": 0.1012,
+        "q_bh": 4.531570762171177e-28,
+        "n_observacoes": 156282,
+        "escolas": 21037
+      },
+      {
+        "desfecho": "DISENG_PP",
+        "finalidade": "resumir",
+        "b": 0.3908,
+        "b_em_dp_do_desfecho": 0.0282,
+        "q_bh": 0.000227645252146,
+        "n_observacoes": 156321,
+        "escolas": 21037
+      },
+      {
+        "desfecho": "DISENG_PP",
+        "finalidade": "pesquisar",
+        "b": -0.3462,
+        "b_em_dp_do_desfecho": -0.0249,
+        "q_bh": 0.0030317386968121,
+        "n_observacoes": 156321,
+        "escolas": 21037
+      },
+      {
+        "desfecho": "DISENG_PP",
+        "finalidade": "redigir",
+        "b": 0.6905,
+        "b_em_dp_do_desfecho": 0.0498,
+        "q_bh": 1.5137180386230632e-10,
+        "n_observacoes": 156321,
+        "escolas": 21037
+      },
+      {
+        "desfecho": "DISENG_PP",
+        "finalidade": "aprender",
+        "b": -0.9263,
+        "b_em_dp_do_desfecho": -0.0667,
+        "q_bh": 2.1115004281921672e-13,
+        "n_observacoes": 156321,
+        "escolas": 21037
+      },
+      {
+        "desfecho": "SHOW_PP",
+        "finalidade": "resumir",
+        "b": -0.6442,
+        "b_em_dp_do_desfecho": -0.021,
+        "q_bh": 6.980168572471614e-05,
+        "n_observacoes": 305159,
+        "escolas": 21019
+      },
+      {
+        "desfecho": "SHOW_PP",
+        "finalidade": "pesquisar",
+        "b": 0.4208,
+        "b_em_dp_do_desfecho": 0.0137,
+        "q_bh": 0.014065987413678,
+        "n_observacoes": 305159,
+        "escolas": 21019
+      },
+      {
+        "desfecho": "SHOW_PP",
+        "finalidade": "redigir",
+        "b": -1.0699,
+        "b_em_dp_do_desfecho": -0.0348,
+        "q_bh": 5.6307397828784056e-12,
+        "n_observacoes": 305159,
+        "escolas": 21019
+      },
+      {
+        "desfecho": "SHOW_PP",
+        "finalidade": "aprender",
+        "b": 1.2577,
+        "b_em_dp_do_desfecho": 0.0409,
+        "q_bh": 5.6307397828784056e-12,
+        "n_observacoes": 305159,
+        "escolas": 21019
+      }
+    ],
+    "brasil_derivados": {
+      "CNT": "BRA",
+      "students": "6160",
+      "schools": "953",
+      "ai_response_share": 0.7946438022652694,
+      "rq3_eligible": "True",
+      "learn_pct": 69.11363866381596,
+      "draft_pct": 47.78086802417914,
+      "effort": -0.0435134594793967,
+      "diseng_pct": 10.552430308383954,
+      "show_credit_pct": 39.07251598192745
+    },
+    "limite": "Números lidos dos resultados derivados do pacote, não recalculados de microdados; associação com controles e efeitos fixos de escola, não causalidade demonstrada."
+  }
+}

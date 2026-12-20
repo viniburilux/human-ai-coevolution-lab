@@ -21,8 +21,11 @@ Regras de leitura:
    baixados ficam fora do pacote público, em pasta local ignorada pelo git.
 
 Primeira leitura já rodada: [primeira-leitura.md](primeira-leitura.md).
-Script reproduzível: [scripts/baixar_e_analisar.py](scripts/baixar_e_analisar.py).
-Resultados agregados: [resultados.json](resultados.json).
+Segunda leitura já rodada: [segunda-leitura.md](segunda-leitura.md).
+Scripts reproduzíveis: [scripts/baixar_e_analisar.py](scripts/baixar_e_analisar.py)
+e [scripts/segunda_leitura.py](scripts/segunda_leitura.py).
+Resultados agregados: [resultados.json](resultados.json) e
+[resultados-segunda-leitura.json](resultados-segunda-leitura.json).
 
 ## Baixadas e abertas em 20/12/2026
 
@@ -45,9 +48,11 @@ Resultados agregados: [resultados.json](resultados.json).
 
 - Fonte: figshare, DOI 10.6084/m9.figshare.35303794, manuscrito sobre
   interação humano e IA generativa e resiliência cognitiva.
-- Licença: não declarada na API do figshare na checagem de 20/12/2026.
-  Por isso aqui só entra análise agregada com atribuição, sem redistribuir
-  linhas. Confirmar a licença na página antes de qualquer reuso maior.
+- Licença: não declarada na API do figshare nas checagens de 20/12/2026,
+  campo de licença nulo na API pública. Um espelho de terceiros afirma
+  CC BY 4.0, mas isso conflita com a fonte primária e não basta para
+  redistribuir. Por isso aqui só entra análise agregada com atribuição,
+  sem redistribuir linhas, até confirmação do autor ou da página oficial.
 - População: 801 mestrandos de uma universidade chinesa, amostra estratificada
   de um universo de 2.654 alunos de primeiro ano de mestrado.
 - Variáveis: 88 campos. Uso acadêmico de IA, letramento em IA e digital,
@@ -77,28 +82,64 @@ Resultados agregados: [resultados.json](resultados.json).
   chatbots generativos. Quem já tinha experiência pessoal via mais benefício.
   Não mede aprendizagem nem dependência, então é contexto, não teste.
 
-## Verificadas na fonte em 20/12/2026, ainda não baixadas
-
-### Human-AI Interactions, HAIID 2022. Parcialmente compatível.
+### HAIID 2022, interações humano e IA. Parcialmente compatível. Lido na segunda leitura.
 
 - Fonte: Vodrahalli, Daneshjou, Gerstenberg e Zou, AIES 2022,
   https://github.com/kailas-v/human-ai-interactions. Licença MIT.
-- Mais de 30.000 interações de crowdworkers e dermatologistas em 5 tarefas de
-  classificação. Resposta antes e depois do conselho, fonte percebida do
-  conselho (humano ou IA), acurácia declarada, confiança e utilidade.
-- Leitura para o lab: mede o que acontece com o julgamento da pessoa quando
-  recebe conselho atribuído a IA. É reliance em tarefa, primo do nosso
-  indicador de perceber quando a IA erra.
+- 35.670 interações de 1.125 participantes em 5 tarefas de classificação.
+  Resposta antes e depois do conselho, fonte percebida (humano ou IA),
+  acurácia declarada, confiança e utilidade. São interações, não pessoas.
+- Arquivo baixado: haiid_dataset.csv, 8,8 MB, dentro de clone local de
+  cerca de 35 MB com as tarefas. Fora do repo público.
+- Leitura para o lab: em discordância inicial, conselho percebido como IA
+  foi adotado em 47,27% contra 38,62% do humano, inclusive quando o
+  conselho estava errado. Detalhe em [segunda-leitura.md](segunda-leitura.md).
 
-### Song 2026, uso de chatbot e bem-estar. Parcialmente compatível.
+### Song 2026, uso de chatbot e bem-estar. Parcialmente compatível. Lido na segunda leitura.
 
 - Fonte: Song, Jianning, figshare, DOI 10.6084/m9.figshare.34829139.v1.
-  Licença CC BY 4.0. Verificado via espelho do Item Response Warehouse,
-  porque a página direta do figshare retornou erro na checagem.
-- 519 estudantes universitários chineses. Uso de chatbot, bem-estar,
-  autoeficácia, suporte social e solidão, 48 itens identificados no espelho.
-- Leitura para o lab: autoeficácia e uso habitual conversam com dependência
-  e confiança para resolver problema novo. Bem-estar é contexto.
+- Licença: não declarada na API do figshare na checagem de 20/12/2026,
+  campo nulo, apesar de o mapa inicial dizer CC BY 4.0. Só agregado com
+  atribuição aqui, sem redistribuir linhas.
+- 519 estudantes universitários chineses, 54 itens numerados, 75 colunas
+  com multiescolhas expandidas. Uso de chatbot, suporte social, solidão,
+  autoeficácia e bem-estar.
+- Arquivo baixado: planilha de 127 KB, fora do repo público.
+- Leitura para o lab: uso anda com autoeficácia (r = 0,337) e suporte
+  social (r = 0,311), e não anda com menos solidão quando saem os itens
+  que contam a IA como companhia (r = -0,009).
+
+### Losada et al. 2026, dependência, criatividade e autoeficácia. Parcialmente compatível. Lido na segunda leitura.
+
+- Fonte: Losada Iglesias, Sainz De La Maza, Campo Carrasco e Delgado De
+  Frutos, University of the Basque Country, Zenodo DOI 10.5281/zenodo.24830828.
+  Licença CC BY 4.0 confirmada na API do Zenodo.
+- 404 universitários de Ciências da Educação. Dependência de IA generativa,
+  criatividade autopercibida, autoeficácia, resolução de problemas e
+  frequência de uso, escala de 1 a 5.
+- Arquivos baixados: CSV de 43 KB, SPSS, codebook e script R, total de
+  cerca de 187 KB, fora do repo público.
+- Leitura para o lab: dependência anda com frequência de uso (r = 0,548) e
+  quase não anda com criatividade (r = 0,074), autoeficácia (r = 0,032) ou
+  resolução de problemas (r = 0,016) na conta bivariada simples.
+
+### PISA 2025, pacote de replicação. Parcialmente compatível. Derivados lidos, microdados bloqueados por formulário.
+
+- Fonte: Lounkaew, Thammasat University, Zenodo DOI 10.5281/zenodo.23690572.
+- Correção ao mapa inicial: o zip do Zenodo, 3,2 MB e 119 arquivos, não
+  contém microdados de estudantes. Contém código MIT e resultados
+  derivados CC BY 4.0. Os microdados são da OECD e exigem formulário com
+  instituição, contato e projeto, sob termos que proíbem redistribuir.
+  Formulário não preenchido.
+- Nos derivados: amostra B de 156.321 estudantes de 15 anos, 21.037
+  escolas, 76 sistemas. Finalidade de uso do chatbot ao menos mensal:
+  aprender 69,50%, pesquisar 59,55%, redigir 56,20%, resumir 55,36%.
+- Leitura para o lab: finalidade separa sinais opostos. Aprender e
+  pesquisar andam com mais transferência e menos desengajamento nos
+  modelos do pacote, resumir e redigir andam no sentido contrário.
+  Detalhe em [segunda-leitura.md](segunda-leitura.md).
+
+## Verificadas na fonte, ainda não baixadas
 
 ### Talking Surveys 2026, agente conversacional em questionário. Contextual.
 
@@ -116,13 +157,6 @@ Estes itens vieram do primeiro mapa do observatório e ainda não foram
 reconferidos um a um nesta rodada. Tratar número e licença como provisórios
 até a conferência.
 
-- PISA 2025, pacote de replicação. Parcialmente compatível. Cerca de 156 mil
-  estudantes de 15 anos, uso de chatbot ligado a comportamento ao aprender e
-  transferência para problemas novos. Termos OECD para os dados. Escala máxima,
-  população adolescente escolar.
-- Losada et al. 2026. Parcialmente compatível. 404 universitários na Espanha,
-  dependência de IA, criatividade, autoeficácia e resolução de problemas.
-  Zenodo 24830828, CC BY 4.0 segundo o mapa.
 - Dhammapeera 2026. Parcialmente compatível. 668 usuários na Tailândia, escala
   de dependência de IA generativa em 11 itens. figshare 32668896.
 - Luo e Zhang 2026. Parcialmente compatível. 476 funcionários na China,
@@ -155,9 +189,11 @@ sendo só nossa, e é aí que o piloto mora.
 
 ## Próximos movimentos
 
-1. Baixar HAIID e Song, que têm licença clara, e rodar a segunda leitura.
-2. Conferir na fonte os itens mapeados em 19/12, começando por PISA e Losada.
-3. Confirmar a licença do Liu e avisar o Ada Lovelace Institute do uso,
-   como o README deles pede.
-4. Cruzar, lado a lado e sem empilhar, o que cada base diz sobre a mesma
-   pergunta: delegar mais anda com fazer pior sem a IA, ou com fazer melhor?
+1. Trazer a distinção de finalidade de uso do PISA para o instrumento do
+   lab: resumir, pesquisar, redigir, aprender, por tarefa.
+2. Decidir se vale preencher o formulário OECD para abrir os microdados
+   do PISA com as nossas perguntas, sob os termos deles.
+3. Confirmar a licença de Liu e Song com os autores, e avisar o Ada
+   Lovelace Institute do uso, como o README deles pede.
+4. Conferir na fonte os itens restantes do mapa de 19/12 e baixar Talking
+   Surveys se o formato de conversa virar prioridade da jornada.
