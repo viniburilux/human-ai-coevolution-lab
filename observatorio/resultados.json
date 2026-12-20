@@ -1,0 +1,187 @@
+{
+  "gerado_em": "2026-12-20",
+  "shi_2026": {
+    "fonte": "Shi, Mo (2026). Harvard Dataverse, CC0, DOI 10.7910/DVN/QKL3Q6",
+    "n_participantes": 1166,
+    "ondas": [
+      {
+        "onda": 1,
+        "n_offloading": 1166,
+        "offloading_media": 3.139,
+        "acuracia_sem_ia_media": 55.73,
+        "confianca_media": 64.2,
+        "vies_calibracao_medio": 8.46,
+        "dias_ia_media": 2.686
+      },
+      {
+        "onda": 2,
+        "n_offloading": 961,
+        "offloading_media": 3.271,
+        "acuracia_sem_ia_media": 58.15,
+        "confianca_media": 64.75,
+        "vies_calibracao_medio": 6.6,
+        "dias_ia_media": 2.886
+      },
+      {
+        "onda": 3,
+        "n_offloading": 869,
+        "offloading_media": 3.365,
+        "acuracia_sem_ia_media": 59.0,
+        "confianca_media": 65.8,
+        "vies_calibracao_medio": 6.81,
+        "dias_ia_media": 3.001
+      },
+      {
+        "onda": 4,
+        "n_offloading": 806,
+        "offloading_media": 3.445,
+        "acuracia_sem_ia_media": 60.03,
+        "confianca_media": 66.24,
+        "vies_calibracao_medio": 6.21,
+        "dias_ia_media": 3.068
+      },
+      {
+        "onda": 5,
+        "n_offloading": 743,
+        "offloading_media": 3.608,
+        "acuracia_sem_ia_media": 61.72,
+        "confianca_media": 66.97,
+        "vies_calibracao_medio": 5.25,
+        "dias_ia_media": 3.185
+      },
+      {
+        "onda": 6,
+        "n_offloading": 702,
+        "offloading_media": 3.604,
+        "acuracia_sem_ia_media": 62.27,
+        "confianca_media": 67.49,
+        "vies_calibracao_medio": 5.22,
+        "dias_ia_media": 3.306
+      }
+    ],
+    "entre_pessoas_medias_da_pessoa": {
+      "offloading_x_acuracia_sem_ia": {
+        "r": -0.144,
+        "n": 1161
+      },
+      "offloading_x_confianca": {
+        "r": -0.023,
+        "n": 1161
+      },
+      "offloading_x_vies_calibracao": {
+        "r": 0.189,
+        "n": 1161
+      },
+      "dias_ia_x_offloading": {
+        "r": 0.835,
+        "n": 1166
+      },
+      "letramento_ia_x_offloading": {
+        "r": 0.265,
+        "n": 1166
+      },
+      "letramento_ia_x_acuracia": {
+        "r": -0.006,
+        "n": 1161
+      }
+    },
+    "dentro_da_pessoa_onda1_para_onda6": {
+      "delta_offloading_medio": 0.526,
+      "delta_acuracia_medio": 4.77,
+      "delta_vies_medio": -2.4,
+      "n_com_onda1_e_onda6": 702,
+      "delta_offloading_x_delta_acuracia": {
+        "r": 0.02,
+        "n": 651
+      },
+      "delta_offloading_x_delta_vies": {
+        "r": 0.014,
+        "n": 651
+      },
+      "delta_offloading_x_delta_confianca": {
+        "r": 0.044,
+        "n": 651
+      }
+    },
+    "limite": "Correlações descritivas, sem os controles do modelo original (RI-CLPM). Atrito entre ondas existe: n cai da onda 1 para a 6."
+  },
+  "liu_2026": {
+    "fonte": "Liu (2026). figshare, DOI 10.6084/m9.figshare.35303794. Licença não declarada na API do figshare na checagem de 20/12/2026; uso aqui é análise agregada com atribuição, sem redistribuir linhas.",
+    "n_participantes": 801,
+    "medias_dos_indices": {
+      "uso_academico": 3.954,
+      "dependencia_conversacional": 3.348,
+      "julgamento_independente": 3.882,
+      "verificacao_critica": 3.495,
+      "letramento_ia": 3.854,
+      "dias_semana": 3.08,
+      "horas_dia": 2.456
+    },
+    "escalas": "uso 1 a 6, dependência 1 a 6, julgamento e verificação e letramento 1 a 5, dias 1 a 4, horas 1 a 5",
+    "correlacoes": {
+      "uso_academico_x_dependencia_conversacional": {
+        "r": 0.436,
+        "n": 801
+      },
+      "uso_academico_x_julgamento_independente": {
+        "r": 0.194,
+        "n": 801
+      },
+      "dependencia_conversacional_x_julgamento_independente": {
+        "r": 0.116,
+        "n": 801
+      },
+      "dependencia_conversacional_x_verificacao_critica": {
+        "r": 0.194,
+        "n": 801
+      },
+      "letramento_ia_x_dependencia_conversacional": {
+        "r": 0.279,
+        "n": 801
+      },
+      "letramento_ia_x_julgamento_independente": {
+        "r": 0.355,
+        "n": 801
+      },
+      "dias_semana_x_dependencia_conversacional": {
+        "r": 0.378,
+        "n": 801
+      },
+      "horas_dia_x_dependencia_conversacional": {
+        "r": 0.326,
+        "n": 801
+      }
+    },
+    "limite": "Transversal e autorrelato de uma única universidade. Correlação não mostra direção: dependência pode acompanhar julgamento menor, ou o inverso, ou uma terceira variável."
+  },
+  "ada_lovelace_2023": {
+    "fonte": "Ada Lovelace Institute e Alan Turing Institute (2023), campo nov-dez/2022. Uso livre com crédito, segundo o README do repositório.",
+    "n_linhas_no_csv": 4012,
+    "n_reportado_no_readme": 4010,
+    "assistentes_virtuais_smart_speakers": {
+      "ja_ouviu_falar_pct_ponderado": 81.6,
+      "alguma_experiencia_pessoal_pct_ponderado": 66.4,
+      "ve_beneficio_pct_entre_quem_opinou": 78.6,
+      "preocupado_pct_entre_quem_opinou": 40.2,
+      "ve_beneficio_com_experiencia_pct": 85.1,
+      "preocupado_com_experiencia_pct": 41.4,
+      "n_com_experiencia": 1364,
+      "ve_beneficio_sem_experiencia_pct": 63.4,
+      "preocupado_sem_experiencia_pct": 36.8,
+      "n_sem_experiencia": 608
+    },
+    "assistentes_virtuais_saude": {
+      "ja_ouviu_falar_pct_ponderado": 44.6,
+      "alguma_experiencia_pessoal_pct_ponderado": 30.2,
+      "ve_beneficio_pct_entre_quem_opinou": 62.7,
+      "preocupado_pct_entre_quem_opinou": 58.4,
+      "ve_beneficio_com_experiencia_pct": 66.8,
+      "preocupado_com_experiencia_pct": 58.8,
+      "n_com_experiencia": 544,
+      "ve_beneficio_sem_experiencia_pct": 60.6,
+      "preocupado_sem_experiencia_pct": 57.4,
+      "n_sem_experiencia": 1293
+    },
+    "limite": "Atitude de 2022, antes da popularização dos chatbots generativos. Mede benefício e preocupação percebidos, não aprendizagem nem dependência."
+  }
+}

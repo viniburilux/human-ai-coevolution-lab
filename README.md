@@ -70,6 +70,7 @@ Este laboratório foi construído por múltiplas IAs trabalhando com um humano, 
 - [Hipóteses H1 a H6](docs/hipoteses.md)
 - [Mecanismos de coordenação cognitiva](docs/mecanismos.md)
 - [Formulário de pesquisa: enviar meu resultado](docs/formulario.md)
+- [Observatório de pesquisas e datasets](observatorio/README.md), reaproveitamento de bases abertas com primeira leitura em [observatorio/primeira-leitura.md](observatorio/primeira-leitura.md)
 - [Como contribuir](CONTRIBUTING.md)
 
 ## Licença / License
