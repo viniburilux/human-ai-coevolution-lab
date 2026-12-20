@@ -78,7 +78,8 @@
       "observatorio/scripts/segunda_leitura.py",
       "observatorio/scripts/descobertas1_proponente.py",
       "observatorio/scripts/descobertas1_critico.py",
-      "observatorio/mapa-integrado.md"
+      "observatorio/mapa-integrado.md",
+      "observatorio/instrumento-v2-proposta.md"
     ],
     "bases_baixadas_e_lidas": [
       "Shi 2026",
@@ -319,5 +320,22 @@
       "titulo": "Construir instrumento do lab com as sete dimensoes do mapa integrado, com INV-1 minima em paralelo para decidir perguntas de vinculo",
       "justificativa": "Maior valor ao conhecimento e a execucao. O mapa ja organizou o que existe; o gargalo agora e medir a configuracao conjunta que nenhuma base mediu, nao produzir outra correlacao isolada."
     }
+  },
+  "ciclo_instrumento_v2": {
+    "data": "2026-12-20",
+    "artefato": "observatorio/instrumento-v2-proposta.md",
+    "status": "PROPOSTA NAO VIGENTE, aguardando aprovacao do Vini",
+    "dimensoes": [
+      "finalidade por tarefa",
+      "verificacao mediada por outra IA",
+      "calibracao confianca versus desempenho",
+      "vinculo separado sem escore unico",
+      "suporte humano e posicao diante do sistema",
+      "episodio de discordancia com desfecho",
+      "medida comportamental curta com e sem IA e transferencia"
+    ],
+    "regra_de_parada": "Instrumento fecha quando cada dimensao tem pergunta ou medida concreta curta o bastante para participante real completar. Teste minimo com Rafael, Jhoel e 3 perfis antes de trocar o vigente.",
+    "tempo_estimado": "nucleo 8 a 11 minutos, tarefa opcional cerca de 3, total tipico 15 a 20 com Prompt Espelho. Estimativa de desenho, publicar so depois de medido.",
+    "proxima_acao": "Vini aprova, ajusta ou segura o desenho conceitual. Aprovado, escrever Prompt Espelho v2 completo e montar v2 em ambiente de teste sem tocar no vigente."
   }
 }
