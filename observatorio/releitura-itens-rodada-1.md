@@ -15,6 +15,15 @@ script reproduzível guardado junto da leitura completa local. Separação
 mantida em todo o processo: dado observado, nova classificação,
 resultado calculado, interpretação.
 
+> Correção de 21/12/2026, rodada verificadora
+> (`releitura-itens-verificadora.md`): as contas reproduziram exatas,
+> quatro frases de interpretação foram corrigidas abaixo, marcadas com
+> [correção verificadora], sem apagar o registro original. Ada:
+> benefício +14,4 entre quem opina, preocupação empatada, privacidade
+> nomeada 59,8%. HAIID: persistência é traço, sem prova sobre feedback.
+> Losada: zero contra positivo pequeno, não sinais opostos. Song:
+> adição de rede é hipótese, não resultado.
+
 ## O que os leitores acharam de mais forte
 
 ### Shi e HAIID, leitor A
@@ -29,10 +38,11 @@ erro absoluto alto: cancelamento ruidoso.
 
 HAIID: além de adotou ou não adotou, o rótulo IA desloca massa do
 "não move" para o "cruza" e aumenta a distância percorrida. A
-persistência da pessoa pesa mais que feedback: quem adotou na
+persistência da pessoa é forte como traço: quem adotou na
 discordância anterior adota 61,4% na próxima, contra 27,5% de quem
 não adotou, enquanto conselho anterior certo contra errado move só
-43,3% contra 41,3%. Confiança declarada prevê adoção (r = 0,49),
+43,3% contra 41,3%. [correção verificadora: sem evidência de gabarito
+visível entre tentativas, isso não mede persistência contra feedback] Confiança declarada prevê adoção (r = 0,49),
 acurácia percebida não acompanha a experimentada (r = 0,05).
 
 ### Liu e Song, leitor B
@@ -46,28 +56,32 @@ dependência e julgamento r = 0,116 caem para 0,006 com controles.
 
 Song: IA como fonte de conforto em crise, 35,6%, coexiste com suporte
 humano maior, não menor, e mesmo número de fontes humanas citadas.
-Adição a rede existente, não substituição. Desabafo contra solidão
+[correção verificadora: adição de rede é hipótese, não resultado, o
+subgrupo só-conforto cita menos fontes humanas] Desabafo contra solidão
 sem itens de IA, r = 0,037.
 
 ### Ada Lovelace e Losada, leitor C
 
-Familiaridade move benefício, não dissolve preocupação. Quem já ouviu
-falar tem benefício mediano +25,8 pontos nas 17 aplicações, mas
-preocupação +4,7. Preocupação dominante é julgamento e
-responsabilidade, circunstâncias individuais 58,1% e profissionais
-dependerem demais 51,5%, não privacidade, 33,0%. Apelo a humano,
-58,6%, supera explicação, 53,9%.
+Familiaridade converte "não sei" em opinião dos dois lados, com
+inclinação pró-benefício. [correção verificadora: +25,8 e +4,7 mantêm
+"não sei" no denominador; entre quem opina, benefício +14,4 e
+preocupação -0,3] Julgamento e responsabilidade pesam, circunstâncias
+individuais 58,1% e profissionais dependerem demais 51,5%, e
+privacidade nomeada é 59,8% [correção verificadora: 33,0% era coleta
+de dados média em 16 domínios]. Leis/proibição, 61,7%, acima do apelo
+a humano, 58,6%, que supera explicação, 53,9%.
 
-Losada: "dependência" se parte em facetas com sinais opostos.
+Losada: "dependência" se parte em facetas [correção verificadora:
+zero contra positivo pequeno, não sinais opostos].
 Automaticidade é nula com criatividade, autoeficácia e resolução de
 problemas e só liga com uso. Intimidade liga positivo com identidade
-criativa. Somar tudo numa escala só esconde os dois sinais.
+criativa. Somar tudo numa escala só esconde a diferença entre facetas.
 
 ## Convergências entre leitores independentes
 
 1. Escala original mistura mecanismos diferentes. Dependência no Liu
-   é frequência autorreconhecida, no Losada são facetas opostas, no
-   Song conforto é adição de rede. O nome da escala não é o mecanismo.
+   é frequência autorreconhecida, no Losada são facetas distintas, no
+   Song conforto pode ser adição de rede, hipótese em aberto. O nome da escala não é o mecanismo.
 2. Declarado e medido se separam. Confiança declarada prevê adoção no
    HAIID sem acompanhar acurácia experimentada. Benefício declarado
    sobe com familiaridade no Ada sem preocupação cair. Autorrótulo de
