@@ -30,6 +30,11 @@ Mapa integrado do conhecimento, versão 1: [mapa-integrado.md](mapa-integrado.md
 Organiza o que as fontes já reunidas mostram juntas, resolve contradições
 com o material existente e decide o que incorporar ao lab, sem abrir nova
 rodada de correlações.
+Releitura por itens: [releitura-itens-rodada-1.md](releitura-itens-rodada-1.md),
+[releitura-itens-verificadora.md](releitura-itens-verificadora.md) e
+[releitura-itens-camada2-dependencia.md](releitura-itens-camada2-dependencia.md).
+Método consolidado, em duas passagens, exploradora e verificadora:
+[maquina-exploracao-reversa.md](maquina-exploracao-reversa.md).
 Scripts reproduzíveis: [scripts/baixar_e_analisar.py](scripts/baixar_e_analisar.py)
 e [scripts/segunda_leitura.py](scripts/segunda_leitura.py).
 Resultados agregados: [resultados.json](resultados.json) e
