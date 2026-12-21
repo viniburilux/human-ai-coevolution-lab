@@ -55,14 +55,11 @@ const ORIGIN_ENTRY='774935753';
 const ORIGIN_VALUE='Jornada interativa';
 function prefilledForm(){
  const answers={...data};
- // Ponte com o formulário oficial, que é escolha única nesses itens: a primeira
- // opção marcada vai como principal e a lista completa, mais os textos de
- // Outro, seguem no campo aberto já existente. Nada se perde e o formulário
- // não muda no meio do piloto.
+ // Formulário oficial convertido para caixas de seleção nesses itens em
+ // 2026-12-20: todas as opções marcadas viajam como parâmetros repetidos
+ // do mesmo entry. Só o texto livre de Outro segue no campo aberto.
  const notes=[];
  for(const sc of screens){
-  if(sc.type==='multi'&&Array.isArray(data[sc.field+'All'])&&data[sc.field+'All'].length>1)
-   notes.push(sc.otherLabel+': marquei mais de uma opção na jornada: '+data[sc.field+'All'].join(' | ')+' (principal: '+data[sc.field]+')');
   const otherText=String(data[sc.field+'Other']||'').trim();
   const picked=sc.type==='multi'?(data[sc.field+'All']||[]):[data[sc.field]];
   if(otherText&&picked.includes('Outro.'))
@@ -76,6 +73,8 @@ function prefilledForm(){
   q.append('entry.'+ORIGIN_ENTRY,ORIGIN_VALUE);
   for(const [field,entry] of Object.entries(ENTRIES)){
    if(skipExcerpt&&field==='excerpt')continue;
+   const multi=data[field+'All'];
+   if(Array.isArray(multi)&&multi.length){for(const v of multi)q.append('entry.'+entry,String(v));continue}
    const v=answers[field];
    if(v===undefined||v===null||String(v).trim()==='')continue;
    q.append('entry.'+entry,String(v));
@@ -103,12 +102,12 @@ const screens=[
 {id:'repeated',title:'Você repetiu sem IA uma tarefa ou técnica aprendida com ajuda dela?',field:'repeated',type:'radio',required:true,otherLabel:'repetir sem IA',options:['Sim, mais de uma vez.','Sim, uma vez.','Tentei, mas não consegui.','Ainda não tentei sem IA.','Não aprendi uma tarefa ou técnica desse tipo.','Não lembro / não se aplica.','Outro.']},
 {id:'repeatedExample',title:'Se conseguiu, dê um exemplo curto',field:'repeatedExample',type:'textarea',help:'Opcional. O que você fez por conta própria?'},
 {id:'dependence',title:'Com que frequência você recorreu à IA porque não conseguiu avançar sozinho numa tarefa que antes fazia sem ela?',field:'dependence',type:'radio',required:true,otherLabel:'dependência',options:['Nunca.','Uma vez.','Algumas vezes.','Muitas vezes.','Não lembro / não se aplica.','Outro.']},
-{id:'task',title:'Em que tipo de tarefa você usa IA?',field:'task',type:'multi',otherLabel:'tipo de tarefa',help:'Pode marcar mais de uma. A primeira que você marcar vai como principal no formulário oficial, e a lista completa vai junto.',options:['Trabalho e produtividade.','Estudo e aprendizagem.','Programação e dados.','Escrita e comunicação.','Negócios, vendas e atendimento.','Criação de conteúdo e arte.','Vida pessoal e organização.','Outro.']},
+{id:'task',title:'Em que tipo de tarefa você usa IA?',field:'task',type:'multi',otherLabel:'tipo de tarefa',help:'Pode marcar mais de uma.',options:['Trabalho e produtividade.','Estudo e aprendizagem.','Programação e dados.','Escrita e comunicação.','Negócios, vendas e atendimento.','Criação de conteúdo e arte.','Vida pessoal e organização.','Outro.']},
 {id:'s1',title:'Clareza sobre o que você sabe fazer bem',type:'sliders',pair:['clarityBefore','clarityAfter'],labels:['Antes de rodar o Prompt Espelho','Agora, depois de ler o resultado'],help:'Resposta de antes é retrospectiva, lembrada depois da leitura.'},
 {id:'s2',title:'Confiança para resolver problema novo sem IA',type:'sliders',pair:['confidenceBefore','confidenceAfter'],labels:['Antes','Agora'],help:'Resposta de antes é retrospectiva.'},
 {id:'s3',title:'Clareza sobre onde a IA ajuda e onde atrapalha',type:'sliders',pair:['helpHarmBefore','helpHarmAfter'],labels:['Antes','Agora'],help:'Resposta de antes é retrospectiva.'},
 {id:'s4',title:'Capacidade de perceber quando a IA erra ou viaja',type:'sliders',pair:['errorBefore','errorAfter'],labels:['Antes','Agora'],help:'Resposta de antes é retrospectiva.'},
-{id:'newcap',title:'Existe algo que você consegue fazer hoje que não conseguiria antes?',field:'newCapability',type:'multi',required:true,otherLabel:'capacidade nova',help:'Pode marcar mais de uma. A primeira que você marcar vai como principal no formulário oficial, e a lista completa vai junto.',options:['Sim, consigo fazer algo completamente novo.','Sim, faço algo que já fazia, mas de uma maneira melhor.','Sim, faço mais rápido ou com menos esforço.','Ainda não percebi mudança.','Não sei dizer.','Outro.']},
+{id:'newcap',title:'Existe algo que você consegue fazer hoje que não conseguiria antes?',field:'newCapability',type:'multi',required:true,otherLabel:'capacidade nova',help:'Pode marcar mais de uma.',options:['Sim, consigo fazer algo completamente novo.','Sim, faço algo que já fazia, mas de uma maneira melhor.','Sim, faço mais rápido ou com menos esforço.','Ainda não percebi mudança.','Não sei dizer.','Outro.']},
 {id:'newexample',title:'Conta um exemplo concreto disso',field:'newExample',type:'textarea',help:'Opcional. O que você faz hoje e como era antes? Retire identificadores.'},
 {id:'taught',title:'Você já ensinou alguém a fazer algo aprendido ou desenvolvido usando IA?',field:'taught',type:'radio',required:true,otherLabel:'ensinar alguém',options:['Sim, ensinei e a pessoa conseguiu fazer.','Sim, ensinei, mas não sei se a pessoa conseguiu fazer.','Ainda não ensinei.','Não aprendi algo que dê para ensinar desse jeito.','Não lembro / não se aplica.','Outro.']},
 {id:'taughtexample',title:'Se ensinou, conta um exemplo curto',field:'taughtExample',type:'textarea',help:'Opcional, sem identificar a pessoa.'},
@@ -216,7 +215,7 @@ function collect(){
   const f=document.querySelector('#field');
   if(f)data[s.field]=f.value.trim();
   else if(s.type==='multi'){
-   // Ordem de marcação preservada: a primeira marcada é a principal.
+   // Ordem de marcação preservada no JSON e no prefill.
    const checked=[...document.querySelectorAll('input[name=field]:checked')].map(x=>x.value);
    const prev=Array.isArray(data[s.field+'All'])?data[s.field+'All']:[];
    const ordered=[...prev.filter(v=>checked.includes(v)),...checked.filter(v=>!prev.includes(v))];
