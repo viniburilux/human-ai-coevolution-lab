@@ -68,7 +68,7 @@ function prefilledForm(){
 const KEY='lab-jornada-beta-v1';
 let data=JSON.parse(localStorage.getItem(KEY)||'{}'); let step=Number(data.__step||0);
 const screens=[
-{id:'intro',title:'Quem responde é você',body:`<p><strong>Passo 1, com a sua IA:</strong> copie o Prompt Espelho e cole na IA que você já usa. Só essa parte é com ela.</p><p><strong>Passo 2, leitura sua:</strong> leia o resultado que ela devolver.</p><p><strong>Passo 3, você responde:</strong> volte aqui e responda você mesmo, contando o que aconteceu. Não peça para a IA preencher esta jornada ou o formulário por você. No fim, com seu consentimento, a jornada abre o formulário oficial já preenchido para você revisar e enviar, sem transcrever nada.</p><p>Estimativa provisória: 5 a 8 minutos de respostas, sem contar rodar e ler o prompt.</p>`},
+{id:'intro',title:'Quem responde é você',body:`<p><strong>Passo 1, com a sua IA:</strong> copie o Prompt Espelho e cole na IA que você já usa. Só essa parte é com ela.</p><p><strong>Passo 2, leitura sua:</strong> leia o resultado que ela devolver.</p><p><strong>Passo 3, você responde:</strong> volte aqui e responda você mesmo, contando o que aconteceu. Não peça para a IA preencher esta jornada ou o formulário por você. No fim, com seu consentimento, a jornada abre o formulário oficial já preenchido para você revisar e enviar, sem transcrever nada.</p><p>Estimativa provisória: 5 a 8 minutos de respostas, sem contar rodar e ler o prompt.</p><p class="note">Para melhorar o instrumento, a jornada registra o tempo de preenchimento por tela, sem mostrar contador. Esse tempo vai na exportação JSON junto das respostas e não vai para o formulário oficial nesta versão.</p>`},
 {id:'prompt',title:'Passo 1 de 3: sua IA roda o Prompt Espelho',body:`<p>Copie e cole numa conversa em que sua IA já te conhece, se tiver. Esta é a única parte feita pela IA. Depois leia o resultado com espírito crítico: onde acertou, onde viajou, o que faltou? As próximas telas são para <strong>você</strong> responder.</p><textarea readonly id="promptText"></textarea><p><button class="btn" type="button" id="copyPrompt">Copiar prompt</button></p>`},
 {id:'ai',title:'Passo 3: você responde. Qual IA você usou?',field:'ai',type:'text',required:true,help:'Se souber, inclua a versão do modelo.'},
 {id:'days',title:'Em quantos dos últimos 7 dias você usou IA generativa?',field:'days',type:'radio',required:true,options:['0 dias.','1 ou 2 dias.','3 a 5 dias.','6 ou 7 dias.','Não lembro.','Outro.']},
@@ -99,9 +99,48 @@ const screens=[
 const $=s=>document.querySelector(s);
 function save(){data.__step=step;localStorage.setItem(KEY,JSON.stringify(data))}
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function summary(){const clean={...data};delete clean.__step;return JSON.stringify({instrument:'jornada-interativa-beta-v1',exportedAt:new Date().toISOString(),answers:clean},null,2)}
+// Relógio invisível: sem contador na tela. Registra tempo por tela para melhorar
+// o instrumento. Vai só no JSON exportado, não no formulário oficial.
+const LONG_PAUSE_SECONDS=300;
+function ensureTiming(){
+ const now=Date.now();
+ if(!data.__timing||typeof data.__timing!=='object'){
+  const resumed=Object.keys(data).some(k=>k!=='__step');
+  data.__timing={startedAt:new Date(now).toISOString(),startedMs:now,resumedExistingAnswers:resumed,currentId:null,currentSinceMs:null,steps:{},visits:[]};
+ }
+ if(!data.__timing.steps)data.__timing.steps={};
+ if(!Array.isArray(data.__timing.visits))data.__timing.visits=[];
+ return data.__timing;
+}
+function closeTimingSegment(now){
+ const t=ensureTiming();
+ if(!t.currentId||!t.currentSinceMs)return;
+ const seconds=Math.max(0,Math.round((now-t.currentSinceMs)/10)/100);
+ t.steps[t.currentId]=(t.steps[t.currentId]||0)+seconds;
+ t.visits.push({id:t.currentId,enteredAt:new Date(t.currentSinceMs).toISOString(),leftAt:new Date(now).toISOString(),seconds,longPause:seconds>=LONG_PAUSE_SECONDS});
+ t.currentId=null;t.currentSinceMs=null;
+}
+function enterTiming(id){
+ const t=ensureTiming(); const now=Date.now();
+ if(t.currentId===id)return;
+ closeTimingSegment(now);
+ t.currentId=id;t.currentSinceMs=now;
+}
+function timingSnapshot(){
+ const t=ensureTiming(); const now=Date.now();
+ const steps={...t.steps}; const visits=[...t.visits];
+ if(t.currentId&&t.currentSinceMs){
+  const seconds=Math.max(0,Math.round((now-t.currentSinceMs)/10)/100);
+  steps[t.currentId]=(steps[t.currentId]||0)+seconds;
+  visits.push({id:t.currentId,enteredAt:new Date(t.currentSinceMs).toISOString(),leftAt:new Date(now).toISOString(),seconds,longPause:seconds>=LONG_PAUSE_SECONDS,open:true});
+ }
+ const orderedSteps=screens.map(sc=>({id:sc.id,seconds:steps[sc.id]||0,visits:visits.filter(v=>v.id===sc.id).length})).filter(x=>x.seconds>0||x.visits>0);
+ const longPauses=visits.filter(v=>v.longPause).map(v=>({id:v.id,seconds:v.seconds}));
+ return {startedAt:t.startedAt,finishedAt:new Date(now).toISOString(),totalSeconds:Math.max(0,Math.round((now-t.startedMs)/10)/100),activeSeconds:Math.round(orderedSteps.reduce((a,x)=>a+x.seconds,0)*100)/100,resumedExistingAnswers:!!t.resumedExistingAnswers,longPauseThresholdSeconds:LONG_PAUSE_SECONDS,longPauses,steps:orderedSteps,visits};
+}
+function summary(){const clean={...data};delete clean.__step;delete clean.__timing;return JSON.stringify({instrument:'jornada-interativa-beta-v1',exportedAt:new Date().toISOString(),answers:clean,timing:timingSnapshot()},null,2)}
 function render(){
- step=Math.max(0,Math.min(step,screens.length-1)); const s=screens[step];
+ step=Math.max(0,Math.min(step,screens.length-1)); const s=screens[step]; enterTiming(s.id);
  $('#bar').style.width=((step+1)/screens.length*100)+'%';
  $('#stepLabel').textContent=`Tela ${step+1} de ${screens.length}`;
  $('#pct').textContent=Math.round((step+1)/screens.length*100)+'%';
@@ -119,7 +158,7 @@ function render(){
    h+='<p>Mapa visual provisório, gerado só neste navegador a partir dos seus sliders. Barra clara: antes retrospectivo. Barra escura: agora.</p><div class="map">'+rows.map(r=>{const b=Number(data[r[1]]||3),a=Number(data[r[2]]||3);return `<div class="row"><strong>${r[0]}</strong><div class="track"><div class="before" style="width:${b*20}%"></div><div class="after" style="width:${a*20}%"></div></div><span>${b} → ${a}</span></div>`}).join('')+'</div>';
    h+=`<p><strong>Capacidade nova:</strong> ${esc(data.newCapability||'não respondido')}</p><p><strong>Repetiu sem IA:</strong> ${esc(data.repeated||'não respondido')}</p><p class="note">Isto não é diagnóstico nem prova de aprendizagem. É um espelho para você contestar.</p>`;
  }
- if(s.type==='consent')h+=`<p>Enviar para a pesquisa é uma escolha separada de rodar a jornada. Marcando aqui, o consentimento vai junto e já aparece marcado no formulário oficial, onde você revisa tudo antes de clicar em Enviar. Nada chega à base antes desse clique.</p><label class="opt"><input type="checkbox" id="consentBox" ${data.consent?'checked':''}><span>Li os avisos, revisei o que compartilho para retirar identificadores e quero seguir para exportar ou enviar minhas respostas para uso em pesquisa e resultados agregados.</span></label><p class="note">Contato para receber resultados é outro cadastro, separado e opcional: <a href="${CONTACT}" target="_blank" rel="noopener">abrir cadastro de contato</a>.</p>`;
+ if(s.type==='consent')h+=`<p>Enviar para a pesquisa é uma escolha separada de rodar a jornada. Marcando aqui, o consentimento vai junto e já aparece marcado no formulário oficial, onde você revisa tudo antes de clicar em Enviar. Nada chega à base antes desse clique. O tempo de preenchimento por tela fica só na exportação JSON que você pode baixar ou copiar, para ajudar a melhorar o instrumento.</p><label class="opt"><input type="checkbox" id="consentBox" ${data.consent?'checked':''}><span>Li os avisos, revisei o que compartilho para retirar identificadores e quero seguir para exportar ou enviar minhas respostas para uso em pesquisa e resultados agregados.</span></label><p class="note">Contato para receber resultados é outro cadastro, separado e opcional: <a href="${CONTACT}" target="_blank" rel="noopener">abrir cadastro de contato</a>.</p>`;
  if(s.type==='finish'){const pf=prefilledForm();h+=`<p>Suas respostas já vão preenchidas para o formulário oficial, no mesmo formato de quem responde direto por lá. Abra, confira se está tudo lá, inclusive o consentimento marcado, role até o fim e clique em <strong>Enviar</strong>. Só depois desse clique a resposta chega à base. Se fechar sem enviar, nada foi enviado.</p>${pf.excerptOmitted?'<p class="warn">Seu trecho colado é longo demais para viajar no link sem risco de corte. Ele ficou de fora do preenchimento automático: copie da exportação abaixo e cole só esse trecho no formulário, no campo do Prompt Espelho. Todo o resto já vai preenchido.</p>':''}<p><a class="btn" href="${esc(pf.url)}" target="_blank" rel="noopener">Revisar e enviar no formulário oficial</a></p><p class="note">Também pode baixar ou copiar esta exportação para guardar uma cópia sua.</p>`;h+=`<p><button class="btn secondary" type="button" id="download">Baixar exportação JSON</button> <button class="btn secondary" type="button" id="copyExport">Copiar exportação</button></p><pre>${esc(summary())}</pre><p><button class="btn secondary" type="button" id="clear">Apagar respostas deste navegador</button></p>`;}
  $('#screen').innerHTML=h;
  const pt=$('#promptText'); if(pt)pt.value=PROMPT;
